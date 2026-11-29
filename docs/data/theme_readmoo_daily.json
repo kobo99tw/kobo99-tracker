@@ -1,157 +1,7 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-11-26T09:34:22.660510+08:00",
+  "updated_at": "2026-11-29T22:33:19.966309+08:00",
   "books": [
-    {
-      "title": "我的爸媽離婚了",
-      "author": "波琳．奧德",
-      "original_title": "Als je papa en mama gescheiden zijn",
-      "original_author": "Pauline Oud",
-      "isbn": "9786267038185",
-      "cover_url": "https://cdn.readmoo.com/cover/bc/ab5gk7f_460x580.jpg?v=1729740268",
-      "publish_date": "2022/03/29",
-      "date": "11/26",
-      "readmoo_url": "https://readmoo.com/book/210353252000101",
-      "daily_price": 99,
-      "daily_price_reg": 290,
-      "daily_discount_label": "26折",
-      "description": "當爸媽離婚了，\n你有很多新的事物需要適應，\n你可能會覺得有點傷心、生氣或不舒服。想念你的舊家、你的朋友、老師，\n想念和爸爸媽媽住在一起的時光。",
-      "last_updated": "2026-11-26T09:34:22.660510+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050238240?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/5eiBLX",
-          "raw_url": "https://readmoo.com/book/210353252000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null,
-      "short_affiliate_url": ""
-    },
-    {
-      "title": "小公務員之死",
-      "author": "安東．巴甫洛維奇．契訶夫",
-      "original_title": "",
-      "original_author": "Антон Павлович Чехов",
-      "isbn": "9786264197625",
-      "cover_url": "https://cdn.readmoo.com/cover/lg/omkfqdb_460x580.jpg?v=1758785571",
-      "publish_date": "2025/09/09",
-      "date": "11/27",
-      "readmoo_url": "https://readmoo.com/book/210412585000101",
-      "daily_price": 99,
-      "daily_price_reg": 280,
-      "daily_discount_label": "",
-      "description": "與法國的莫泊桑和美國的歐．亨利並稱為世界短篇小說三傑的契訶夫，是海明威、托爾斯泰、毛姆、蕭伯納等文學大師齊聲讚譽的大師。他的作品致力於展現變化世事中的恆常人性，憂傷、孤獨、荒誕和無奈，以及對命運起伏的無法掌控……其作品屢次獲獎，經久不衰，入選多國語文教材，並被譯成各種文字。",
-      "last_updated": "2026-11-26T09:46:39.812006+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050290523?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": 4.8,
-          "count": 4,
-          "url": "https://moo.im/a/03ouFT",
-          "raw_url": "https://readmoo.com/book/210412585000101"
-        },
-        "goodreads": {
-          "score": 3.75,
-          "count": 3430,
-          "url": "https://www.goodreads.com/book/isbn/9786264197625",
-          "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/B00KHS25U8/ref=x_gr_bb_kindle",
-          "confidence": 50,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.12,
-      "short_affiliate_url": ""
-    },
-    {
-      "title": "惡童三部曲（Ⅱ）證據【演員鍾瑶親聲朗讀有聲書】",
-      "author": "雅歌塔．克里斯多夫、Agota Kristof",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786267440650",
-      "cover_url": "https://cdn.readmoo.com/cover/bg/d6hikie_460x580.jpg?v=1739350431",
-      "publish_date": "2025/01/19",
-      "date": "11/28",
-      "readmoo_url": "https://readmoo.com/book/290370980000101",
-      "daily_price": 149,
-      "daily_price_reg": 550,
-      "daily_discount_label": "",
-      "description": "「我得留著這些筆記本，為了克洛斯。這些筆記本是寫給克洛斯看的，為了他一個人。",
-      "last_updated": "2026-11-26T09:34:22.660510+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E070005790?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 7,
-          "url": "https://moo.im/a/pBILOX",
-          "raw_url": "https://readmoo.com/book/290370980000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.19,
-      "short_affiliate_url": ""
-    },
     {
       "title": "聆聽與表達",
       "author": "諸富祥彥",
@@ -164,9 +14,9 @@
       "readmoo_url": "https://readmoo.com/book/210379002000101",
       "daily_price": 99,
       "daily_price_reg": 280,
-      "daily_discount_label": "",
+      "daily_discount_label": "25折",
       "description": "你是否曾有以下這樣的經驗……\n當你試圖向親密的人訴說內心感受時，\n卻總覺得對方「聽不進去」，甚至話還沒說完就被打斷？或是在傾聽他人時，無意間讓對方覺得「你根本不懂我」，\n導致關係愈來愈疏遠？",
-      "last_updated": "2026-11-26T09:34:22.660510+08:00",
+      "last_updated": "2026-11-29T22:36:49.064334+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -351,6 +201,153 @@
       },
       "avg_score": 4.14,
       "short_affiliate_url": ""
+    },
+    {
+      "title": "經典浮世繪輕鬆讀",
+      "author": "王稚雅",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786263208803",
+      "cover_url": "https://cdn.readmoo.com/cover/ij/icbgpbb_460x580.jpg?v=1744620898",
+      "publish_date": "2024/08/01",
+      "date": "12/3",
+      "readmoo_url": "https://readmoo.com/book/210382154000101",
+      "daily_price": 99,
+      "daily_price_reg": 294,
+      "daily_discount_label": "",
+      "description": "浮世繪原來這麼有趣！從葛飾北齋知名的《神奈川沖浪裏》到畫風如漫畫般浮誇的歌川國芳，\n深刻影響著莫內、梵谷等印象派藝術家的浮世繪，充滿令人驚奇的發現！",
+      "last_updated": "2026-11-29T22:36:49.064334+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "readmoo": {
+          "score": 5.0,
+          "count": 4,
+          "url": "https://moo.im/a/ioswKP",
+          "raw_url": "https://readmoo.com/book/210382154000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.18
+    },
+    {
+      "title": "認真的糟糕療法：中國篇",
+      "author": "光子",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9789864896332",
+      "cover_url": "https://cdn.readmoo.com/cover/d6/adabjgd_460x580.jpg?v=1653448856",
+      "publish_date": "2022/05/09",
+      "date": "12/4",
+      "readmoo_url": "https://readmoo.com/book/210230725000101",
+      "daily_price": 99,
+      "daily_price_reg": 315,
+      "daily_discount_label": "",
+      "description": "．引述廣泛：涵蓋超過300則出自《本草綱目》、《華佗傳》、《黃帝內經》、《針灸甲乙經》、《神農本草經》等數十部知名藥典的診療範例\n．解說精闢：以現代科學為據，用簡單易懂的醫療知識，擊破《洗冤集錄》、《三國演義》、《西遊記》等各種古文詩詞著作中的醫療謬論\n．圖片豐富：蒐羅近200幅來自古籍藥方、出土墓藏、中外報章的罕見圖片\n從古籍中擷取醫療案例，用現代科學方法驗證療效",
+      "last_updated": "2026-11-29T22:36:49.064334+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050131496?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+        },
+        "readmoo": {
+          "score": 4.4,
+          "count": 5,
+          "url": "https://moo.im/a/ruEHKL",
+          "raw_url": "https://readmoo.com/book/210230725000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.18
+    },
+    {
+      "title": "惡童三部曲（Ⅲ）第三個謊【有聲書】",
+      "author": "雅歌塔．克里斯多夫、Agota Kristof",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786267440667",
+      "cover_url": "https://cdn.readmoo.com/cover/a9/ch8hibc_460x580.jpg?v=1739350445",
+      "publish_date": "2025/01/19",
+      "date": "12/5",
+      "readmoo_url": "https://readmoo.com/book/290370979000101",
+      "daily_price": 149,
+      "daily_price_reg": 450,
+      "daily_discount_label": "",
+      "description": "第三部曲有聲書由鏡好聽主播張怡沁以洗鍊的聲音傾心演繹，帶領我們邁向故事的終章。",
+      "last_updated": "2026-11-29T22:36:49.064334+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E070005791?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+        },
+        "readmoo": {
+          "score": 5.0,
+          "count": 4,
+          "url": "https://moo.im/a/12stxK",
+          "raw_url": "https://readmoo.com/book/290370979000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.18
     }
   ]
 }
