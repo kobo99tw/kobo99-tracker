@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.kobo.com/zh/blog/booklist_taiwan-travelogue",
-  "updated_at": "2026-09-03T01:49:23.363506+08:00",
+  "updated_at": "2026-11-29T23:17:39.782829+08:00",
   "books": [
     {
       "title": "臺灣漫遊錄",
@@ -16,7 +16,7 @@
       "sale_end": "",
       "description": "2024**美國國家圖書獎翻譯文學大獎 2021臺灣金鼎獎文學圖書獎 「我們一起吃遍臺島吧！」**――青山千鶴子（日本九州小說家） 「這個世間，再也沒有比自以為是的善意更難拒絕的燙手山芋了。",
       "publish_date": "2020年3月31日",
-      "last_updated": "2026-09-03T01:49:23.363506+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/r0mmp4",
       "genre_tags": [
         "小說與文學",
@@ -26,23 +26,23 @@
       ],
       "ratings": {
         "kobo": {
-          "score": 4.64,
-          "count": 189,
+          "score": 4.67,
+          "count": 234,
           "url": "https://www.kobo.com/tw/zh/ebook/oh0kIn8V6DmxPOMSGtsPXA?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Shuang-zi"
         },
         "books_com": {
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050066495?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611",
           "score": 4.5,
-          "count": 189,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/0010852315?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202609"
+          "count": 198
         },
         "readmoo": {
           "score": 4.8,
-          "count": 2164,
+          "count": 2643,
           "url": "https://moo.im/a/stxEVZ"
         },
         "goodreads": {
-          "score": 3.97,
-          "count": 18086,
+          "score": 3.93,
+          "count": 25745,
           "url": "https://www.goodreads.com/book/isbn/9789869866262",
           "note": "re-fetch",
           "amazon_url": "",
@@ -51,7 +51,7 @@
         },
         "amazon_com": {
           "score": 4.5,
-          "count": 353,
+          "count": 405,
           "url": "https://www.amazon.co.jp/-/zh/dp/412005652X/ref=sr_1_1"
         }
       },
@@ -72,7 +72,7 @@
       "sale_end": "",
       "description": "臺灣文學第一本，2024美國國家圖書獎翻譯文學大獎、2024日本翻譯大賞、2021臺灣金鼎獎文學圖書獎。昭和臺灣縱貫鐵道美食之旅，楊双子《臺灣漫遊錄》華麗面世。",
       "publish_date": "2025年5月12日",
-      "last_updated": "2026-11-13T14:29:47.776443+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/0m55Lb",
       "genre_tags": [
         "小說與文學"
@@ -80,8 +80,8 @@
       "format": "audiobook",
       "ratings": {
         "kobo": {
-          "score": 3.78,
-          "count": 9,
+          "score": 3.9,
+          "count": 10,
           "url": "https://www.kobo.com/tw/zh/audiobook/XOXPa_5BZjucbRJMATdoKg?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Sh_uang-zi_audiobook"
         },
         "books_com": {
@@ -91,7 +91,7 @@
         },
         "readmoo": {
           "score": 4.9,
-          "count": 80,
+          "count": 112,
           "url": "https://moo.im/a/4delxZ"
         },
         "goodreads": {
@@ -109,7 +109,7 @@
           "url": ""
         }
       },
-      "avg_score": 4.25,
+      "avg_score": 4.26,
       "listed_at": "2026-05-22"
     },
     {
@@ -126,7 +126,7 @@
       "sale_end": "",
       "description": "「這是花開時節，也是花落時節。」美國國家圖書獎得主楊双子第一部長篇歷史小說。",
       "publish_date": "2026年3月25日",
-      "last_updated": "2026-09-03T01:49:23.363506+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/6G11WO",
       "genre_tags": [
         "小說與文學"
@@ -139,18 +139,19 @@
           "url": "https://www.kobo.com/tw/zh/audiobook/Op18wU8UUzKBXB5eQ2kgbg?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Sh_uang-zi_audiobook"
         },
         "books_com": {
-          "score": 5.0,
-          "count": 8,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050308130?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202609"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E070009522?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611",
+          "score": 4.5,
+          "count": 9
         },
         "readmoo": {
-          "score": 4.9,
-          "count": 73,
-          "url": "https://moo.im/a/lLQSYZ"
+          "score": 4.8,
+          "count": 21,
+          "url": "https://moo.im/a/dsyLVY",
+          "raw_url": "https://readmoo.com/book/290459667000101"
         },
         "goodreads": {
-          "score": 4.06,
-          "count": 54,
+          "score": 4.05,
+          "count": 58,
           "url": "https://www.goodreads.com/book/show/245459468?from_search=true&from_srp=true&qid=qGnJLlpq9O&rank=1",
           "note": "re-fetch",
           "amazon_url": "",
@@ -163,7 +164,7 @@
           "url": "https://www.amazon.com/%E8%8A%B1%E9%96%8B%E6%99%82%E7%AF%80%EF%BC%88%E5%85%A8%E6%96%B0%E4%BF%AE%E8%A8%82%E7%89%88%EF%BC%89-Traditional-Chinese-%E6%98%A5%E5%B1%B1%E6%96%87%E8%97%9DLiterati-Book-ebook/dp/B0G8JLXM6H/ref=sr_1_1"
         }
       },
-      "avg_score": 4.23,
+      "avg_score": 4.16,
       "listed_at": "2026-05-22"
     },
     {
@@ -180,7 +181,7 @@
       "sale_end": "",
       "description": "「我們」成為「我」之後，她仍彷彿兩個人並肩而立。由鏡好聽聲音主播張怡沁，掏空自己傾心投入，以眼淚與愛真誠展演。",
       "publish_date": "2022年9月25日",
-      "last_updated": "2026-09-03T01:49:23.363506+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/grOO9X",
       "genre_tags": [
         "小說與文學"
@@ -193,18 +194,18 @@
           "url": "https://www.kobo.com/tw/zh/audiobook/814Nie6R-DO4JwZ0A5XZWA?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Sh_uang-zi_audiobook"
         },
         "books_com": {
-          "score": 5.0,
-          "count": 17,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050082679?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202609"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E070002234?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611",
+          "score": null,
+          "count": 0
         },
         "readmoo": {
           "score": 4.8,
-          "count": 19,
+          "count": 22,
           "url": "https://moo.im/a/1qEGLR"
         },
         "goodreads": {
           "score": 4.2,
-          "count": 83,
+          "count": 102,
           "url": "https://www.goodreads.com/book/show/57070552",
           "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B08W2LVGP8/ref=x_gr_bb_kindle",
@@ -212,12 +213,12 @@
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.8,
-          "count": 10,
+          "score": 4.4,
+          "count": 15,
           "url": "https://www.amazon.com/%E6%88%91%E5%AE%B6%E4%BD%8F%E5%9C%A8%E5%BC%B5%E6%97%A5%E8%88%88%E9%9A%94%E5%A3%81-Traditional-Chinese-%E6%A5%8A%E5%8F%8C%E5%AD%90-ebook/dp/B08W2LVGP8/ref=sr_1_1"
         }
       },
-      "avg_score": 4.23,
+      "avg_score": 4.19,
       "listed_at": "2026-05-22"
     },
     {
@@ -234,7 +235,7 @@
       "sale_end": "",
       "description": "Winner of the International Booker Prize 2026 Disguised as a translation of a rediscovered text by a Japanese writer,Taiwan Travelogueis a bittersweet story of love between two women, nested in an art…",
       "publish_date": "2026年2月24日",
-      "last_updated": "2026-09-03T01:49:23.363506+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/5366ez",
       "genre_tags": [
         "小說與文學",
@@ -244,8 +245,8 @@
       ],
       "ratings": {
         "kobo": {
-          "score": 4.04,
-          "count": 27,
+          "score": 4.06,
+          "count": 34,
           "url": "https://www.kobo.com/tw/zh/ebook/taiwan-travelogue-3?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Shuang-zi_ennew"
         },
         "books_com": {
@@ -256,11 +257,11 @@
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/26lTUW"
+          "url": ""
         },
         "goodreads": {
-          "score": 3.97,
-          "count": 18086,
+          "score": 3.93,
+          "count": 25745,
           "url": "https://www.goodreads.com/book/show/205363984-taiwan-travelogue?from_search=true&from_srp=true&qid=z5TSMQGapS&rank=1",
           "note": "zh-title+author",
           "amazon_url": "https://www.amazon.com/gp/product/B0D9F5ZHL4/ref=x_gr_bb_kindle",
@@ -269,11 +270,11 @@
         },
         "amazon_com": {
           "score": 4.4,
-          "count": 1141,
+          "count": 1450,
           "url": "https://www.amazon.com/-/zh_TW/Shuang-zi-Yang-ebook/dp/B0D9F5ZHL4/ref=sr_1_1"
         }
       },
-      "avg_score": 4.17,
+      "avg_score": 4.16,
       "listed_at": "2026-05-22"
     },
     {
@@ -283,14 +284,14 @@
       "original_author": "Shuang-zi Yang",
       "isbn": "9781644453162",
       "kobo_url": "https://www.kobo.com/tw/zh/ebook/taiwan-travelogue?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Sh_uang-zi_en",
-      "kobo_price": "NT$342",
+      "kobo_price": "NT$344",
       "cover_url": "covers/taiwan-travelogue.jpg",
       "sale_price": "",
       "price_source": "kobo",
       "sale_end": "",
       "description": "WINNER OF THE 2024 NATIONAL BOOK AWARD FOR TRANSLATED LITERATUREWINNER OF THE 2026 INTERNATIONAL BOOKER PRIZE A bittersweet story of love between two women, nested in an artful exploration of language…",
       "publish_date": "2024年11月12日",
-      "last_updated": "2026-09-03T01:49:23.363506+08:00",
+      "last_updated": "2026-11-29T23:17:39.782829+08:00",
       "short_affiliate_url": "https://reurl.cc/2a22XO",
       "genre_tags": [
         "小說與文學",
@@ -303,8 +304,8 @@
       ],
       "ratings": {
         "kobo": {
-          "score": 4.32,
-          "count": 63,
+          "score": 4.38,
+          "count": 93,
           "url": "https://www.kobo.com/tw/zh/ebook/taiwan-travelogue?=undefined&utm_source=twblog&utm_medium=booklist&utm_campaign=Yang+Sh_uang-zi_en"
         },
         "books_com": {
@@ -315,11 +316,11 @@
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/26lTUW"
+          "url": ""
         },
         "goodreads": {
-          "score": 3.97,
-          "count": 18086,
+          "score": 3.93,
+          "count": 25745,
           "url": "https://www.goodreads.com/book/show/205363984-taiwan-travelogue",
           "note": "same-work-as-9781916751668（同書不同版本，共用GR作品評分，人工核對修正2026-09-03）",
           "amazon_url": "https://www.amazon.com/gp/product/B0D9F5ZHL4/ref=x_gr_bb_kindle",
@@ -328,7 +329,7 @@
         },
         "amazon_com": {
           "score": 4.4,
-          "count": 1141,
+          "count": 1450,
           "url": "https://www.amazon.com/-/zh_TW/Taiwan-Travelogue-Novel-Shuang-zi-Yang/dp/1644453150/ref=sr_1_1"
         }
       },
