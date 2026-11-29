@@ -1,22 +1,22 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-11-26T09:47:23.374921+08:00",
+  "updated_at": "2026-11-29T22:16:28.969607+08:00",
   "books": [
     {
-      "title": "假面的告白：三島由紀夫奠定文壇地位成名作【典藏版】",
-      "author": "三島由紀夫",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9789865511906",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/009/75/E050097563.jpg&v=60ee9549k&w=1146&h=600",
-      "publish_date": "2021/07/21",
-      "date_start": "11/26",
-      "date_end": "11/26",
-      "date_label": "11/26(四)",
-      "product_url": "https://www.books.com.tw/products/E050097563",
-      "daily_price": 99,
-      "daily_price_reg": 360,
-      "last_updated": "2026-11-26T09:47:23.374921+08:00",
+      "title": "我得了不想上班的病：倦怠的5大解藥，從有毒工作中奪回你的人生",
+      "author": "艾米莉．巴列斯特羅斯",
+      "original_title": "The Cure for Burnout: How to Find Balance and Reclaim Your Life",
+      "original_author": "Emily Ballesteros",
+      "isbn": "9786264190992",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/53/E050255310.jpg&v=67cfb158k&w=1146&h=600",
+      "publish_date": "2025/02/21",
+      "date_start": "11/27",
+      "date_end": "11/29",
+      "date_label": "11/27(五)-11/29(日)",
+      "product_url": "https://www.books.com.tw/products/E050255310",
+      "daily_price": 66,
+      "daily_price_reg": 480,
+      "last_updated": "2026-11-29T22:16:28.969607+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -24,82 +24,32 @@
           "url": ""
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050097563?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "score": 4.5,
+          "count": 13,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050255310?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
         },
         "readmoo": {
-          "score": 4.6,
-          "count": 7,
-          "url": "https://moo.im/a/0aqDLR",
-          "raw_url": "https://readmoo.com/book/210327001000101"
+          "score": 4.4,
+          "count": 46,
+          "url": "https://moo.im/a/twyLTX",
+          "raw_url": "https://readmoo.com/book/210375475000101"
         },
         "goodreads": {
-          "score": 3.95,
-          "count": 43990,
-          "url": "https://www.goodreads.com/book/isbn/9789865511906",
-          "note": "isbn",
-          "amazon_url": "",
-          "confidence": 50,
-          "cross_validated": null
+          "score": 4.07,
+          "count": 1900,
+          "url": "https://www.goodreads.com/book/show/185034564",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle",
+          "confidence": 95,
+          "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.7,
-          "count": 10,
-          "url": "https://www.amazon.com/-/zh_TW/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB-ebook/dp/B09FQ259BZ/ref=sr_1_1"
+          "score": 4.8,
+          "count": 88,
+          "url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.13,
-      "short_affiliate_url": ""
-    },
-    {
-      "title": "左撇子的隱形優勢：看過上萬人腦部影像的名醫教你將天賦才華發揮到120%的關鍵",
-      "author": "加藤俊德",
-      "original_title": "１万人の脳を見た名医が教える　すごい左利き - 選ばれた才能を１２０％活かす方法",
-      "original_author": null,
-      "isbn": "9789861366159",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/27/E050122715.jpg&v=62148453k&w=1146&h=600",
-      "publish_date": "2022/03/01",
-      "date_start": "11/30",
-      "date_end": "11/30",
-      "date_label": "11/30(一)",
-      "product_url": "https://www.books.com.tw/products/E050122715",
-      "daily_price": 99,
-      "daily_price_reg": 320,
-      "last_updated": "2026-11-26T09:47:23.374921+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 3.5,
-          "count": 5,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050122715?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": 4.3,
-          "count": 36,
-          "url": "https://moo.im/a/6qCDGO",
-          "raw_url": "https://readmoo.com/book/210218093000101"
-        },
-        "goodreads": {
-          "score": 2.56,
-          "count": 4,
-          "url": "https://www.goodreads.com/book/isbn/9789861366159",
-          "note": "isbn",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.1,
-          "count": 1060,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4478111391/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.1,
+      "avg_score": 4.24,
       "short_affiliate_url": ""
     },
     {
@@ -153,20 +103,20 @@
       "short_affiliate_url": ""
     },
     {
-      "title": "我得了不想上班的病：倦怠的5大解藥，從有毒工作中奪回你的人生",
-      "author": "艾米莉．巴列斯特羅斯",
-      "original_title": "The Cure for Burnout: How to Find Balance and Reclaim Your Life",
-      "original_author": "Emily Ballesteros",
-      "isbn": "9786264190992",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/53/E050255310.jpg&v=67cfb158k&w=1146&h=600",
-      "publish_date": "2025/02/21",
-      "date_start": "11/27",
-      "date_end": "11/29",
-      "date_label": "11/27(五)-11/29(日)",
-      "product_url": "https://www.books.com.tw/products/E050255310",
-      "daily_price": 66,
-      "daily_price_reg": 480,
-      "last_updated": "2026-11-26T09:47:23.374921+08:00",
+      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
+      "author": "卡繆",
+      "original_title": "L’Etranger",
+      "original_author": "Albert Camus",
+      "isbn": "9789864894239",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
+      "publish_date": "2022/03/16",
+      "date_start": "12/3",
+      "date_end": "12/3",
+      "date_label": "12/3(四)",
+      "product_url": "https://www.books.com.tw/products/E050126111",
+      "daily_price": 99,
+      "daily_price_reg": 280,
+      "last_updated": "2026-11-29T22:26:40.284205+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -175,48 +125,47 @@
         },
         "books_com": {
           "score": 5.0,
-          "count": 12,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050255310?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
         },
         "readmoo": {
           "score": 4.4,
-          "count": 45,
-          "url": "https://moo.im/a/twyLTX",
-          "raw_url": "https://readmoo.com/book/210375475000101"
+          "count": 24,
+          "url": "https://moo.im/a/1bcfhE",
+          "raw_url": "https://readmoo.com/book/210220839000101"
         },
         "goodreads": {
-          "score": 4.07,
-          "count": 1899,
-          "url": "https://www.goodreads.com/book/show/185034564",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
+          "score": 4.03,
+          "count": 1558342,
+          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
+          "note": "manual-verified",
+          "confidence": 100,
+          "cross_validated": false
         },
         "amazon_com": {
           "score": 4.8,
-          "count": 88,
-          "url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle"
+          "count": 13,
+          "url": "https://www.amazon.com/-/zh_TW/%E5%8D%A1%E7%B9%86%EF%BC%88Albert-Camus%EF%BC%89-ebook/dp/B087TR6XHY/ref=sr_1_1"
         }
       },
-      "avg_score": 4.26,
+      "avg_score": 4.15,
       "short_affiliate_url": ""
     },
     {
-      "title": "【全圖解】不靠吃藥或開刀！便祕自救指南：整腸無效！日本專科名醫的科學對策，3招根源改善「出口型便祕」",
-      "author": "佐佐木美禮",
-      "original_title": "便秘の8割はおしりで事件が起きている！",
-      "original_author": "佐々木みのり",
-      "isbn": "9786263982819",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/89/E050308935.jpg&v=694baab9k&w=1146&h=600",
-      "publish_date": "2026/01/08",
-      "date_start": "11/27",
-      "date_end": "11/27",
-      "date_label": "11/27(五)",
-      "product_url": "https://www.books.com.tw/products/E050308935",
+      "title": "最強圖解英文介系詞：一看秒懂！31種必考介系詞全解析，掌握閱讀．寫作．口說高分關鍵！",
+      "author": "清水建二",
+      "original_title": "イラストでイメージがつかめる 英語の前置詞使いわけ図鑑",
+      "original_author": null,
+      "isbn": "9786264181150",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/32/E050253288.jpg&v=67bec659k&w=1146&h=600",
+      "publish_date": "2025/03/01",
+      "date_start": "12/2",
+      "date_end": "12/2",
+      "date_label": "12/2(三)",
+      "product_url": "https://www.books.com.tw/products/E050253288",
       "daily_price": 99,
-      "daily_price_reg": 420,
-      "last_updated": "2026-11-26T09:47:23.374921+08:00",
+      "daily_price_reg": 399,
+      "last_updated": "2026-11-29T22:25:32.570451+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -226,13 +175,13 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050308935?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050253288?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
         },
         "readmoo": {
-          "score": 4.0,
-          "count": 4,
-          "url": "https://moo.im/a/34mpqt",
-          "raw_url": "https://readmoo.com/book/210443010000101"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://moo.im/a/5bkKVX",
+          "raw_url": "https://readmoo.com/book/210373738000101"
         },
         "goodreads": {
           "score": null,
@@ -244,9 +193,109 @@
           "cross_validated": null
         },
         "amazon_com": {
-          "score": 4.0,
-          "count": 237,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4528024179/ref=sr_1_2"
+          "score": 3.9,
+          "count": 51,
+          "url": "https://www.amazon.co.jp/-/zh/dp/B09KTQGYPM/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.1,
+      "short_affiliate_url": ""
+    },
+    {
+      "title": "認真的糟糕療法：中國篇",
+      "author": "光子",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9789864896332",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/14/E050131496.jpg&v=627496edk&w=1146&h=600",
+      "publish_date": "2022/05/09",
+      "date_start": "12/1",
+      "date_end": "12/1",
+      "date_label": "12/1(二)",
+      "product_url": "https://www.books.com.tw/products/E050131496",
+      "daily_price": 99,
+      "daily_price_reg": 450,
+      "last_updated": "2026-11-29T22:25:32.570451+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050131496?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+        },
+        "readmoo": {
+          "score": 4.4,
+          "count": 5,
+          "url": "https://moo.im/a/ruEHKL",
+          "raw_url": "https://readmoo.com/book/210230725000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.18,
+      "short_affiliate_url": ""
+    },
+    {
+      "title": "左撇子的隱形優勢：看過上萬人腦部影像的名醫教你將天賦才華發揮到120%的關鍵",
+      "author": "加藤俊德",
+      "original_title": "１万人の脳を見た名医が教える　すごい左利き - 選ばれた才能を１２０％活かす方法",
+      "original_author": null,
+      "isbn": "9789861366159",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/27/E050122715.jpg&v=62148453k&w=1146&h=600",
+      "publish_date": "2022/03/01",
+      "date_start": "11/30",
+      "date_end": "11/30",
+      "date_label": "11/30(一)",
+      "product_url": "https://www.books.com.tw/products/E050122715",
+      "daily_price": 99,
+      "daily_price_reg": 320,
+      "last_updated": "2026-11-29T22:16:28.969607+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 3.5,
+          "count": 5,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050122715?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+        },
+        "readmoo": {
+          "score": 4.3,
+          "count": 36,
+          "url": "https://moo.im/a/6qCDGO",
+          "raw_url": "https://readmoo.com/book/210218093000101"
+        },
+        "goodreads": {
+          "score": 2.56,
+          "count": 4,
+          "url": "https://www.goodreads.com/book/isbn/9789861366159",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/9861366156/ref=x_gr_bb_amazon",
+          "confidence": 20,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": 4.1,
+          "count": 1060,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4478111391/ref=sr_1_1"
         }
       },
       "avg_score": 4.1,
