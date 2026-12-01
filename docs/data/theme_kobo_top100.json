@@ -2553,10 +2553,11 @@
         }
       },
       "avg_score": 4.51,
-      "category": "傳記回憶錄",
+      "category": "投資理財",
       "price_source": "readmoo_orig",
-      "last_updated": "2026-09-02T21:07:33.124109+08:00",
-      "listed_at": "2026-09-02"
+      "last_updated": "2026-12-02T00:53:16.434738+08:00",
+      "listed_at": "2026-09-02",
+      "category_manual_override": true
     },
     {
       "title": "Hello Beautiful美好是你：歐巴馬、歐普拉重磅選書，美國暢銷100萬部的感動之作！",
@@ -5114,10 +5115,11 @@
         }
       },
       "avg_score": 4.49,
-      "category": "傳記回憶錄",
-      "last_updated": "2026-09-02T21:07:33.124109+08:00",
+      "category": "人生思考",
+      "last_updated": "2026-12-02T00:53:16.434738+08:00",
       "price_source": "kobo",
-      "listed_at": "2026-09-02"
+      "listed_at": "2026-09-02",
+      "category_manual_override": true
     },
     {
       "title": "52赫茲的鯨魚們",

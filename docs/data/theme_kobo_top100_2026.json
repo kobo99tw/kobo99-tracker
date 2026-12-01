@@ -814,9 +814,9 @@
       "sale_end": "",
       "description": "瑞典最暢銷心靈書，連續三年獲獎不斷！隱居山林的經濟學家，最動人的生命體悟New！",
       "publish_date": "2023年1月12日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T00:49:31.987278+08:00",
       "listed_at": "2026-12-01",
-      "category": "傳記回憶錄",
+      "category": "人生思考",
       "genre_tags": [
         "傳記與回憶錄",
         "非小說",
@@ -857,7 +857,8 @@
         }
       },
       "avg_score": 4.57,
-      "short_affiliate_url": "https://reurl.cc/llkoA6"
+      "short_affiliate_url": "https://reurl.cc/llkoA6",
+      "category_manual_override": true
     },
     {
       "title": "竹林姊妹：從中國到美國，雙胞胎拐賣、收養、離散的真實故事【作者印刷簽名扉頁版】",
@@ -989,7 +990,7 @@
       "sale_end": "",
       "description": "人終將一死，但當死亡迫近時，我們才會開始學習如何好好活著。＊蟬聯亞馬遜書店長銷榜的經典動人之作。",
       "publish_date": "2021年5月7日",
-      "last_updated": "2026-12-01T21:25:33.028519+08:00",
+      "last_updated": "2026-12-02T00:49:31.987278+08:00",
       "listed_at": "2026-12-01",
       "genre_tags": [
         "非小說",
@@ -1042,7 +1043,7 @@
       },
       "avg_score": 4.52,
       "short_affiliate_url": "https://reurl.cc/vo3dAl",
-      "category": "傳記回憶錄",
+      "category": "人生思考",
       "category_manual_override": true
     },
     {
@@ -1117,9 +1118,9 @@
       "sale_end": "",
       "description": "紀念．追思．典藏．傳承傳奇投資哲學家查理．蒙格最精彩演講、箴言、思想精華匯集一冊 股神巴菲特於2024年股東信的追思：「查理是波克夏的建築師，我只是負責帶領施工；日復一日完成他畫的藍圖。」 2023 年 11 月 28 日，波克夏副董事長、傳奇投資哲學家查理．蒙格告別世界，享年九十九歲。",
       "publish_date": "2024年4月30日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T00:49:31.987278+08:00",
       "listed_at": "2026-12-01",
-      "category": "傳記回憶錄",
+      "category": "投資理財",
       "genre_tags": [
         "企業與金融",
         "金融與投資",
@@ -1160,7 +1161,8 @@
         }
       },
       "avg_score": 4.45,
-      "short_affiliate_url": "https://reurl.cc/YG7vpL"
+      "short_affiliate_url": "https://reurl.cc/YG7vpL",
+      "category_manual_override": true
     },
     {
       "title": "蛤蟆先生去看心理師（暢銷300萬冊！英國心理諮商經典）",
