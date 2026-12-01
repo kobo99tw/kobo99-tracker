@@ -154,6 +154,21 @@
   },
   {
     "defaultSort": "order",
+    "file": "theme_kobo_top100_2026.json",
+    "headTitle": "Kobo 2026 年度百大暢銷榜",
+    "hide_after": "2027-02-28",
+    "key": "theme_kobo_top100_2026",
+    "label": "【Kobo 2026 年度百大】單本79折起至2/28",
+    "sale": "單本79折起至2/28止",
+    "seoDesc": "整理 Kobo 2026 年度百大暢銷榜（綜合榜），活動期間單本79折起（部分書籍不折扣）至2027/2/28，整合 Kobo、博客來、讀墨、Goodreads、Amazon 五大平台評分，方便讀者快速比較選購好書。",
+    "subtitle": "單本79折起至2/28止（部分書籍不折扣）",
+    "tabEmoji": "🏅",
+    "tabLabel": "2026百大",
+    "u1": "top100_2026",
+    "url": "https://www.kobo.com/tw/zh/p/tw-kobo-2026top100-all"
+  },
+  {
+    "defaultSort": "order",
     "file": "theme_kobo_top100.json",
     "headTitle": "Kobo歷年百大暢銷",
     "key": "theme_kobo_top100",
