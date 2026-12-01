@@ -544,7 +544,8 @@ async function shareBook(btn) {
     `📚《${d.title}》`,
     d.author ? `✍️ ${d.author}` : '',
     d.score !== 'null' ? `⭐ 綜合評分 ${d.score}` : '',
-    d.price ? `💰 Kobo 85折（原價 ${d.price}）` : '💰 Kobo 獨家 85折',
+    // 依這本書實際價格寫，不寫折數（各書單折數不同，部分書不打折）
+    d.price ? `💰 ${d.shop} ${d.pricelabel} NT$${d.price}${d.orig ? `（原價 NT$${d.orig}）` : ''}` : '',
     d.url ? `🔗 ${d.url}` : '',
   ].filter(Boolean).join('\n');
   if (navigator.share) {
@@ -834,13 +835,16 @@ function render() {
           data-isbn="${esc(book.isbn||'')}"
           data-title="${esc(book.title)}"
           data-price="${cartPrice}"
-          data-url="${esc(book.short_affiliate_url || buyUrl||'')}">🧮 ${cart555Has(book.isbn)?'已加入':'湊555'}</button>` : ''}
+          data-url="${esc(book.kobo_url || buyUrl||'')}">🧮 ${cart555Has(book.isbn)?'已加入':'湊555'}</button>` : ''}
         <button class="mark-btn m-share" onclick="shareBook(this)"
           data-title="${esc(book.title)}"
           data-author="${esc(book.author||'')}"
           data-score="${avg ? avg.toFixed(2) : 'null'}"
-          data-price="${esc(book.kobo_price||(book.daily_price?('NT$'+book.daily_price):'')||'')}"
-          data-url="${esc(book.short_affiliate_url || buyUrl||'')}">📤 分享</button>
+          data-price="${(hasRealDiscount ? saleAmt : (origAmt || saleAmt)) || ''}"
+          data-orig="${hasRealDiscount ? origAmt : ''}"
+          data-shop="${book.kobo_url ? 'Kobo' : book.product_url ? '博客來' : '讀墨'}"
+          data-pricelabel="${book.kobo_url ? '現價' : '特價'}"
+          data-url="${esc(buyUrl||'')}">📤 分享</button>
         <span class="score-badge ${cls}"${avg && avgCount < 30 ? ` title="評分人數較少（${avgCount}人），僅供參考"` : ''}>${avg ? avg.toFixed(2) : "—"}${avg && avgCount < 30 ? '<span style="font-size:.75em;opacity:.75"> ⚠</span>' : ''}</span>
       </div>`;
 

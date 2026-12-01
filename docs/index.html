@@ -880,13 +880,13 @@ function render() {
           data-isbn="${esc(book.isbn||'')}"
           data-title="${esc(book.title)}"
           data-price="99"
-          data-url="${esc(book.short_affiliate_url || rakutenDeepLink(book.kobo_url, week99Iso(book))||'')}">🧮 ${cart555Has(book.isbn)?'已加入':'湊555'}</button>` : ''}
+          data-url="${esc(book.kobo_url||'')}">🧮 ${cart555Has(book.isbn)?'已加入':'湊555'}</button>` : ''}
         <button class="mark-btn m-share" onclick="shareBook(this)"
           data-title="${esc(book.title)}"
           data-author="${esc(book.author||'')}"
           data-score="${avg ? avg.toFixed(2) : 'null'}"
           data-price="${esc(book.kobo_price||'')}"
-          data-url="${esc(book.short_affiliate_url || rakutenDeepLink(book.kobo_url, week99Iso(book))||'')}">📤 分享</button>
+          data-url="${esc(rakutenDeepLink(book.kobo_url, week99Iso(book))||'')}">📤 分享</button>
         <span class="score-badge ${cls}"${avg && avgCount < 30 ? ` title="評分人數較少（${avgCount}人），僅供參考"` : ''}>${avg ? avg.toFixed(2) : "—"}${avg && avgCount < 30 ? '<span style="font-size:.75em;opacity:.75"> ⚠</span>' : ''}</span>
       </div>`;
 
