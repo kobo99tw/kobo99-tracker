@@ -12622,15 +12622,15 @@
         },
         "amazon_com": {
           "score": 4.4,
-          "count": 12085,
-          "url": "https://www.amazon.com/The-Undoing-Project-Michael-Lewis-audiobook/dp/B01KBM82M4/ref=sr_1_1"
+          "count": 12128,
+          "url": "https://www.amazon.com/dp/B01GI6S7EK"
         }
       },
       "avg_score": 4.25,
       "short_affiliate_url": "https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FE3i5zsRi9Ty7s7tWASwhNg",
       "category": "傳記回憶錄",
       "category_manual_override": true,
-      "last_updated": "2026-09-02T21:07:33.124109+08:00",
+      "last_updated": "2026-12-01T21:42:09.413240+08:00",
       "price_source": "kobo",
       "listed_at": "2026-09-02"
     },

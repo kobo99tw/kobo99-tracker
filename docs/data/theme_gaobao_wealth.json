@@ -1582,13 +1582,13 @@
         },
         "amazon_com": {
           "score": 4.6,
-          "count": 2559,
-          "url": "https://www.amazon.com/FAKE-Robert-T-Kiyosaki-audiobook/dp/B07QBDBQMY/ref=sr_1_1"
+          "count": 2575,
+          "url": "https://www.amazon.com/dp/1612680844"
         }
       },
       "avg_score": 4.12,
       "short_affiliate_url": "https://reurl.cc/rkvz1x",
-      "last_updated": "2026-09-02T23:45:41.094911+08:00",
+      "last_updated": "2026-12-01T21:42:08.303717+08:00",
       "price_source": "kobo",
       "category": "投資理財",
       "category_manual_override": true,

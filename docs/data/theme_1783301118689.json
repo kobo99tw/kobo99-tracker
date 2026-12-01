@@ -415,24 +415,25 @@
           "url": "https://readmoo.com/book/210272555000101"
         },
         "goodreads": {
-          "score": 4.31,
-          "count": 1269556,
-          "url": "https://www.goodreads.com/book/show/34689759-gone-with-the-wind?from_search=true&from_srp=true&qid=Rlj8xCbLQK&rank=1",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B00YXJ6GWK/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": false
+          "score": 4.32,
+          "count": 1275872,
+          "url": "https://www.goodreads.com/book/show/18405",
+          "note": "manual-verified",
+          "confidence": 100,
+          "cross_validated": false,
+          "amazon_url": "https://www.amazon.com/dp/B000XGMTWS"
         },
         "amazon_com": {
-          "score": 4.6,
-          "count": 1366,
-          "url": "https://www.amazon.com/gp/product/B00YXJ6GWK/ref=x_gr_bb_kindle"
+          "score": 4.8,
+          "count": 21137,
+          "url": "https://www.amazon.com/dp/B000XGMTWS"
         }
       },
-      "avg_score": 4.3,
+      "avg_score": 4.35,
       "short_affiliate_url": "https://reurl.cc/qaz1yp",
       "original_author": "Margaret Munnerlyn Mitchell",
-      "listed_at": "2026-07-06"
+      "listed_at": "2026-07-06",
+      "last_updated": "2026-12-01T21:42:07.212967+08:00"
     },
     {
       "title": "我可能錯了：森林智者的最後一堂人生課【瑞典每30人就1人閱讀．韓國2022讀者最愛年度之書】",
