@@ -16,7 +16,7 @@
       "sale_end": "",
       "description": "2024**美國國家圖書獎翻譯文學大獎 2021臺灣金鼎獎文學圖書獎 「我們一起吃遍臺島吧！」**――青山千鶴子（日本九州小說家） 「這個世間，再也沒有比自以為是的善意更難拒絕的燙手山芋了。",
       "publish_date": "2020年3月31日",
-      "last_updated": "2026-12-01T19:20:13.276165+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "genre_tags": [
         "小說與文學",
@@ -57,7 +57,8 @@
       },
       "avg_score": 4.43,
       "short_affiliate_url": "https://reurl.cc/EW8reg",
-      "category": "小說文學"
+      "category": "小說文學",
+      "category_manual_override": true
     },
     {
       "title": "納瓦爾寶典：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
@@ -73,7 +74,7 @@
       "sale_end": "",
       "description": "暢銷全球45國、美版熱賣40萬冊，數百萬人因此改變一生 致富不是靠運氣，幸福也不是從天而降。累積財富和幸福生活，是你可以學習的技能。",
       "publish_date": "2024年1月4日",
-      "last_updated": "2026-12-01T19:20:13.276165+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "投資理財",
       "genre_tags": [
@@ -112,7 +113,8 @@
         }
       },
       "avg_score": 4.51,
-      "short_affiliate_url": "https://reurl.cc/env3AM"
+      "short_affiliate_url": "https://reurl.cc/env3AM",
+      "category_manual_override": true
     },
     {
       "title": "Rewire-神經可塑性：用神經科學突破行為模式迴圈:終結焦慮、恐慌和憂鬱:實現最佳的心理健康",
@@ -128,7 +130,7 @@
       "sale_end": "",
       "description": "無法控制的焦慮、恐慌和憂鬱……「大腦發生了什麼事？」◤一本植根於神經科學的實用指南◢提供可操作性的建議，有效提升生活、關係和事業，並培養信賴自己的能力。",
       "publish_date": "2024年5月30日",
-      "last_updated": "2026-12-01T19:20:13.276165+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -168,7 +170,8 @@
         }
       },
       "avg_score": 4.38,
-      "short_affiliate_url": "https://reurl.cc/Wyar7O"
+      "short_affiliate_url": "https://reurl.cc/Wyar7O",
+      "category_manual_override": true
     },
     {
       "title": "絕叫【日本推理四大獎、現象級小說經典復活！】",
@@ -756,7 +759,7 @@
       "sale_end": "",
       "description": "「人生沒什麼不好，但好像缺了什麼......。」─讀完這本書，你就不再是本來的你─ 不要害怕做自己想做的事，成為想成為的人。",
       "publish_date": "2025年2月27日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "人生思考",
       "genre_tags": [
@@ -798,7 +801,8 @@
         }
       },
       "avg_score": 4.0,
-      "short_affiliate_url": "https://reurl.cc/kkN1gK"
+      "short_affiliate_url": "https://reurl.cc/kkN1gK",
+      "category_manual_override": true
     },
     {
       "title": "我可能錯了：森林智者的最後一堂人生課【瑞典每30人就1人閱讀．韓國2022讀者最愛年度之書】",
@@ -1060,7 +1064,7 @@
       "sale_end": "",
       "description": "關於金錢、歷史與人性不變的23件事 全球暢銷書《致富心態》作者全新力作 迎接難以預測的未來與種種人生挑戰最有效的新工具 人們在設立投資計畫時，都講求精確的數據、對未來的預測，以及合乎常理的邏輯。但是，我們很常看到的狀況是：結果不如預期、受到情緒影響而更動計畫、預測完全失準，或是被突如其來的事件給打擊。",
       "publish_date": "2024年2月1日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "投資理財",
       "genre_tags": [
@@ -1102,7 +1106,8 @@
         }
       },
       "avg_score": 4.47,
-      "short_affiliate_url": "https://reurl.cc/ZEaAvp"
+      "short_affiliate_url": "https://reurl.cc/ZEaAvp",
+      "category_manual_override": true
     },
     {
       "title": "窮查理的普通常識（紀念典藏版）：巴菲特50年智慧合夥人查理．蒙格的人生哲學",
@@ -1178,7 +1183,7 @@
       "sale_end": "",
       "description": "心理諮商創舉取材自英國童話《柳林中的風聲》完美結合心理學的經典之作授權10個語言版本，自1997年起長銷20多年 ──────── 只要我們的情緒真正獲得理解，就能有成長的機會 ──────── 藉由蛤蟆先生和心理師的10次諮商，演繹心理諮商全過程，見證療癒與改變的發生。",
       "publish_date": "2022年1月26日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -1219,7 +1224,8 @@
         }
       },
       "avg_score": 4.55,
-      "short_affiliate_url": "https://reurl.cc/5Vk5z7"
+      "short_affiliate_url": "https://reurl.cc/5Vk5z7",
+      "category_manual_override": true
     },
     {
       "title": "花錢的藝術：打造富足人生的金錢心理學【附贈財富自由．實踐隨測卡圖】",
@@ -1291,9 +1297,9 @@
       "sale_end": "",
       "description": "感動100,000,000人、享譽全球的勵志大師重磅力作！榮獲2023年Storytel Awards****最佳非文學有聲書！",
       "publish_date": "2024年12月30日",
-      "last_updated": "2026-12-01T21:19:27.617162+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
-      "category": "人生思考",
+      "category": "身心健康",
       "genre_tags": [
         "非小說",
         "科學與自然",
@@ -1334,7 +1340,8 @@
         }
       },
       "avg_score": 4.29,
-      "short_affiliate_url": "https://reurl.cc/69VZMy"
+      "short_affiliate_url": "https://reurl.cc/69VZMy",
+      "category_manual_override": true
     },
     {
       "title": "持續買進：資料科學家的投資終極解答，存錢及致富的實證方法",
@@ -1350,7 +1357,7 @@
       "sale_end": "",
       "description": "聽說「逢低買進」是投資穩賺策略？千萬別為了抄底，浪費時間在市場外觀望， 《原子習慣》、《致富心態》作者一致強推， BookAuthority評選2022年最佳財經書 「等待抄底好時機」、「不要把雞蛋放在同一個籃子裡」、「低買高賣」……投資世界充滿了豐富的詞彙、睿智的專家，提出各種穩賺策略。",
       "publish_date": "2023年5月30日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "投資理財",
       "genre_tags": [
@@ -1396,7 +1403,8 @@
         }
       },
       "avg_score": 4.49,
-      "short_affiliate_url": "https://reurl.cc/1MjZEY"
+      "short_affiliate_url": "https://reurl.cc/1MjZEY",
+      "category_manual_override": true
     },
     {
       "title": "原子習慣：細微改變帶來巨大成就的實證法則",
@@ -1412,7 +1420,7 @@
       "sale_end": "",
       "description": "每天都進步1%，一年後，你會進步37倍；每天都退步1%，一年後，你會弱化到趨近於0！你的一點小改變、一個好習慣，將會產生複利效應，如滾雪球般，為你帶來豐碩的人生成果！",
       "publish_date": "2019年6月1日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "高效習慣",
       "genre_tags": [
@@ -1454,7 +1462,8 @@
         }
       },
       "avg_score": 4.64,
-      "short_affiliate_url": "https://reurl.cc/gxk23z"
+      "short_affiliate_url": "https://reurl.cc/gxk23z",
+      "category_manual_override": true
     },
     {
       "title": "金剛經白話講座：放下的人生修行",
@@ -1585,7 +1594,7 @@
       "sale_end": "",
       "description": "「麗群正是這樣的，資質穠豔幽美，可是那美裡面暗暗滲著涼氣。她的文字溫煦如日，速如風雨。",
       "publish_date": "2024年7月26日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -1628,7 +1637,8 @@
         }
       },
       "avg_score": 4.29,
-      "short_affiliate_url": "https://reurl.cc/LVjmgX"
+      "short_affiliate_url": "https://reurl.cc/LVjmgX",
+      "category_manual_override": true
     },
     {
       "title": "莫斯科紳士",
@@ -1701,7 +1711,7 @@
       "sale_end": "",
       "description": "全球暢銷書《持續買進》作者最新續作！6大階層完整布局、一生受用的「財富階梯」你的理財方法，適合現在的人生階段和口袋深度嗎？",
       "publish_date": "2026年5月1日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "投資理財",
       "genre_tags": [
@@ -1746,7 +1756,8 @@
         }
       },
       "avg_score": 4.35,
-      "short_affiliate_url": "https://reurl.cc/bq42gl"
+      "short_affiliate_url": "https://reurl.cc/bq42gl",
+      "category_manual_override": true
     },
     {
       "title": "克里姆林宮的餐桌",
@@ -1762,7 +1773,7 @@
       "sale_end": "",
       "description": "魚子醬、伏特加、羅宋湯……誰說美食歸美食，政治歸政治？在戰鬥民族的偉大國度，每塊豬排都得為國家服務！",
       "publish_date": "2023年2月1日",
-      "last_updated": "2026-12-01T21:19:28.820497+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "知識人文",
       "genre_tags": [
@@ -1803,7 +1814,8 @@
         }
       },
       "avg_score": 4.38,
-      "short_affiliate_url": "https://reurl.cc/4q51Oj"
+      "short_affiliate_url": "https://reurl.cc/4q51Oj",
+      "category_manual_override": true
     },
     {
       "title": "極限返航",
@@ -1819,7 +1831,7 @@
       "sale_end": "",
       "description": "──── 在極限的恐懼中出航，在無私的愛中返航 ────繼《火星任務》、《月球城市》後，寫實派科幻大師安迪．威爾最新曠世巨作！",
       "publish_date": "2022年2月25日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "科幻奇幻",
       "genre_tags": [
@@ -1859,7 +1871,8 @@
         }
       },
       "avg_score": 4.61,
-      "short_affiliate_url": "https://reurl.cc/3RroWX"
+      "short_affiliate_url": "https://reurl.cc/3RroWX",
+      "category_manual_override": true
     },
     {
       "title": "早安，我心中的怪物：一個心理師與五顆破碎心靈的相互啟蒙，看他們從情感失能到學會感受、走出童年創傷的重生之路",
@@ -2048,7 +2061,7 @@
       "sale_end": "",
       "description": "一本追殺小學同學，對戰他人記憶的回憶錄， 埋藏一部挖掘成長秘密的小說，那些我們封存時刻成永恆的嘗試。一旦有了不朽的念頭，大家都得進烤箱。",
       "publish_date": "2024年7月1日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -2087,7 +2100,8 @@
         }
       },
       "avg_score": 4.27,
-      "short_affiliate_url": "https://reurl.cc/QmnLg2"
+      "short_affiliate_url": "https://reurl.cc/QmnLg2",
+      "category_manual_override": true
     },
     {
       "title": "眾神之島2",
@@ -2159,7 +2173,7 @@
       "sale_end": "",
       "description": "《我們最幸福：北韓人民的真實生活》作者最新力作！！入圍巴美列捷福（Baillie Gifford Prize）非虛構寫作獎、《紐約時報》年度最佳好書這次，芭芭拉．德米克聚焦在中國數一數二最難潛入的地方──阿壩，探究今日在中國邊緣生活的藏人，究竟變成了什麼樣子？中國究竟急於隱瞞哪些事情？",
       "publish_date": "2021年6月29日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "知識人文",
       "genre_tags": [
@@ -2198,7 +2212,8 @@
         }
       },
       "avg_score": 4.48,
-      "short_affiliate_url": "https://reurl.cc/Nn1Agn"
+      "short_affiliate_url": "https://reurl.cc/Nn1Agn",
+      "category_manual_override": true
     },
     {
       "title": "各種悲傷：失眠、幽閉恐懼、家有膽小狗⋯⋯瑣碎到難以啟齒的小困擾與小怪癖【短篇故事集】",
@@ -2214,7 +2229,7 @@
       "sale_end": "",
       "description": "德國《明鏡週刊》暢銷書榜3銷售突破300,000冊 我和維澤小姐都是失眠專家。從小在我內心的畫面，從來就沒有毛茸茸的小羊跳過柵欄。",
       "publish_date": "2024年11月28日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -2253,7 +2268,8 @@
         }
       },
       "avg_score": 4.17,
-      "short_affiliate_url": "https://reurl.cc/R8nrgD"
+      "short_affiliate_url": "https://reurl.cc/R8nrgD",
+      "category_manual_override": true
     },
     {
       "title": "深刻認識一個人：發現自己與他人的非凡之處",
@@ -2269,7 +2285,7 @@
       "sale_end": "",
       "description": "────本書是你給他人和自己的終極禮物──── 《成為更好的你》《第二座山》作者大衛．布魯克斯 Amazon網路書店年度編輯選書、人際關係Top1 Amazon網路書店超過1,600位讀者五星推薦 《紐約時報》《華爾街日報》《今日美國》暢銷書 一個人的品格高下，就看他日常怎麼與人互動。說來簡單，就是讓人覺得自己被看見、被理解。",
       "publish_date": "2024年4月30日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -2311,7 +2327,8 @@
         }
       },
       "avg_score": 4.28,
-      "short_affiliate_url": "https://reurl.cc/qoz523"
+      "short_affiliate_url": "https://reurl.cc/qoz523",
+      "category_manual_override": true
     },
     {
       "title": "家弒服務",
@@ -2327,9 +2344,9 @@
       "sale_end": "",
       "description": "這家很有事！找來陌生人共住，看似家務有幫手，但，究竟是羊入狼群，或是引狼入室？ 全球最大閱讀網站Goodreads 破30萬讀者熱評：我每猜必錯，這種逆轉體驗太刺激！ 盧建彰、陳祖安、冬陽、B編──激動推薦 警告！可能誘發久坐追讀強迫症，慎選舒適姿勢。",
       "publish_date": "2023年7月1日",
-      "last_updated": "2026-12-01T21:19:31.260326+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
-      "category": "小說文學",
+      "category": "推理懸疑",
       "genre_tags": [
         "小說與文學",
         "恐怖小說"
@@ -2366,7 +2383,8 @@
         }
       },
       "avg_score": 4.42,
-      "short_affiliate_url": "https://reurl.cc/V7pDgQ"
+      "short_affiliate_url": "https://reurl.cc/V7pDgQ",
+      "category_manual_override": true
     },
     {
       "title": "眾神之島3",
@@ -2781,7 +2799,7 @@
       "sale_end": "",
       "description": "2015年曼布克獎決選小說四個男人30年的友誼 × 一部「從回憶中存活」的冒險史詩 人要如何去原諒自己的過去，以及自己無從選擇的成長環境？人為什麼要執著於只會引發苦痛的某個地方、某種心理狀態？",
       "publish_date": "2017年11月1日",
-      "last_updated": "2026-12-01T19:33:48.273729+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -2820,7 +2838,8 @@
         }
       },
       "avg_score": 4.44,
-      "short_affiliate_url": "https://reurl.cc/llko26"
+      "short_affiliate_url": "https://reurl.cc/llko26",
+      "category_manual_override": true
     },
     {
       "title": "集合體",
@@ -3059,7 +3078,7 @@
       "sale_end": "",
       "description": "＊新增作者訪談與彩頁，首次公開達賴喇嘛與屠圖主教會面旅程珍藏照片 「面臨今日的諸多問題，我們更需要上一世紀的兩位傑出領袖的智慧。達賴喇嘛與屠圖大主教展現的精神與智慧，能指引我們在逆境與痛苦中找到喜悅與希望。",
       "publish_date": "2022年7月6日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "人生思考",
       "genre_tags": [
@@ -3098,7 +3117,8 @@
           "url": "https://www.amazon.com/-/zh_TW/Dalai-Lama-ebook/dp/B01CZCW34Q/ref=sr_1_1"
         }
       },
-      "avg_score": 4.53
+      "avg_score": 4.53,
+      "category_manual_override": true
     },
     {
       "title": "你就是困住自己的那座山:終結自我破壞，實現自我控制",
@@ -3114,7 +3134,7 @@
       "sale_end": "",
       "description": "亞馬遜Kindle 萬人重點劃線台灣讀者書評 熱烈串流國際好評 聲浪不斷獻給攀越人生高山的你，與「自己的山」和解  作者透過本書向我提出了一個問題：是什麼？還有誰？",
       "publish_date": "2024年7月1日",
-      "last_updated": "2026-12-01T23:49:20.375530+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -3155,7 +3175,8 @@
           "url": "https://www.amazon.com/dp/B089DQRDSV"
         }
       },
-      "avg_score": 4.22
+      "avg_score": 4.22,
+      "category_manual_override": true
     },
     {
       "title": "厄蘇利納",
@@ -3401,7 +3422,7 @@
       "sale_end": "",
       "description": "懂一點經濟學，是掌控人生的武器！在重要的時刻，讓思維邏輯有更高的格局，做出更好的選擇。",
       "publish_date": "2018年12月7日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "genre_tags": [
         "企業與金融",
@@ -3440,7 +3461,8 @@
         }
       },
       "avg_score": 4.3,
-      "category": "知識人文"
+      "category": "知識人文",
+      "category_manual_override": true
     },
     {
       "title": "別把你的錢留到死：懂得花錢，是最好的投資——理想人生的9大財務思維",
@@ -3456,7 +3478,7 @@
       "sale_end": "",
       "description": "你是否想過，在你死前沒把錢花光都是浪費？ 如何在時間、健康與金錢之間取得平衡？ 「死前財產歸零」（Die with Zero）是最佳財務策略，更是全新的人生腳本！",
       "publish_date": "2023年9月1日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "投資理財",
       "genre_tags": [
@@ -3503,7 +3525,8 @@
           "url": "https://www.amazon.com/gp/product/B07T5LSF1J/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.28
+      "avg_score": 4.28,
+      "category_manual_override": true
     },
     {
       "title": "告訴我，你是怎麼死的：醫檢處的兩年日常、驗屍檯上的兩百六十二具遺體，菜鳥法醫的血淚養成記",
@@ -3631,7 +3654,7 @@
       "sale_end": "",
       "description": "《人類大歷史》為什麼能夠在國際暢銷書榜上爆衝？原因很簡單，它處理的是歷史的大問題、現代世界的大問題， 而且，它的寫作風格是刻骨銘心的生動。",
       "publish_date": "2022年10月27日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "知識人文",
       "genre_tags": [
@@ -3672,7 +3695,8 @@
           "url": "https://www.amazon.com/-/zh_TW/Yuval-Noah-Harari-ebook/dp/B00ICN066A/ref=sr_1_1"
         }
       },
-      "avg_score": 4.44
+      "avg_score": 4.44,
+      "category_manual_override": true
     },
     {
       "title": "前男友的遺書",
@@ -3688,7 +3712,7 @@
       "sale_end": "",
       "description": "『這本推理小說了不起！』大賞受賞作熱銷突破50萬部甫上市即擠下東野圭吾《迷宮裡的魔術師》 榮登日本亞馬遜推理小說榜No.1怪物級新人／29歲女律師 新川帆立 新世代遺產繼承推理作 評審委員一致高度評價角色鮮明的女律師故事。",
       "publish_date": "2021年12月20日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "推理懸疑",
       "genre_tags": [
@@ -3725,7 +3749,8 @@
           "url": "https://www.amazon.co.jp/-/zh/dp/B08QDFG9DN/ref=sr_1_1"
         }
       },
-      "avg_score": 4.03
+      "avg_score": 4.03,
+      "category_manual_override": true
     },
     {
       "title": "蕉葉與樹的約定",
@@ -3915,7 +3940,7 @@
       "sale_end": "",
       "description": "劍橋學霸，首次公開人生管理術克服拖延，突破倦怠，一年後贏回理想的生活！Google X前商務長、《僧人心態》《深度工作力》作者一致推薦亞馬遜書店編輯選評最佳圖書蟬聯紐約時報暢銷榜，版權售出２９國英、美亞馬遜累積近３０００則高分好評Goodreads上累積５０００則高分好評蟬聯誠品外文館「商業趨勢類」前３名博客來外文館編輯推薦選書 自律+吃苦沒有用，努力不等於效率！",
       "publish_date": "2024年3月29日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "高效習慣",
       "genre_tags": [
@@ -3954,7 +3979,8 @@
           "url": "https://www.amazon.com/gp/product/B0BQGKNHW1/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.3
+      "avg_score": 4.3,
+      "category_manual_override": true
     },
     {
       "title": "底層邏輯：看清這個世界的底牌",
@@ -3970,7 +3996,7 @@
       "sale_end": "",
       "description": "事實是最不容易產生爭議的客觀存在嗎？ 或許，我們對事實的瞭解，還不夠全面。 或許，我們是被表象或經驗欺騙、迷惑，導致看不透事情的本質。 唯有透過「底層邏輯+環境變數」， 才能讓你在千變萬化的世界中，認清所有真相！ 當一個人持有的不是觀點而是立場時，你應該做的事情，是對他說「It’s good for you」（這對你有益）。",
       "publish_date": "2022年3月25日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "決策思維",
       "genre_tags": [
@@ -4010,7 +4036,8 @@
           "url": "https://www.amazon.com/gp/product/B09XQ81WTT/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.07
+      "avg_score": 4.07,
+      "category_manual_override": true
     },
     {
       "title": "像這樣的小事",
@@ -4026,7 +4053,7 @@
       "sale_end": "",
       "description": "在表面和諧中不尋常地展示日常生活的暴力。入選《紐約時報》21世紀百大圖書 寫得如此簡潔、如此清晰需要大量的時間和技巧。",
       "publish_date": "2024年12月13日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -4065,7 +4092,8 @@
           "url": "https://www.amazon.com/-/zh_TW/Small-things-these-Claire-Keegan/dp/0571368700/ref=sr_1_2"
         }
       },
-      "avg_score": 4.31
+      "avg_score": 4.31,
+      "category_manual_override": true
     },
     {
       "title": "反脆弱",
@@ -4081,9 +4109,9 @@
       "sale_end": "",
       "description": "殺不死我的，使我更強大。既然黑天鵝事件無法避免，那就想辦法從中獲取最大利益 每一件事情都會從波動得到利益或承受損失。",
       "publish_date": "2013年7月1日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:30:47.547789+08:00",
       "listed_at": "2026-12-01",
-      "category": "投資理財",
+      "category": "決策思維",
       "genre_tags": [
         "企業與金融",
         "金融與投資",
@@ -4120,7 +4148,8 @@
           "url": "https://www.amazon.com/dp/B0083DJWGO"
         }
       },
-      "avg_score": 4.21
+      "avg_score": 4.21,
+      "category_manual_override": true
     },
     {
       "title": "槓桿ETF投資法",
@@ -4367,7 +4396,7 @@
       "sale_end": "",
       "description": "當《奧德賽》遇上電影名導諾蘭神話、戰爭與人性的終極銀幕召喚 企鵝出版社暢銷八十年英譯全本＼重現荷馬史詩的不朽中譯經典版／ 他不是在航行，就是在回家的路上。而一個人要走多遠，才能回到自己身上？",
       "publish_date": "2026年6月25日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -4408,7 +4437,8 @@
           "url": "https://www.amazon.com/-/zh_TW/Odyssey-Homer/dp/0393356256/ref=sr_1_2"
         }
       },
-      "avg_score": 4.21
+      "avg_score": 4.21,
+      "category_manual_override": true
     },
     {
       "title": "強風吹拂（二版）",
@@ -4424,7 +4454,7 @@
       "sale_end": "",
       "description": "直木賞名作家三浦紫苑費時六年採訪、創作之超大型代表作！改編同名漫畫、電影、廣播劇、舞臺劇、動畫，全面攻佔日本出版界與影視、表演界！",
       "publish_date": "2022年10月6日",
-      "last_updated": "2026-12-01T23:49:29.151598+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -4462,7 +4492,8 @@
           "url": "https://www.amazon.co.jp/-/zh/dp/4101167583/ref=sr_1_1"
         }
       },
-      "avg_score": 4.57
+      "avg_score": 4.57,
+      "category_manual_override": true
     },
     {
       "title": "八尺門的辯護人(鏡文學百萬影視小說大獎首獎",
@@ -4478,9 +4509,9 @@
       "sale_end": "",
       "description": "槍響前，他必須找到拯救被告的方法。一艘遠洋漁船，承載著一樁滅門命案的祕密；為了找出真相、伸張正義，賭上的可能是整個國家的命運 評審一致盛讚！",
       "publish_date": "2021年12月10日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:30:47.547789+08:00",
       "listed_at": "2026-12-01",
-      "category": "小說文學",
+      "category": "推理懸疑",
       "genre_tags": [
         "小說與文學"
       ],
@@ -4515,7 +4546,8 @@
           "url": "https://www.amazon.com/gp/product/B0CTCCRK27/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.46
+      "avg_score": 4.46,
+      "category_manual_override": true
     },
     {
       "title": "少年臺灣史 二○一九年增訂版",
@@ -4705,7 +4737,7 @@
       "sale_end": "",
       "description": "讓人生為之一變的全新經典，終於誕生！博客來立刻選書推薦，勵志類冠軍書，總榜No.2！",
       "publish_date": "2014年10月30日",
-      "last_updated": "2026-12-01T23:49:32.904951+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -4748,7 +4780,8 @@
           "url": "https://www.amazon.co.jp/dp/B00H7RACY8"
         }
       },
-      "avg_score": 4.5
+      "avg_score": 4.5,
+      "category_manual_override": true
     },
     {
       "title": "不便利的便利店",
@@ -4764,7 +4797,7 @@
       "sale_end": "",
       "description": "人生就是會有很多不便利、不舒服，這間有點慘澹的便利店，卻為我們撐起了閃閃發光的空間……",
       "publish_date": "2022年9月1日",
-      "last_updated": "2026-12-01T23:49:34.513593+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -4801,7 +4834,8 @@
           "url": "https://www.amazon.com/dp/B0DCZL2M1R"
         }
       },
-      "avg_score": 4.42
+      "avg_score": 4.42,
+      "category_manual_override": true
     },
     {
       "title": "山茶花文具店",
@@ -4817,7 +4851,7 @@
       "sale_end": "",
       "description": "超越森見登美彥、西加奈子、原田舞葉等知名作家，榮獲2017本屋大賞TOP 4的暖心物語！作者小川糸以自己在鎌倉居住的經驗為基礎打造的最新長篇作品！",
       "publish_date": "2017年8月1日",
-      "last_updated": "2026-12-01T23:49:35.751522+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -4857,7 +4891,8 @@
           "url": "https://www.amazon.co.jp/dp/4344029275"
         }
       },
-      "avg_score": 4.45
+      "avg_score": 4.45,
+      "category_manual_override": true
     },
     {
       "title": "做自己的生命設計師：史丹佛最夯的生涯規畫課，用「設計思考」重擬問題，打造全新生命藍圖",
@@ -4873,7 +4908,7 @@
       "sale_end": "",
       "description": "終於，有一本書要教我們如何打造人生，更貼切的說法是「設計」人生。任何年齡、任何人生階段都適用── 《商業周刊》第1510期獨家書摘。",
       "publish_date": "2016年11月1日",
-      "last_updated": "2026-12-01T23:49:37.263829+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "人生思考",
       "genre_tags": [
@@ -4911,7 +4946,8 @@
           "url": "https://www.amazon.com/gp/product/B01BJSRSEC/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.36
+      "avg_score": 4.36,
+      "category_manual_override": true
     },
     {
       "title": "香水【出版40週年紀念版】：此生必讀的氣味文學經典",
@@ -5215,7 +5251,7 @@
       "sale_end": "",
       "description": "歐洲下載次數TOP1！美國、愛爾蘭、澳洲和中東地區商業類Podcast排名前列「The Diary Of A CEO」主持人★入選《富比士》30歲以下傑出青年榜★累計市值超過10億美元，四家業界頂尖企業的首席執行長及創辦人★Y世代執行長──史蒂文．巴列特無私分享成功的祕密 *****************************************榮登《華爾街日報》、《星期日泰晤士報》暢銷榜",
       "publish_date": "2024年7月17日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "職場經營",
       "genre_tags": [
@@ -5253,7 +5289,8 @@
           "url": "https://www.amazon.com/gp/product/B0C48MCGXL/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.37
+      "avg_score": 4.37,
+      "category_manual_override": true
     },
     {
       "title": "多巴胺國度：在縱慾年代找到身心平衡",
@@ -5269,7 +5306,7 @@
       "sale_end": "",
       "description": "揭露人們在慾望國度中的瘋狂歷險、所付出的代價，以及，如何平安歸來。我們身處誘惑太多的時代，早已成癮卻無法自拔。",
       "publish_date": "2023年3月2日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "情緒心理",
       "genre_tags": [
@@ -5310,7 +5347,8 @@
           "url": "https://www.amazon.com/gp/product/B08KPKHVXQ/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.24
+      "avg_score": 4.24,
+      "category_manual_override": true
     },
     {
       "title": "槍炮、病菌與鋼鐵：人類社會的命運‧25週年暢銷紀念版",
@@ -5326,7 +5364,7 @@
       "sale_end": "",
       "description": "歷史上到底發生了什麼事，讓世界這麼不平等？「我們這個時代的達爾文」賈德‧戴蒙經典不墜之作最具原創性與影響力的一萬三千年人類簡史 榮獲普立茲獎、英國皇家學會科學圖書獎、紐約時報暢銷書36國語言譯本，全球銷售超過數百萬冊 為什麼現代社會中的財富和權力分配，是以今日此種面貌呈現？",
       "publish_date": "2019年8月9日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "知識人文",
       "genre_tags": [
@@ -5366,7 +5404,8 @@
           "url": "https://www.amazon.com/-/zh_TW/Jared-Diamond-Ph-D-ebook/dp/B06X1CT33R/ref=sr_1_1"
         }
       },
-      "avg_score": 4.41
+      "avg_score": 4.41,
+      "category_manual_override": true
     },
     {
       "title": "早餐店阿姨什麼都記得住：早安，今天的鬼故事加點洋蔥嗎？",
@@ -5382,7 +5421,7 @@
       "sale_end": "",
       "description": "PTT百萬爆文作者 路邊攤臉書120萬觸及爆文同名新書走進平凡的早餐店，穿越時間與空間，人鬼溫情互動。前一秒不可思議、下一秒感動爆淚！",
       "publish_date": "2024年12月27日",
-      "last_updated": "2026-12-01T22:40:04.294658+08:00",
+      "last_updated": "2026-12-02T01:27:51.018724+08:00",
       "listed_at": "2026-12-01",
       "category": "小說文學",
       "genre_tags": [
@@ -5420,7 +5459,8 @@
           "url": "https://www.amazon.com/-/zh_TW/%E8%B7%AF%E9%82%8A%E6%94%A4-ebook/dp/B0DR87NPM5/ref=sr_1_1"
         }
       },
-      "avg_score": 4.2
+      "avg_score": 4.2,
+      "category_manual_override": true
     },
     {
       "title": "頭腦好的人說話前思考的事：第一本！將「思考維度」融入於「溝通法則」的工具書",
