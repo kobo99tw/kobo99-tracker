@@ -1,156 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-11-29T22:16:28.969607+08:00",
+  "updated_at": "2026-12-03T00:58:03.674618+08:00",
   "books": [
-    {
-      "title": "我得了不想上班的病：倦怠的5大解藥，從有毒工作中奪回你的人生",
-      "author": "艾米莉．巴列斯特羅斯",
-      "original_title": "The Cure for Burnout: How to Find Balance and Reclaim Your Life",
-      "original_author": "Emily Ballesteros",
-      "isbn": "9786264190992",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/53/E050255310.jpg&v=67cfb158k&w=1146&h=600",
-      "publish_date": "2025/02/21",
-      "date_start": "11/27",
-      "date_end": "11/29",
-      "date_label": "11/27(五)-11/29(日)",
-      "product_url": "https://www.books.com.tw/products/E050255310",
-      "daily_price": 66,
-      "daily_price_reg": 480,
-      "last_updated": "2026-11-29T22:16:28.969607+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 13,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050255310?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 46,
-          "url": "https://moo.im/a/twyLTX",
-          "raw_url": "https://readmoo.com/book/210375475000101"
-        },
-        "goodreads": {
-          "score": 4.07,
-          "count": 1900,
-          "url": "https://www.goodreads.com/book/show/185034564",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 88,
-          "url": "https://www.amazon.com/gp/product/B0CBBHLSKJ/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.24,
-      "short_affiliate_url": ""
-    },
-    {
-      "title": "時疫漢方養生事典：不再擔心流行病！提升免疫、加速痊癒、後遺症調理，遠離新冠、流感、腸鼻病毒與細菌感染",
-      "author": "鄒瑋倫",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786267149423",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/97/E050159710.jpg&v=64520671k&w=1146&h=600",
-      "publish_date": "2023/04/13",
-      "date_start": "11/27",
-      "date_end": "11/29",
-      "date_label": "11/27(五)-11/29(日)",
-      "product_url": "https://www.books.com.tw/products/E050159710",
-      "daily_price": 66,
-      "daily_price_reg": 420,
-      "last_updated": "2026-11-26T09:47:23.374921+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050159710?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/58fBHT",
-          "raw_url": "https://readmoo.com/book/210271867000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null,
-      "short_affiliate_url": ""
-    },
-    {
-      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
-      "author": "卡繆",
-      "original_title": "L’Etranger",
-      "original_author": "Albert Camus",
-      "isbn": "9789864894239",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
-      "publish_date": "2022/03/16",
-      "date_start": "12/3",
-      "date_end": "12/3",
-      "date_label": "12/3(四)",
-      "product_url": "https://www.books.com.tw/products/E050126111",
-      "daily_price": 99,
-      "daily_price_reg": 280,
-      "last_updated": "2026-11-29T22:26:40.284205+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 24,
-          "url": "https://moo.im/a/1bcfhE",
-          "raw_url": "https://readmoo.com/book/210220839000101"
-        },
-        "goodreads": {
-          "score": 4.03,
-          "count": 1558342,
-          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 13,
-          "url": "https://www.amazon.com/-/zh_TW/%E5%8D%A1%E7%B9%86%EF%BC%88Albert-Camus%EF%BC%89-ebook/dp/B087TR6XHY/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.15,
-      "short_affiliate_url": ""
-    },
     {
       "title": "最強圖解英文介系詞：一看秒懂！31種必考介系詞全解析，掌握閱讀．寫作．口說高分關鍵！",
       "author": "清水建二",
@@ -159,13 +10,13 @@
       "isbn": "9786264181150",
       "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/32/E050253288.jpg&v=67bec659k&w=1146&h=600",
       "publish_date": "2025/03/01",
-      "date_start": "12/2",
-      "date_end": "12/2",
-      "date_label": "12/2(三)",
+      "date_start": "12/3",
+      "date_end": "12/3",
+      "date_label": "12/3(四)",
       "product_url": "https://www.books.com.tw/products/E050253288",
       "daily_price": 99,
       "daily_price_reg": 399,
-      "last_updated": "2026-11-29T22:25:32.570451+08:00",
+      "last_updated": "2026-12-03T00:58:03.674618+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -175,7 +26,7 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050253288?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050253288?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": 5.0,
@@ -198,24 +49,121 @@
           "url": "https://www.amazon.co.jp/-/zh/dp/B09KTQGYPM/ref=sr_1_1"
         }
       },
-      "avg_score": 4.1,
-      "short_affiliate_url": ""
+      "avg_score": 4.1
     },
     {
-      "title": "認真的糟糕療法：中國篇",
-      "author": "光子",
+      "title": "一本書終結你的拖延症：透過「小行動」打開大腦的行動開關，懶人也能變身「行動派」的37個科學方法",
+      "author": "大平信孝",
+      "original_title": "やる気に頼らず「すぐやる人」になる37のコツ",
+      "original_author": null,
+      "isbn": "9789573299097",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/23/E050152315.jpg&v=63c7a162k&w=1146&h=600",
+      "publish_date": "2023/01/17",
+      "date_start": "12/5",
+      "date_end": "12/7",
+      "date_label": "12/5(六)-12/7(一)",
+      "product_url": "https://www.books.com.tw/products/E050152315",
+      "daily_price": 66,
+      "daily_price_reg": 300,
+      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 12,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050152315?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 165,
+          "url": "https://moo.im/a/4hpuXZ",
+          "raw_url": "https://readmoo.com/book/210260673000101"
+        },
+        "goodreads": {
+          "score": 3.23,
+          "count": 13,
+          "url": "https://www.goodreads.com/book/show/60484888",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/4761275723/ref=x_gr_bb_amazon",
+          "confidence": 80,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.1,
+          "count": 1627,
+          "url": "https://www.amazon.com/gp/product/4761275723/ref=x_gr_bb_amazon"
+        }
+      },
+      "avg_score": 4.15
+    },
+    {
+      "title": "慢步股市：給存股族的12個致富心法",
+      "author": "周文偉（華倫）",
       "original_title": "",
       "original_author": null,
-      "isbn": "9789864896332",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/14/E050131496.jpg&v=627496edk&w=1146&h=600",
-      "publish_date": "2022/05/09",
-      "date_start": "12/1",
-      "date_end": "12/1",
-      "date_label": "12/1(二)",
-      "product_url": "https://www.books.com.tw/products/E050131496",
+      "isbn": "9789860673296",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/014/97/E050149702.jpg&v=639ff8f4k&w=1146&h=600",
+      "publish_date": "2022/12/19",
+      "date_start": "12/5",
+      "date_end": "12/7",
+      "date_label": "12/5(六)-12/7(一)",
+      "product_url": "https://www.books.com.tw/products/E050149702",
+      "daily_price": 66,
+      "daily_price_reg": 380,
+      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 2.0,
+          "count": 7,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050149702?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 22,
+          "url": "https://moo.im/a/37pvxR",
+          "raw_url": "https://readmoo.com/book/210258017000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.amazon.com/-/zh_TW/%E5%91%A8%E6%96%87%E5%81%89-%E8%8F%AF%E5%80%AB-ebook/dp/B0C1NL97WJ/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.13
+    },
+    {
+      "title": "富人不說，卻默默在做的33件事【暢銷經典版】",
+      "author": "延埈赫",
+      "original_title": "사소한 차이",
+      "original_author": null,
+      "isbn": "9789861343761",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/08/E050120875.jpg&v=61e92491k&w=1146&h=600",
+      "publish_date": "2022/02/01",
+      "date_start": "12/4",
+      "date_end": "12/4",
+      "date_label": "12/4(五)",
+      "product_url": "https://www.books.com.tw/products/E050120875",
       "daily_price": 99,
-      "daily_price_reg": 450,
-      "last_updated": "2026-11-29T22:25:32.570451+08:00",
+      "daily_price_reg": 340,
+      "last_updated": "2026-12-03T00:58:03.674618+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -225,13 +173,13 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050131496?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050120875?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.4,
-          "count": 5,
-          "url": "https://moo.im/a/ruEHKL",
-          "raw_url": "https://readmoo.com/book/210230725000101"
+          "score": 3.3,
+          "count": 6,
+          "url": "https://moo.im/a/5ijowM",
+          "raw_url": "https://readmoo.com/book/210214345000101"
         },
         "goodreads": {
           "score": null,
@@ -248,24 +196,23 @@
           "url": ""
         }
       },
-      "avg_score": 4.18,
-      "short_affiliate_url": ""
+      "avg_score": 4.15
     },
     {
-      "title": "左撇子的隱形優勢：看過上萬人腦部影像的名醫教你將天賦才華發揮到120%的關鍵",
-      "author": "加藤俊德",
-      "original_title": "１万人の脳を見た名医が教える　すごい左利き - 選ばれた才能を１２０％活かす方法",
-      "original_author": null,
-      "isbn": "9789861366159",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/27/E050122715.jpg&v=62148453k&w=1146&h=600",
-      "publish_date": "2022/03/01",
-      "date_start": "11/30",
-      "date_end": "11/30",
-      "date_label": "11/30(一)",
-      "product_url": "https://www.books.com.tw/products/E050122715",
+      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
+      "author": "卡繆",
+      "original_title": "L’Etranger",
+      "original_author": "Albert Camus",
+      "isbn": "9789864894239",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
+      "publish_date": "2022/03/16",
+      "date_start": "12/3",
+      "date_end": "12/3",
+      "date_label": "12/3(四)",
+      "product_url": "https://www.books.com.tw/products/E050126111",
       "daily_price": 99,
-      "daily_price_reg": 320,
-      "last_updated": "2026-11-29T22:16:28.969607+08:00",
+      "daily_price_reg": 280,
+      "last_updated": "2026-12-03T00:58:03.674618+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -273,33 +220,32 @@
           "url": ""
         },
         "books_com": {
-          "score": 3.5,
-          "count": 5,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050122715?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.3,
-          "count": 36,
-          "url": "https://moo.im/a/6qCDGO",
-          "raw_url": "https://readmoo.com/book/210218093000101"
+          "score": 4.4,
+          "count": 24,
+          "url": "https://moo.im/a/1bcfhE",
+          "raw_url": "https://readmoo.com/book/210220839000101"
         },
         "goodreads": {
-          "score": 2.56,
-          "count": 4,
-          "url": "https://www.goodreads.com/book/isbn/9789861366159",
-          "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/9861366156/ref=x_gr_bb_amazon",
-          "confidence": 20,
+          "score": 4.03,
+          "count": 1564330,
+          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B0DHRLTG7J/ref=x_gr_bb_kindle",
+          "confidence": 90,
           "cross_validated": false
         },
         "amazon_com": {
-          "score": 4.1,
-          "count": 1060,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4478111391/ref=sr_1_1"
+          "score": 4.8,
+          "count": 13,
+          "url": "https://www.amazon.com/-/zh_TW/%E5%8D%A1%E7%B9%86%EF%BC%88Albert-Camus%EF%BC%89-ebook/dp/B087TR6XHY/ref=sr_1_1"
         }
       },
-      "avg_score": 4.1,
-      "short_affiliate_url": ""
+      "avg_score": 4.15
     }
   ]
 }
