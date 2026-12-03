@@ -1,22 +1,22 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-03T00:58:03.674618+08:00",
+  "updated_at": "2026-12-03T17:28:27.975823+08:00",
   "books": [
     {
-      "title": "最強圖解英文介系詞：一看秒懂！31種必考介系詞全解析，掌握閱讀．寫作．口說高分關鍵！",
-      "author": "清水建二",
-      "original_title": "イラストでイメージがつかめる 英語の前置詞使いわけ図鑑",
-      "original_author": null,
-      "isbn": "9786264181150",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/025/32/E050253288.jpg&v=67bec659k&w=1146&h=600",
-      "publish_date": "2025/03/01",
+      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
+      "author": "卡繆",
+      "original_title": "L’Etranger",
+      "original_author": "Albert Camus",
+      "isbn": "9789864894239",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
+      "publish_date": "2022/03/16",
       "date_start": "12/3",
       "date_end": "12/3",
       "date_label": "12/3(四)",
-      "product_url": "https://www.books.com.tw/products/E050253288",
+      "product_url": "https://www.books.com.tw/products/E050126111",
       "daily_price": 99,
-      "daily_price_reg": 399,
-      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "daily_price_reg": 280,
+      "last_updated": "2026-12-03T17:28:27.975823+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -24,32 +24,81 @@
           "url": ""
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050253288?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/5bkKVX",
-          "raw_url": "https://readmoo.com/book/210373738000101"
+          "score": 4.4,
+          "count": 24,
+          "url": "https://moo.im/a/1bcfhE",
+          "raw_url": "https://readmoo.com/book/210220839000101"
         },
         "goodreads": {
+          "score": 4.03,
+          "count": 1564651,
+          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B0DHRLTG7J/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 1296,
+          "url": "https://www.amazon.com/-/zh_TW/L%C3%89tranger-Albert-Camus/dp/207030602X/ref=sr_1_2"
+        }
+      },
+      "avg_score": 4.22
+    },
+    {
+      "title": "一如既往：不變的人性法則與致富心態",
+      "author": "摩根．豪瑟",
+      "original_title": "Same as Ever：A Guide to What Never Changes",
+      "original_author": "Morgan Housel",
+      "isbn": "9786263556379",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/019/91/E050199140.jpg&v=65a735c1k&w=1146&h=600",
+      "publish_date": "2024/02/02",
+      "date_start": "12/7",
+      "date_end": "12/7",
+      "date_label": "12/7(一)",
+      "product_url": "https://www.books.com.tw/products/E050199140",
+      "daily_price": 99,
+      "daily_price_reg": 450,
+      "last_updated": "2026-12-03T17:28:27.975823+08:00",
+      "ratings": {
+        "kobo": {
           "score": null,
           "count": 0,
-          "url": "",
-          "note": "無原文資訊",
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 79,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050199140?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.7,
+          "count": 715,
+          "url": "https://moo.im/a/8lLMOV",
+          "raw_url": "https://readmoo.com/book/210312800000101"
+        },
+        "goodreads": {
+          "score": 4.14,
+          "count": 27549,
+          "url": "https://www.goodreads.com/book/show/125116554",
+          "note": "title",
           "amazon_url": "",
-          "confidence": 20,
+          "confidence": 40,
           "cross_validated": null
         },
         "amazon_com": {
-          "score": 3.9,
-          "count": 51,
-          "url": "https://www.amazon.co.jp/-/zh/dp/B09KTQGYPM/ref=sr_1_1"
+          "score": 4.6,
+          "count": 6035,
+          "url": "https://www.amazon.com/-/zh_TW/Morgan-Housel-ebook/dp/B0C1685PDK/ref=sr_1_1"
         }
       },
-      "avg_score": 4.1
+      "avg_score": 4.44
     },
     {
       "title": "一本書終結你的拖延症：透過「小行動」打開大腦的行動開關，懶人也能變身「行動派」的37個科學方法",
@@ -65,7 +114,7 @@
       "product_url": "https://www.books.com.tw/products/E050152315",
       "daily_price": 66,
       "daily_price_reg": 300,
-      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "last_updated": "2026-12-03T17:28:27.975823+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -79,7 +128,7 @@
         },
         "readmoo": {
           "score": 4.5,
-          "count": 165,
+          "count": 166,
           "url": "https://moo.im/a/4hpuXZ",
           "raw_url": "https://readmoo.com/book/210260673000101"
         },
@@ -87,10 +136,10 @@
           "score": 3.23,
           "count": 13,
           "url": "https://www.goodreads.com/book/show/60484888",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/4761275723/ref=x_gr_bb_amazon",
+          "note": "re-fetch",
+          "amazon_url": "",
           "confidence": 80,
-          "cross_validated": true
+          "cross_validated": null
         },
         "amazon_com": {
           "score": 4.1,
@@ -114,7 +163,7 @@
       "product_url": "https://www.books.com.tw/products/E050149702",
       "daily_price": 66,
       "daily_price_reg": 380,
-      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "last_updated": "2026-12-03T17:28:27.975823+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -144,7 +193,7 @@
         "amazon_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.amazon.com/-/zh_TW/%E5%91%A8%E6%96%87%E5%81%89-%E8%8F%AF%E5%80%AB-ebook/dp/B0C1NL97WJ/ref=sr_1_1"
+          "url": "https://www.amazon.com/%E6%85%A2%E6%AD%A5%E8%82%A1%E5%B8%82%EF%BC%9A%E7%B5%A6%E5%AD%98%E8%82%A1%E6%97%8F%E7%9A%8412%E5%80%8B%E8%87%B4%E5%AF%8C%E5%BF%83%E6%B3%95-Traditional-Chinese-%E5%91%A8%E6%96%87%E5%81%89-%E8%8F%AF%E5%80%AB-ebook/dp/B0C1NL97WJ/ref=sr_1_1"
         }
       },
       "avg_score": 4.13
@@ -163,7 +212,7 @@
       "product_url": "https://www.books.com.tw/products/E050120875",
       "daily_price": 99,
       "daily_price_reg": 340,
-      "last_updated": "2026-12-03T00:58:03.674618+08:00",
+      "last_updated": "2026-12-03T17:28:27.975823+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -194,55 +243,6 @@
           "score": null,
           "count": 0,
           "url": ""
-        }
-      },
-      "avg_score": 4.15
-    },
-    {
-      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
-      "author": "卡繆",
-      "original_title": "L’Etranger",
-      "original_author": "Albert Camus",
-      "isbn": "9789864894239",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
-      "publish_date": "2022/03/16",
-      "date_start": "12/3",
-      "date_end": "12/3",
-      "date_label": "12/3(四)",
-      "product_url": "https://www.books.com.tw/products/E050126111",
-      "daily_price": 99,
-      "daily_price_reg": 280,
-      "last_updated": "2026-12-03T00:58:03.674618+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 24,
-          "url": "https://moo.im/a/1bcfhE",
-          "raw_url": "https://readmoo.com/book/210220839000101"
-        },
-        "goodreads": {
-          "score": 4.03,
-          "count": 1564330,
-          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0DHRLTG7J/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 13,
-          "url": "https://www.amazon.com/-/zh_TW/%E5%8D%A1%E7%B9%86%EF%BC%88Albert-Camus%EF%BC%89-ebook/dp/B087TR6XHY/ref=sr_1_1"
         }
       },
       "avg_score": 4.15
