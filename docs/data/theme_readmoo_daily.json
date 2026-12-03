@@ -1,22 +1,22 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-12-03T00:46:17.934021+08:00",
+  "updated_at": "2026-12-03T16:22:39.986038+08:00",
   "books": [
     {
       "title": "經典浮世繪輕鬆讀",
       "author": "王稚雅",
       "original_title": "",
       "original_author": null,
-      "isbn": "9786263208803",
-      "cover_url": "https://cdn.readmoo.com/cover/ij/icbgpbb_460x580.jpg?v=1744620898",
-      "publish_date": "2024/08/01",
+      "isbn": "9786264204675",
+      "cover_url": "https://cdn.readmoo.com/cover/8g/fg76lge_460x580.jpg?v=1787643732",
+      "publish_date": "2026/08/01",
       "date": "12/3",
-      "readmoo_url": "https://readmoo.com/book/210382154000101",
-      "daily_price": 259,
+      "readmoo_url": "https://readmoo.com/book/210494626000101",
+      "daily_price": 99,
       "daily_price_reg": 294,
-      "daily_discount_label": "62折",
+      "daily_discount_label": "24折",
       "description": "浮世繪原來這麼有趣！從葛飾北齋知名的《神奈川沖浪裏》到畫風如漫畫般浮誇的歌川國芳，\n深刻影響著莫內、梵谷等印象派藝術家的浮世繪，充滿令人驚奇的發現！",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -26,13 +26,13 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050260237?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050352108?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
-          "count": 4,
-          "url": "https://moo.im/a/ioswKP",
-          "raw_url": "https://readmoo.com/book/210382154000101"
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/kmvCNQ",
+          "raw_url": "https://readmoo.com/book/210494626000101"
         },
         "goodreads": {
           "score": null,
@@ -49,7 +49,7 @@
           "url": ""
         }
       },
-      "avg_score": 4.18
+      "avg_score": null
     },
     {
       "title": "認真的糟糕療法：中國篇",
@@ -65,7 +65,7 @@
       "daily_price_reg": 315,
       "daily_discount_label": "",
       "description": "．引述廣泛：涵蓋超過300則出自《本草綱目》、《華佗傳》、《黃帝內經》、《針灸甲乙經》、《神農本草經》等數十部知名藥典的診療範例\n．解說精闢：以現代科學為據，用簡單易懂的醫療知識，擊破《洗冤集錄》、《三國演義》、《西遊記》等各種古文詩詞著作中的醫療謬論\n．圖片豐富：蒐羅近200幅來自古籍藥方、出土墓藏、中外報章的罕見圖片\n從古籍中擷取醫療案例，用現代科學方法驗證療效",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -114,7 +114,7 @@
       "daily_price_reg": 450,
       "daily_discount_label": "",
       "description": "「所以，你殺了他？」\n「是的。",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -163,7 +163,7 @@
       "daily_price_reg": 532,
       "daily_discount_label": "",
       "description": "享譽全球的植物藝術家‧雨林探險家‧環境保育人士\n～ 【瑪格麗特‧蜜 MARGARET MEE】 ～\n歷時32年，深入亞馬遜雨林15次，\n以植物探險繪畫之旅，喚起對生態環境的珍視！作者瑪格麗特‧蜜從1956 年第一次的旅程開始，養成了寫旅遊日誌的習慣。",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -185,9 +185,9 @@
           "score": 4.5,
           "count": 18,
           "url": "https://www.goodreads.com/book/show/2287848",
-          "note": "author",
+          "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon",
-          "confidence": 60,
+          "confidence": 95,
           "cross_validated": true
         },
         "amazon_com": {
@@ -212,7 +212,7 @@
       "daily_price_reg": 340,
       "daily_discount_label": "",
       "description": "如果您每天有看不完的電子郵件、辦公室吵得要命、加班是常態、還有開不完的會……別再忍耐了，您應該看這本書！使你的專案、生產力、團隊，都能有效提升，更加成功！",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -232,11 +232,11 @@
         },
         "goodreads": {
           "score": 4.14,
-          "count": 9995,
+          "count": 9996,
           "url": "https://www.goodreads.com/book/show/67825",
-          "note": "title+author",
+          "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B00DY5A8X2/ref=x_gr_bb_kindle",
-          "confidence": 90,
+          "confidence": 95,
           "cross_validated": true
         },
         "amazon_com": {
@@ -261,7 +261,7 @@
       "daily_price_reg": 266,
       "daily_discount_label": "",
       "description": "◎到居酒屋一坐下來為什麼要先點杯啤酒？◎居酒屋菜色選擇這麼多，怎麼點菜配酒最道地？",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -283,9 +283,9 @@
           "score": 3.0,
           "count": 2,
           "url": "https://www.goodreads.com/book/show/44171926",
-          "note": "title+author",
+          "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/477418425X/ref=x_gr_bb_amazon",
-          "confidence": 60,
+          "confidence": 75,
           "cross_validated": true
         },
         "amazon_com": {
@@ -310,7 +310,7 @@
       "daily_price_reg": 315,
       "daily_discount_label": "",
       "description": "或許所有的寫作，其深層動機都是來自對「人必有死」這一點的畏懼和驚迷\n──想要冒險前往地府一遊，並將某樣事物或某個人帶回人世。一本引人入勝的書――博學但不拘小節，俏皮詼諧但很務實。",
-      "last_updated": "2026-12-03T00:46:17.934021+08:00",
+      "last_updated": "2026-12-03T16:22:39.986038+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -330,11 +330,11 @@
         },
         "goodreads": {
           "score": 3.9,
-          "count": 5393,
+          "count": 5394,
           "url": "https://www.goodreads.com/book/show/17647",
-          "note": "title+author",
+          "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B0FBGQPMJ8/ref=x_gr_bb_kindle",
-          "confidence": 75,
+          "confidence": 90,
           "cross_validated": false
         },
         "amazon_com": {
