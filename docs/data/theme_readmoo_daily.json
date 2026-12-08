@@ -1,316 +1,22 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-12-03T16:22:39.986038+08:00",
+  "updated_at": "2026-12-09T01:38:09.251923+08:00",
   "books": [
-    {
-      "title": "經典浮世繪輕鬆讀",
-      "author": "王稚雅",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786264204675",
-      "cover_url": "https://cdn.readmoo.com/cover/8g/fg76lge_460x580.jpg?v=1787643732",
-      "publish_date": "2026/08/01",
-      "date": "12/3",
-      "readmoo_url": "https://readmoo.com/book/210494626000101",
-      "daily_price": 99,
-      "daily_price_reg": 294,
-      "daily_discount_label": "24折",
-      "description": "浮世繪原來這麼有趣！從葛飾北齋知名的《神奈川沖浪裏》到畫風如漫畫般浮誇的歌川國芳，\n深刻影響著莫內、梵谷等印象派藝術家的浮世繪，充滿令人驚奇的發現！",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050352108?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/kmvCNQ",
-          "raw_url": "https://readmoo.com/book/210494626000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null
-    },
-    {
-      "title": "認真的糟糕療法：中國篇",
-      "author": "光子",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9789864896332",
-      "cover_url": "https://cdn.readmoo.com/cover/d6/adabjgd_460x580.jpg?v=1653448856",
-      "publish_date": "2022/05/09",
-      "date": "12/4",
-      "readmoo_url": "https://readmoo.com/book/210230725000101",
-      "daily_price": 99,
-      "daily_price_reg": 315,
-      "daily_discount_label": "",
-      "description": "．引述廣泛：涵蓋超過300則出自《本草綱目》、《華佗傳》、《黃帝內經》、《針灸甲乙經》、《神農本草經》等數十部知名藥典的診療範例\n．解說精闢：以現代科學為據，用簡單易懂的醫療知識，擊破《洗冤集錄》、《三國演義》、《西遊記》等各種古文詩詞著作中的醫療謬論\n．圖片豐富：蒐羅近200幅來自古籍藥方、出土墓藏、中外報章的罕見圖片\n從古籍中擷取醫療案例，用現代科學方法驗證療效",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050131496?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 5,
-          "url": "https://moo.im/a/ruEHKL",
-          "raw_url": "https://readmoo.com/book/210230725000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.18
-    },
-    {
-      "title": "惡童三部曲（Ⅲ）第三個謊【有聲書】",
-      "author": "雅歌塔．克里斯多夫、Agota Kristof",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786267440667",
-      "cover_url": "https://cdn.readmoo.com/cover/a9/ch8hibc_460x580.jpg?v=1739350445",
-      "publish_date": "2025/01/19",
-      "date": "12/5",
-      "readmoo_url": "https://readmoo.com/book/290370979000101",
-      "daily_price": 149,
-      "daily_price_reg": 450,
-      "daily_discount_label": "",
-      "description": "「所以，你殺了他？」\n「是的。",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E070005791?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 4,
-          "url": "https://moo.im/a/12stxK",
-          "raw_url": "https://readmoo.com/book/290370979000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.18
-    },
-    {
-      "title": "尋找亞馬遜森林之花",
-      "author": "瑪格麗特．蜜",
-      "original_title": "Flowers of the Amazon Forests：The Botanical Art of MARGARET MEE",
-      "original_author": "Margaret Mee",
-      "isbn": "9789864089277",
-      "cover_url": "https://cdn.readmoo.com/cover/nj/gilgzlr_460x580.jpg?v=1687341515",
-      "publish_date": "2023/05/25",
-      "date": "12/6",
-      "readmoo_url": "https://readmoo.com/book/210278412000101",
-      "daily_price": 99,
-      "daily_price_reg": 532,
-      "daily_discount_label": "",
-      "description": "享譽全球的植物藝術家‧雨林探險家‧環境保育人士\n～ 【瑪格麗特‧蜜 MARGARET MEE】 ～\n歷時32年，深入亞馬遜雨林15次，\n以植物探險繪畫之旅，喚起對生態環境的珍視！作者瑪格麗特‧蜜從1956 年第一次的旅程開始，養成了寫旅遊日誌的習慣。",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050167150?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/19suvG",
-          "raw_url": "https://readmoo.com/book/210278412000101"
-        },
-        "goodreads": {
-          "score": 4.5,
-          "count": 18,
-          "url": "https://www.goodreads.com/book/show/2287848",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.7,
-          "count": 56,
-          "url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.24
-    },
-    {
-      "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
-      "author": "湯姆．狄馬克、提摩西．李斯特",
-      "original_title": "Peopleware: Productive Projects and Teams, 3rd Edition",
-      "original_author": "Tom DeMarco; Timothy Lister",
-      "isbn": "9789869916240",
-      "cover_url": "https://cdn.readmoo.com/cover/im/qednpge_460x580.jpg?v=1604301420",
-      "publish_date": "2020/10/15",
-      "date": "12/7",
-      "readmoo_url": "https://readmoo.com/book/210159562000101",
-      "daily_price": 99,
-      "daily_price_reg": 340,
-      "daily_discount_label": "",
-      "description": "如果您每天有看不完的電子郵件、辦公室吵得要命、加班是常態、還有開不完的會……別再忍耐了，您應該看這本書！使你的專案、生產力、團隊，都能有效提升，更加成功！",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050078693?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.6,
-          "count": 8,
-          "url": "https://moo.im/a/79dDRZ",
-          "raw_url": "https://readmoo.com/book/210159562000101"
-        },
-        "goodreads": {
-          "score": 4.14,
-          "count": 9996,
-          "url": "https://www.goodreads.com/book/show/67825",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B00DY5A8X2/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 1197,
-          "url": "https://www.amazon.com/gp/product/B00DY5A8X2/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.21
-    },
-    {
-      "title": "跟著日本人這樣喝居酒屋全圖解（二版）",
-      "author": "小寺賢一",
-      "original_title": "酒場図鑑",
-      "original_author": null,
-      "isbn": "9789864899401",
-      "cover_url": "https://cdn.readmoo.com/cover/qh/kohoveh_460x580.jpg?v=1718182791",
-      "publish_date": "2024/05/29",
-      "date": "12/8",
-      "readmoo_url": "https://readmoo.com/book/210333118000101",
-      "daily_price": 99,
-      "daily_price_reg": 266,
-      "daily_discount_label": "",
-      "description": "◎到居酒屋一坐下來為什麼要先點杯啤酒？◎居酒屋菜色選擇這麼多，怎麼點菜配酒最道地？",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050220894?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.0,
-          "count": 2,
-          "url": "https://moo.im/a/0dgFIS",
-          "raw_url": "https://readmoo.com/book/210333118000101"
-        },
-        "goodreads": {
-          "score": 3.0,
-          "count": 2,
-          "url": "https://www.goodreads.com/book/show/44171926",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/477418425X/ref=x_gr_bb_amazon",
-          "confidence": 75,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 13,
-          "url": "https://www.amazon.co.jp/-/zh/dp/477418425X/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.13
-    },
     {
       "title": "與死者協商",
       "author": "瑪格麗特．愛特伍",
       "original_title": "Negotiating with the Dead : A Writer on Writing",
       "original_author": "Margaret Atwood",
       "isbn": "9789864897094",
-      "cover_url": "https://cdn.readmoo.com/cover/nk/dlmozeq_460x580.jpg?v=1666344092",
+      "cover_url": "https://cdn.readmoo.com/cover/nk/dlmozeq_460x580.jpg",
       "publish_date": "2022/10/17",
       "date": "12/9",
       "readmoo_url": "https://readmoo.com/book/210252236000101",
       "daily_price": 99,
       "daily_price_reg": 315,
-      "daily_discount_label": "",
+      "daily_discount_label": "22折",
       "description": "或許所有的寫作，其深層動機都是來自對「人必有死」這一點的畏懼和驚迷\n──想要冒險前往地府一遊，並將某樣事物或某個人帶回人世。一本引人入勝的書――博學但不拘小節，俏皮詼諧但很務實。",
-      "last_updated": "2026-12-03T16:22:39.986038+08:00",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -330,7 +36,7 @@
         },
         "goodreads": {
           "score": 3.9,
-          "count": 5394,
+          "count": 5398,
           "url": "https://www.goodreads.com/book/show/17647",
           "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B0FBGQPMJ8/ref=x_gr_bb_kindle",
@@ -344,6 +50,300 @@
         }
       },
       "avg_score": 4.15
+    },
+    {
+      "title": "貓戰士十週年紀念版 首部曲之一：荒野新生",
+      "author": "艾琳．杭特",
+      "original_title": "Warriors 1：Into the Wild",
+      "original_author": "Erin Hunter",
+      "isbn": "9789864438785",
+      "cover_url": "https://cdn.readmoo.com/cover/ea/khehnbk_460x580.jpg",
+      "publish_date": "2019/08/01",
+      "date": "12/10",
+      "readmoo_url": "https://readmoo.com/book/210159302000101",
+      "daily_price": 99,
+      "daily_price_reg": 175,
+      "daily_discount_label": "",
+      "description": "邪惡勢力興起，原本平靜的荒野也不再安全。天真的寵物貓羅斯提，勇敢邁入野生貓族的世界，實現了星族火之預言的第一步。",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 7,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050089327?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.7,
+          "count": 215,
+          "url": "https://moo.im/a/69beSZ",
+          "raw_url": "https://readmoo.com/book/210159302000101"
+        },
+        "goodreads": {
+          "score": 4.32,
+          "count": 129671,
+          "url": "https://www.goodreads.com/book/show/111332",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.8,
+          "count": 461,
+          "url": "https://www.amazon.com/-/zh_TW/Erin-Hunter-ebook/dp/B005EGXP5W/ref=sr_1_5"
+        }
+      },
+      "avg_score": 4.4
+    },
+    {
+      "title": "有毒關係",
+      "author": "權純載",
+      "original_title": "이제 독성관계는 정리합니다",
+      "original_author": null,
+      "isbn": "9786267181188",
+      "cover_url": "https://cdn.readmoo.com/cover/fg/8eehmcl_460x580.jpg",
+      "publish_date": "2022/10/03",
+      "date": "12/11",
+      "readmoo_url": "https://readmoo.com/book/210247031000101",
+      "daily_price": 99,
+      "daily_price_reg": 265,
+      "daily_discount_label": "",
+      "description": "你不想失去對他們的愛，\n所以忍受著各種痛苦和不合理，\n想著總有一天他們也會改變——\n但這種魔法般的事，絕對不會發生。不夠優秀的我，面對父親日復一日的言語暴力，繼續忍耐才是「孝順」嗎？",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050143040?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.3,
+          "count": 23,
+          "url": "https://moo.im/a/msNOQT",
+          "raw_url": "https://readmoo.com/book/210247031000101"
+        },
+        "goodreads": {
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/isbn/9786267181188",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/6267181189/ref=x_gr_bb_amazon",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.18
+    },
+    {
+      "title": "失重 1",
+      "author": "NIN",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9789869857512",
+      "cover_url": "https://cdn.readmoo.com/cover/ha/8gk8ohc_460x580.jpg",
+      "publish_date": "2020/01/22",
+      "date": "12/12",
+      "readmoo_url": "https://readmoo.com/book/210127544000101",
+      "daily_price": 99,
+      "daily_price_reg": 154,
+      "daily_discount_label": "",
+      "description": "29歲單身、後青春期女孩，\n工作忙碌、愛情迷惘、還轉不了大人……\n纖細豐沛的女性情感、奔放線條與手繪水彩水墨，\n法國安古蘭駐村藝術家、楊丞琳《我不認識你》MV插 畫──NIN首部漫畫作品。我們變得忙碌、迷惘，卻不曾停止追求生命的意義。",
+      "last_updated": "2026-12-09T01:47:06.738170+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050062502?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.6,
+          "count": 8,
+          "url": "https://moo.im/a/7jzAGQ",
+          "raw_url": "https://readmoo.com/book/210127544000101"
+        },
+        "goodreads": {
+          "score": 3.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/isbn/9789869857512",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/9869857515/ref=x_gr_bb_amazon",
+          "confidence": 20,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.19
+    },
+    {
+      "title": "在冰川消失之前",
+      "author": "安德烈．賽恩．馬納松",
+      "original_title": "Um Tímann og Vatnið (On Time and Water)",
+      "original_author": "Andri Snær Magnason",
+      "isbn": "9786269557059",
+      "cover_url": "https://cdn.readmoo.com/cover/e9/hg9hnec_460x580.jpg",
+      "publish_date": "2022/05/18",
+      "date": "12/13",
+      "readmoo_url": "https://readmoo.com/book/210230102000101",
+      "daily_price": 99,
+      "daily_price_reg": 315,
+      "daily_discount_label": "",
+      "description": "本書出自冰島最知名的重磅作家安德烈・賽恩・馬納松之手。",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132244?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.8,
+          "count": 9,
+          "url": "https://moo.im/a/lzGJLR",
+          "raw_url": "https://readmoo.com/book/210230102000101"
+        },
+        "goodreads": {
+          "score": 4.26,
+          "count": 4015,
+          "url": "https://www.goodreads.com/book/isbn/9786269557059",
+          "note": "isbn",
+          "amazon_url": "",
+          "confidence": 50,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.4,
+          "count": 37,
+          "url": "https://www.amazon.com/-/zh_TW/Andri-Sn%C3%A6r-Magnason-ebook/dp/B07Z3V5GQV/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "傑尼斯男孩、創傷與偶像的告白",
+      "author": "岡本Kauan",
+      "original_title": "ユー。 ジャニーズの性加害を告発して",
+      "original_author": null,
+      "isbn": "9786263497528",
+      "cover_url": "https://cdn.readmoo.com/cover/8h/985glh8_460x580.jpg",
+      "publish_date": "2024/08/01",
+      "date": "12/14",
+      "readmoo_url": "https://readmoo.com/book/210340722000101",
+      "daily_price": 149,
+      "daily_price_reg": 252,
+      "daily_discount_label": "",
+      "description": "曾經培育出無數偶像的搖籃\n為何成為性侵醜聞的溫床？一代偶像帝國，就此走入歷史……\n✦\n「為什麼大家都知道，卻沒人告訴我？",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050228328?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.1,
+          "count": 53,
+          "url": "https://moo.im/a/bmqAKZ",
+          "raw_url": "https://readmoo.com/book/210340722000101"
+        },
+        "goodreads": {
+          "score": 3.0,
+          "count": 7,
+          "url": "https://www.goodreads.com/book/show/217043598",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/4163917373/ref=x_gr_bb_amazon",
+          "confidence": 30,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": 4.2,
+          "count": 76,
+          "url": "https://www.amazon.co.jp/-/zh/dp/B0CDWRT1MB/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.1
+    },
+    {
+      "title": "1000種常見食物醣量&熱量速查圖典",
+      "author": "大櫛陽一",
+      "original_title": "どっちを選ぶ? 糖質制限vsカロリー制限データBook",
+      "original_author": null,
+      "isbn": "9789869393331",
+      "cover_url": "https://cdn.readmoo.com/cover/ql/morkvei_460x580.jpg",
+      "publish_date": "2016/12/29",
+      "date": "12/15",
+      "readmoo_url": "https://readmoo.com/book/210216334000101",
+      "daily_price": 99,
+      "daily_price_reg": 245,
+      "daily_discount_label": "",
+      "description": "糖尿病友、高血糖患者、體重控制必備！限醣、生酮、阿金飲食等最需要！",
+      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 2.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/0010738784?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.8,
+          "count": 4,
+          "url": "https://moo.im/a/glnxEP",
+          "raw_url": "https://readmoo.com/book/210216334000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.1,
+          "count": 12,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4023330019/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.1
     }
   ]
 }
