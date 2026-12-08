@@ -1,22 +1,22 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-03T17:28:27.975823+08:00",
+  "updated_at": "2026-12-08T18:42:08.888310+08:00",
   "books": [
     {
-      "title": "異鄉人【獨家收錄沙特評論・2022全新名家譯本】",
-      "author": "卡繆",
-      "original_title": "L’Etranger",
-      "original_author": "Albert Camus",
-      "isbn": "9789864894239",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/61/E050126111.jpg&v=62305b31k&w=1146&h=600",
-      "publish_date": "2022/03/16",
-      "date_start": "12/3",
-      "date_end": "12/3",
-      "date_label": "12/3(四)",
-      "product_url": "https://www.books.com.tw/products/E050126111",
+      "title": "平靜的力量：正念研究經典，科學實證持續練心即可重塑大腦迴路，提升內心素質，脫離耗損身心的負面情緒",
+      "author": "丹尼爾．高曼、理查．戴維森",
+      "original_title": "Altered Traits: Science Reveals How Meditation Changes Your Mind, Brain, and Body",
+      "original_author": "Daniel．Goleman; Richard J. Davidson",
+      "isbn": "9789863988953",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/016/29/E050162950.jpg&v=646dca67k&w=1146&h=600",
+      "publish_date": "2023/05/31",
+      "date_start": "12/8",
+      "date_end": "12/8",
+      "date_label": "12/8(二)",
+      "product_url": "https://www.books.com.tw/products/E050162950",
       "daily_price": 99,
-      "daily_price_reg": 280,
-      "last_updated": "2026-12-03T17:28:27.975823+08:00",
+      "daily_price_reg": 480,
+      "last_updated": "2026-12-08T18:42:08.888310+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -24,97 +24,48 @@
           "url": ""
         },
         "books_com": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050126111?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 4.5,
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050162950?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.4,
-          "count": 24,
-          "url": "https://moo.im/a/1bcfhE",
-          "raw_url": "https://readmoo.com/book/210220839000101"
+          "score": 3.3,
+          "count": 6,
+          "url": "https://moo.im/a/duLTUX",
+          "raw_url": "https://readmoo.com/book/210274891000101"
         },
         "goodreads": {
-          "score": 4.03,
-          "count": 1564651,
-          "url": "https://www.goodreads.com/book/show/49552.The_Stranger",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0DHRLTG7J/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 1296,
-          "url": "https://www.amazon.com/-/zh_TW/L%C3%89tranger-Albert-Camus/dp/207030602X/ref=sr_1_2"
-        }
-      },
-      "avg_score": 4.22
-    },
-    {
-      "title": "一如既往：不變的人性法則與致富心態",
-      "author": "摩根．豪瑟",
-      "original_title": "Same as Ever：A Guide to What Never Changes",
-      "original_author": "Morgan Housel",
-      "isbn": "9786263556379",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/019/91/E050199140.jpg&v=65a735c1k&w=1146&h=600",
-      "publish_date": "2024/02/02",
-      "date_start": "12/7",
-      "date_end": "12/7",
-      "date_label": "12/7(一)",
-      "product_url": "https://www.books.com.tw/products/E050199140",
-      "daily_price": 99,
-      "daily_price_reg": 450,
-      "last_updated": "2026-12-03T17:28:27.975823+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 79,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050199140?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.7,
-          "count": 715,
-          "url": "https://moo.im/a/8lLMOV",
-          "raw_url": "https://readmoo.com/book/210312800000101"
-        },
-        "goodreads": {
-          "score": 4.14,
-          "count": 27549,
-          "url": "https://www.goodreads.com/book/show/125116554",
+          "score": 3.9,
+          "count": 6140,
+          "url": "https://www.goodreads.com/book/show/34272471",
           "note": "title",
           "amazon_url": "",
           "confidence": 40,
           "cross_validated": null
         },
         "amazon_com": {
-          "score": 4.6,
-          "count": 6035,
-          "url": "https://www.amazon.com/-/zh_TW/Morgan-Housel-ebook/dp/B0C1685PDK/ref=sr_1_1"
+          "score": 4.4,
+          "count": 1488,
+          "url": "https://www.amazon.com/-/zh_TW/Daniel-Goleman-ebook/dp/B01N3BUE70/ref=sr_1_1"
         }
       },
-      "avg_score": 4.44
+      "avg_score": 4.12
     },
     {
-      "title": "一本書終結你的拖延症：透過「小行動」打開大腦的行動開關，懶人也能變身「行動派」的37個科學方法",
-      "author": "大平信孝",
-      "original_title": "やる気に頼らず「すぐやる人」になる37のコツ",
-      "original_author": null,
-      "isbn": "9789573299097",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/23/E050152315.jpg&v=63c7a162k&w=1146&h=600",
-      "publish_date": "2023/01/17",
-      "date_start": "12/5",
-      "date_end": "12/7",
-      "date_label": "12/5(六)-12/7(一)",
-      "product_url": "https://www.books.com.tw/products/E050152315",
+      "title": "忙得要命卻沒成果？高效率人士的50個行動準則",
+      "author": "石川和男",
+      "original_title": "要領がいい人が見えないところでやっている50のこと",
+      "original_author": "石川和男",
+      "isbn": "9786267841518",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/84/E050318443.jpg&v=698d8d54k&w=1146&h=600",
+      "publish_date": "2026/03/04",
+      "date_start": "12/12",
+      "date_end": "12/13",
+      "date_label": "12/12(六)-12/13(日)",
+      "product_url": "https://www.books.com.tw/products/E050318443",
       "daily_price": 66,
-      "daily_price_reg": 300,
-      "last_updated": "2026-12-03T17:28:27.975823+08:00",
+      "daily_price_reg": 420,
+      "last_updated": "2026-12-08T18:53:55.238243+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -122,64 +73,15 @@
           "url": ""
         },
         "books_com": {
-          "score": 4.5,
-          "count": 12,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050152315?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050318443?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.5,
-          "count": 166,
-          "url": "https://moo.im/a/4hpuXZ",
-          "raw_url": "https://readmoo.com/book/210260673000101"
-        },
-        "goodreads": {
-          "score": 3.23,
-          "count": 13,
-          "url": "https://www.goodreads.com/book/show/60484888",
-          "note": "re-fetch",
-          "amazon_url": "",
-          "confidence": 80,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.1,
-          "count": 1627,
-          "url": "https://www.amazon.com/gp/product/4761275723/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.15
-    },
-    {
-      "title": "慢步股市：給存股族的12個致富心法",
-      "author": "周文偉（華倫）",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9789860673296",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/014/97/E050149702.jpg&v=639ff8f4k&w=1146&h=600",
-      "publish_date": "2022/12/19",
-      "date_start": "12/5",
-      "date_end": "12/7",
-      "date_label": "12/5(六)-12/7(一)",
-      "product_url": "https://www.books.com.tw/products/E050149702",
-      "daily_price": 66,
-      "daily_price_reg": 380,
-      "last_updated": "2026-12-03T17:28:27.975823+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 2.0,
-          "count": 7,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050149702?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 22,
-          "url": "https://moo.im/a/37pvxR",
-          "raw_url": "https://readmoo.com/book/210258017000101"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://moo.im/a/67tuHT",
+          "raw_url": "https://readmoo.com/book/210456921000101"
         },
         "goodreads": {
           "score": null,
@@ -191,28 +93,28 @@
           "cross_validated": null
         },
         "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.amazon.com/%E6%85%A2%E6%AD%A5%E8%82%A1%E5%B8%82%EF%BC%9A%E7%B5%A6%E5%AD%98%E8%82%A1%E6%97%8F%E7%9A%8412%E5%80%8B%E8%87%B4%E5%AF%8C%E5%BF%83%E6%B3%95-Traditional-Chinese-%E5%91%A8%E6%96%87%E5%81%89-%E8%8F%AF%E5%80%AB-ebook/dp/B0C1NL97WJ/ref=sr_1_1"
+          "score": 4.4,
+          "count": 187,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4756923658/ref=sr_1_1"
         }
       },
-      "avg_score": 4.13
+      "avg_score": 4.16
     },
     {
-      "title": "富人不說，卻默默在做的33件事【暢銷經典版】",
-      "author": "延埈赫",
-      "original_title": "사소한 차이",
-      "original_author": null,
-      "isbn": "9789861343761",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/08/E050120875.jpg&v=61e92491k&w=1146&h=600",
-      "publish_date": "2022/02/01",
-      "date_start": "12/4",
-      "date_end": "12/4",
-      "date_label": "12/4(五)",
-      "product_url": "https://www.books.com.tw/products/E050120875",
+      "title": "尋找亞馬遜森林之花：從英國藝術家瑪格麗特‧蜜的日記窺見日漸消失的熱帶雨林",
+      "author": "瑪格麗特‧蜜",
+      "original_title": "Flowers of the Amazon Forests：The Botanical Art of MARGARET MEE",
+      "original_author": "Margaret Mee",
+      "isbn": "9789864089277",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/016/71/E050167150.jpg&v=64929d36k&w=1146&h=600",
+      "publish_date": "2023/05/25",
+      "date_start": "12/11",
+      "date_end": "12/11",
+      "date_label": "12/11(五)",
+      "product_url": "https://www.books.com.tw/products/E050167150",
       "daily_price": 99,
-      "daily_price_reg": 340,
-      "last_updated": "2026-12-03T17:28:27.975823+08:00",
+      "daily_price_reg": 760,
+      "last_updated": "2026-12-08T18:42:08.888310+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -222,30 +124,128 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050120875?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050167150?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 3.3,
-          "count": 6,
-          "url": "https://moo.im/a/5ijowM",
-          "raw_url": "https://readmoo.com/book/210214345000101"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://moo.im/a/19suvG",
+          "raw_url": "https://readmoo.com/book/210278412000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
+          "score": 4.5,
+          "count": 18,
+          "url": "https://www.goodreads.com/book/show/2287848",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon",
+          "confidence": 95,
+          "cross_validated": true
         },
         "amazon_com": {
+          "score": 4.7,
+          "count": 56,
+          "url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon"
+        }
+      },
+      "avg_score": 4.21
+    },
+    {
+      "title": "德米安【獨家收錄詹姆斯・法蘭科專文導讀】：埃米爾．辛克萊年少時的故事（徬徨少年時）",
+      "author": "赫曼．赫塞",
+      "original_title": "Demian: Die Geschichte von Emil Sinclairs Jugend",
+      "original_author": "Hermann Hesse",
+      "isbn": "9789864895267",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/011/44/E050114489.jpg&v=619b4594k&w=1146&h=600",
+      "publish_date": "2021/11/17",
+      "date_start": "12/10",
+      "date_end": "12/10",
+      "date_label": "12/10(四)",
+      "product_url": "https://www.books.com.tw/products/E050114489",
+      "daily_price": 99,
+      "daily_price_reg": 300,
+      "last_updated": "2026-12-08T18:42:08.888310+08:00",
+      "ratings": {
+        "kobo": {
           "score": null,
           "count": 0,
           "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 7,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050114489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.4,
+          "count": 17,
+          "url": "https://moo.im/a/34akqv",
+          "raw_url": "https://readmoo.com/book/210206254000101"
+        },
+        "goodreads": {
+          "score": 4.14,
+          "count": 150830,
+          "url": "https://www.goodreads.com/book/show/24861",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.5,
+          "count": 2198,
+          "url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.15
+      "avg_score": 4.24
+    },
+    {
+      "title": "麥肯錫新人邏輯思考課：3大思考步驟，鍛鍊出一生受用、解決問題能力超強的思考訓練課（《麥肯錫新人邏輯思考5堂課》新修版）",
+      "author": "大嶋祥譽",
+      "original_title": "マッキンゼー流 入社1年目ロジカルシンキングの教科書",
+      "original_author": null,
+      "isbn": "9786263618367",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/023/62/E050236261.jpg&v=66f4c42bk&w=1146&h=600",
+      "publish_date": "2024/10/01",
+      "date_start": "12/9",
+      "date_end": "12/9",
+      "date_label": "12/9(三)",
+      "product_url": "https://www.books.com.tw/products/E050236261",
+      "daily_price": 99,
+      "daily_price_reg": 300,
+      "last_updated": "2026-12-08T18:42:08.888310+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050236261?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.7,
+          "count": 10,
+          "url": "https://moo.im/a/jtDGJL",
+          "raw_url": "https://readmoo.com/book/210350375000101"
+        },
+        "goodreads": {
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/show/25240354",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B00M939Y0S/ref=x_gr_bb_amazon",
+          "confidence": 10,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": 3.9,
+          "count": 159,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4797376988/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.07
     }
   ]
 }
