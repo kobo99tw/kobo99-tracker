@@ -1,22 +1,22 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-08T18:42:08.888310+08:00",
+  "updated_at": "2026-12-10T10:15:33.881664+08:00",
   "books": [
     {
-      "title": "平靜的力量：正念研究經典，科學實證持續練心即可重塑大腦迴路，提升內心素質，脫離耗損身心的負面情緒",
-      "author": "丹尼爾．高曼、理查．戴維森",
-      "original_title": "Altered Traits: Science Reveals How Meditation Changes Your Mind, Brain, and Body",
-      "original_author": "Daniel．Goleman; Richard J. Davidson",
-      "isbn": "9789863988953",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/016/29/E050162950.jpg&v=646dca67k&w=1146&h=600",
-      "publish_date": "2023/05/31",
-      "date_start": "12/8",
-      "date_end": "12/8",
-      "date_label": "12/8(二)",
-      "product_url": "https://www.books.com.tw/products/E050162950",
+      "title": "德米安【獨家收錄詹姆斯・法蘭科專文導讀】：埃米爾．辛克萊年少時的故事（徬徨少年時）",
+      "author": "赫曼．赫塞",
+      "original_title": "Demian: Die Geschichte von Emil Sinclairs Jugend",
+      "original_author": "Hermann Hesse",
+      "isbn": "9789864895267",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/011/44/E050114489.jpg&v=619b4594k&w=1146&h=600",
+      "publish_date": "2021/11/17",
+      "date_start": "12/10",
+      "date_end": "12/10",
+      "date_label": "12/10(四)",
+      "product_url": "https://www.books.com.tw/products/E050114489",
       "daily_price": 99,
-      "daily_price_reg": 480,
-      "last_updated": "2026-12-08T18:42:08.888310+08:00",
+      "daily_price_reg": 300,
+      "last_updated": "2026-12-10T10:15:33.881664+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -24,36 +24,134 @@
           "url": ""
         },
         "books_com": {
-          "score": 4.5,
-          "count": 4,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050162950?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 7,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050114489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 3.3,
-          "count": 6,
-          "url": "https://moo.im/a/duLTUX",
-          "raw_url": "https://readmoo.com/book/210274891000101"
+          "score": 4.4,
+          "count": 17,
+          "url": "https://moo.im/a/34akqv",
+          "raw_url": "https://readmoo.com/book/210206254000101"
         },
         "goodreads": {
-          "score": 3.9,
-          "count": 6140,
-          "url": "https://www.goodreads.com/book/show/34272471",
-          "note": "title",
+          "score": 4.14,
+          "count": 150899,
+          "url": "https://www.goodreads.com/book/show/24861",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle",
+          "confidence": 95,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.5,
+          "count": 2198,
+          "url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.24
+    },
+    {
+      "title": "莫內思考：七個美感視角，培養你的感性直覺力",
+      "author": "田嶋樹哩",
+      "original_title": "モネ思考：いつもの景色が“傑作” に変わる幸せの習慣",
+      "original_author": "Juri Tajima",
+      "isbn": "9786267857311",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/034/63/E050346398.jpg&v=6a58fd65k&w=1146&h=600",
+      "publish_date": "2026/07/18",
+      "date_start": "12/14",
+      "date_end": "12/14",
+      "date_label": "12/14(一)",
+      "product_url": "https://www.books.com.tw/products/E050346398",
+      "daily_price": 99,
+      "daily_price_reg": 420,
+      "last_updated": "2026-12-10T10:15:33.881664+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050346398?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://moo.im/a/jBFGJY",
+          "raw_url": "https://readmoo.com/book/210488629000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
           "amazon_url": "",
-          "confidence": 40,
+          "confidence": 20,
           "cross_validated": null
         },
         "amazon_com": {
-          "score": 4.4,
-          "count": 1488,
-          "url": "https://www.amazon.com/-/zh_TW/Daniel-Goleman-ebook/dp/B01N3BUE70/ref=sr_1_1"
+          "score": 4.7,
+          "count": 21,
+          "url": "https://www.amazon.co.jp/-/zh/dp/486723205X/ref=sr_1_1"
         }
       },
-      "avg_score": 4.12
+      "avg_score": 4.15
+    },
+    {
+      "title": "幽浮超圖解：飛碟、基地、外星人，異象天開的絕祕報告書",
+      "author": "亞當·奧爾索奇·博德曼",
+      "original_title": "An Illustrated History of UFOs",
+      "original_author": "Adam Allsuch Boardman",
+      "isbn": "9789864597291",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/72/E050317230.jpg&v=698a01ffk&w=1146&h=600",
+      "publish_date": "2026/02/28",
+      "date_start": "12/12",
+      "date_end": "12/13",
+      "date_label": "12/12(六)-12/13(日)",
+      "product_url": "https://www.books.com.tw/products/E050317230",
+      "daily_price": 66,
+      "daily_price_reg": 480,
+      "last_updated": "2026-12-10T10:15:33.881664+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050317230?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 5.0,
+          "count": 2,
+          "url": "https://moo.im/a/borLUX",
+          "raw_url": "https://readmoo.com/book/210452847000101"
+        },
+        "goodreads": {
+          "score": 4.11,
+          "count": 487,
+          "url": "https://www.goodreads.com/book/show/54453736",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/1910620696/ref=x_gr_bb_amazon",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.8,
+          "count": 388,
+          "url": "https://www.amazon.com/gp/product/1910620696/ref=x_gr_bb_amazon"
+        }
+      },
+      "avg_score": 4.26
     },
     {
       "title": "忙得要命卻沒成果？高效率人士的50個行動準則",
-      "author": "石川和男",
+      "author": "",
       "original_title": "要領がいい人が見えないところでやっている50のこと",
       "original_author": "石川和男",
       "isbn": "9786267841518",
@@ -65,7 +163,7 @@
       "product_url": "https://www.books.com.tw/products/E050318443",
       "daily_price": 66,
       "daily_price_reg": 420,
-      "last_updated": "2026-12-08T18:53:55.238243+08:00",
+      "last_updated": "2026-12-10T10:15:33.881664+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -114,7 +212,7 @@
       "product_url": "https://www.books.com.tw/products/E050167150",
       "daily_price": 99,
       "daily_price_reg": 760,
-      "last_updated": "2026-12-08T18:42:08.888310+08:00",
+      "last_updated": "2026-12-10T10:15:33.881664+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -148,104 +246,6 @@
         }
       },
       "avg_score": 4.21
-    },
-    {
-      "title": "德米安【獨家收錄詹姆斯・法蘭科專文導讀】：埃米爾．辛克萊年少時的故事（徬徨少年時）",
-      "author": "赫曼．赫塞",
-      "original_title": "Demian: Die Geschichte von Emil Sinclairs Jugend",
-      "original_author": "Hermann Hesse",
-      "isbn": "9789864895267",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/011/44/E050114489.jpg&v=619b4594k&w=1146&h=600",
-      "publish_date": "2021/11/17",
-      "date_start": "12/10",
-      "date_end": "12/10",
-      "date_label": "12/10(四)",
-      "product_url": "https://www.books.com.tw/products/E050114489",
-      "daily_price": 99,
-      "daily_price_reg": 300,
-      "last_updated": "2026-12-08T18:42:08.888310+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 7,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050114489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 17,
-          "url": "https://moo.im/a/34akqv",
-          "raw_url": "https://readmoo.com/book/210206254000101"
-        },
-        "goodreads": {
-          "score": 4.14,
-          "count": 150830,
-          "url": "https://www.goodreads.com/book/show/24861",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.5,
-          "count": 2198,
-          "url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.24
-    },
-    {
-      "title": "麥肯錫新人邏輯思考課：3大思考步驟，鍛鍊出一生受用、解決問題能力超強的思考訓練課（《麥肯錫新人邏輯思考5堂課》新修版）",
-      "author": "大嶋祥譽",
-      "original_title": "マッキンゼー流 入社1年目ロジカルシンキングの教科書",
-      "original_author": null,
-      "isbn": "9786263618367",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/023/62/E050236261.jpg&v=66f4c42bk&w=1146&h=600",
-      "publish_date": "2024/10/01",
-      "date_start": "12/9",
-      "date_end": "12/9",
-      "date_label": "12/9(三)",
-      "product_url": "https://www.books.com.tw/products/E050236261",
-      "daily_price": 99,
-      "daily_price_reg": 300,
-      "last_updated": "2026-12-08T18:42:08.888310+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050236261?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 3.7,
-          "count": 10,
-          "url": "https://moo.im/a/jtDGJL",
-          "raw_url": "https://readmoo.com/book/210350375000101"
-        },
-        "goodreads": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://www.goodreads.com/book/show/25240354",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B00M939Y0S/ref=x_gr_bb_amazon",
-          "confidence": 10,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 3.9,
-          "count": 159,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4797376988/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.07
     }
   ]
 }
