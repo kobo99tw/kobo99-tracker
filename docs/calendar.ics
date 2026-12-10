@@ -7,118 +7,116 @@ X-WR-CALNAME:Kobo 每週 99 特價書單
 X-WR-CALDESC:每週 Kobo 99 元電子書特價
 X-WR-TIMEZONE:Asia/Taipei
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:《不受傷創業》
-DESCRIPTION:特價 NT$99｜原價 NT$413｜4.2分\nhttps://click.linksynerg
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:《吝嗇鬼與揮霍者：行為科學家真相全揭密！從人
+ 際衝突、情緒勒索、價值矛盾、擇偶交友到宿命世襲的
+ 金錢心理學》
+DESCRIPTION:特價 NT$99｜原價 NT$266｜4.1分\nhttps://click.linksynerg
  y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2Fa7gZjaFS-TK6b6Ktw9Q-FA&u1=week99-2026-12-3\n查看當
+ Ftw%2Fzh%2Febook%2FFwdH7kLwyzGhtchdBczoyg&u1=week99-2026-12-10\n查看當
  週各書評價: https://kobo99.com/
 URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fa7gZjaFS-TK6b6Ktw9Q-FA&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-01@kobo99-tracker
-DTSTAMP:20261203T084643Z
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FFwdH7kLwyzGhtchdBczoyg&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-01@kobo99-tracker
+DTSTAMP:20261210T014558Z
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:《Peopleware：腦力密集產業的人才管理之道（經典紀
- 念版）》
-DESCRIPTION:特價 NT$99｜原價 NT$340｜4.2分\nhttps://click.linksynerg
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:《超越AI的思考架構》
+DESCRIPTION:特價 NT$99｜原價 NT$360｜4.0分\nhttps://click.linksynerg
  y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2Fpeopleware-5&u1=week99-2026-12-3\n查看當週各書
- 評價: https://kobo99.com/
+ Ftw%2Fzh%2Febook%2Fai-139&u1=week99-2026-12-10\n查看當週各書評價:
+  https://kobo99.com/
 URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fpeopleware-5&u1=week99-2026-
- 12-3
-UID:kobo99-2026-w49-02@kobo99-tracker
-DTSTAMP:20261203T084643Z
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fai-139&u1=week99-2026-12-10
+UID:kobo99-2026-w50-02@kobo99-tracker
+DTSTAMP:20261210T014558Z
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:《白话零信任》
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:《开蒙：京剧常识与鉴赏一本通》
 DESCRIPTION:特價 NT$99｜原價 NT$199\nhttps://click.linksynergy.com/dee
  plink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%
- 2Febook%2F1hXxd1TORzOaw8_8IbmPjQ&u1=week99-2026-12-3\n查看當週各書
+ 2Febook%2FpqXyn9enNz2Rc1ZEionA5Q&u1=week99-2026-12-10\n查看當週各書
  評價: https://kobo99.com/
 URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2F1hXxd1TORzOaw8_8IbmPjQ&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-03@kobo99-tracker
-DTSTAMP:20261203T084643Z
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FpqXyn9enNz2Rc1ZEionA5Q&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-03@kobo99-tracker
+DTSTAMP:20261210T014558Z
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:《漫長的告別【偵探馬羅系列最高傑作】—獨家收
- 錄村上春樹日版譯後記》
-DESCRIPTION:特價 NT$99｜原價 NT$266｜4.2分\nhttps://click.linksynerg
- y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2FXLhDu0VEsTelw23pLGEnhw&u1=week99-2026-12-3\n查看當
- 週各書評價: https://kobo99.com/
-URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FXLhDu0VEsTelw23pLGEnhw&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-04@kobo99-tracker
-DTSTAMP:20261203T084643Z
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:《23對染色體》
-DESCRIPTION:特價 NT$99｜原價 NT$360｜4.2分\nhttps://click.linksynerg
- y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2F_DmxvBuMnjC6LrhmA0i94Q&u1=week99-2026-12-3\n查看當
- 週各書評價: https://kobo99.com/
-URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2F_DmxvBuMnjC6LrhmA0i94Q&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-05@kobo99-tracker
-DTSTAMP:20261203T084643Z
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:《如果國家是100人島～東大生讓『經濟學』變好玩
- 的秒懂筆記》
-DESCRIPTION:特價 NT$99｜原價 NT$385｜4.2分\nhttps://click.linksynerg
- y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2Fva_Ewpr1jTGaUVPO998a7g&u1=week99-2026-12-3\n查看當
- 週各書評價: https://kobo99.com/
-URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fva_Ewpr1jTGaUVPO998a7g&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-06@kobo99-tracker
-DTSTAMP:20261203T084643Z
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:《危險心智：司法精神醫學專家的暴力犯罪檔案》
-DESCRIPTION:特價 NT$99｜原價 NT$364｜4.2分\nhttps://click.linksynerg
- y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2Fg-1l2TVd2Dm9qrw78jTuMg&u1=week99-2026-12-3\n查看當
- 週各書評價: https://kobo99.com/
-URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fg-1l2TVd2Dm9qrw78jTuMg&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-07@kobo99-tracker
-DTSTAMP:20261203T084643Z
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:《動動天才：伸展、重訓前提升運動感的高效法》
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:《米奇7號》
 DESCRIPTION:特價 NT$99｜原價 NT$294｜4.1分\nhttps://click.linksynerg
  y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
- Ftw%2Fzh%2Febook%2FSVu_2iIjjz6yhHVTAu7iaw&u1=week99-2026-12-3\n查看當
+ Ftw%2Fzh%2Febook%2FrsQ8w0X0BDKbffD12re_ow&u1=week99-2026-12-10\n查看當
  週各書評價: https://kobo99.com/
 URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
- tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FSVu_2iIjjz6yhHVTAu7iaw&u1=we
- ek99-2026-12-3
-UID:kobo99-2026-w49-08@kobo99-tracker
-DTSTAMP:20261203T084643Z
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FrsQ8w0X0BDKbffD12re_ow&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-04@kobo99-tracker
+DTSTAMP:20261210T014558Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:《萬物簡史（上）：天地奇航》
+DESCRIPTION:特價 NT$99｜原價 NT$563｜4.2分\nhttps://click.linksynerg
+ y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
+ Ftw%2Fzh%2Febook%2FgT8dm33pLD-ghq16H05hQQ&u1=week99-2026-12-10\n查看當
+ 週各書評價: https://kobo99.com/
+URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2FgT8dm33pLD-ghq16H05hQQ&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-05@kobo99-tracker
+DTSTAMP:20261210T014558Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:《厭女：日本的女性嫌惡（全新增訂版）》
+DESCRIPTION:特價 NT$99｜原價 NT$199｜4.3分\nhttps://click.linksynerg
+ y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
+ Ftw%2Fzh%2Febook%2F9AN7QfUl2zOoOpFaof2xUQ&u1=week99-2026-12-10\n查看當
+ 週各書評價: https://kobo99.com/
+URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2F9AN7QfUl2zOoOpFaof2xUQ&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-06@kobo99-tracker
+DTSTAMP:20261210T014558Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:《這樣管理Z世代：不討好也不打擊的11條「平衡感
+ 」法則，帶出穩定新世代人才！》
+DESCRIPTION:特價 NT$99｜原價 NT$280｜4.1分\nhttps://click.linksynerg
+ y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
+ Ftw%2Fzh%2Febook%2Fz-11-1&u1=week99-2026-12-10\n查看當週各書評價:
+  https://kobo99.com/
+URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2Fz-11-1&u1=week99-2026-12-10
+UID:kobo99-2026-w50-07@kobo99-tracker
+DTSTAMP:20261210T014558Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:《有趣到睡不著的演化：沒有你我也無法生存？》
+DESCRIPTION:特價 NT$99｜原價 NT$266｜4.2分\nhttps://click.linksynerg
+ y.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=https%3A%2F%2Fwww.kobo.com%2
+ Ftw%2Fzh%2Febook%2F_3yNL1BFdDOauTYaFKJXww&u1=week99-2026-12-10\n查看當
+ 週各書評價: https://kobo99.com/
+URL:https://click.linksynergy.com/deeplink?id=4fo2ittUtjQ&mid=37217&murl=ht
+ tps%3A%2F%2Fwww.kobo.com%2Ftw%2Fzh%2Febook%2F_3yNL1BFdDOauTYaFKJXww&u1=we
+ ek99-2026-12-10
+UID:kobo99-2026-w50-08@kobo99-tracker
+DTSTAMP:20261210T014558Z
 END:VEVENT
 END:VCALENDAR

@@ -1,148 +1,148 @@
 {
   "year": 2026,
-  "week": 49,
-  "kobo_url": "https://www.kobo.com/zh/blog/weekly-dd99-2026-w49",
-  "sale_label": "NT$99 特價：12/3（四）～12/9（三）",
-  "sale_start": "2026-12-03",
-  "sale_end": "2026-12-09",
+  "week": 50,
+  "kobo_url": "https://www.kobo.com/zh/blog/weekly-dd99-2026-w50",
+  "sale_label": "NT$99 特價：12/10（四）～12/16（三）",
+  "sale_start": "2026-12-10",
+  "sale_end": "2026-12-16",
   "on_sale": true,
-  "updated_at": "2026-12-03T16:32:29.479241+08:00",
+  "updated_at": "2026-12-10T09:29:57.457227+08:00",
   "books": [
     {
-      "title": "不受傷創業",
-      "author": "湯姆．艾森曼",
-      "original_title": "Why Startups Fail A New Roadmap for Entrepreneurial Success",
-      "isbn": "9789865254162",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA?sId=989f62ff-efb9-4f43-b598-9b338f8739b2&ssId=cn8qZ-Km0B5oG90KLeka2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$413",
-      "cover_url": "covers/a7gZjaFS-TK6b6Ktw9Q-FA.jpg",
+      "title": "吝嗇鬼與揮霍者：行為科學家真相全揭密！從人際衝突、情緒勒索、價值矛盾、擇偶交友到宿命世襲的金錢心理學",
+      "author": "史考特．瑞克",
+      "original_title": "Tightwads and Spendthrifts：Navigating the Money Minefield in Real Relationships",
+      "isbn": "9786267643273",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/FwdH7kLwyzGhtchdBczoyg?sId=47f1f7fe-1850-4ae4-ba1f-1a1270e41524&ssId=ajhg_-qAa4DeMJ3VfuTua&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$266",
+      "cover_url": "covers/FwdH7kLwyzGhtchdBczoyg.jpg",
       "sale_price": "NT$99",
-      "date": "12/03",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
+      "date": "12/10",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
       "on_sale": true,
-      "publisher": "天下文化出版社",
-      "publish_date": "2021年12月27日",
+      "publisher": "方言文化",
+      "publish_date": "2025年4月25日",
       "language": "Chinese (Traditional)",
-      "original_author": "Tom Eisenmann",
-      "description": "哈佛商學院的6堂必修課，幫助新創企業避開失敗陷阱，建立穩定獲利的成功事業。從這些企業失敗的模式中建立實用的思考框架，並提供許多策略與技巧，就算企業無法快速壯大，也能毫髮無傷的從中習得寶貴經驗。",
-      "last_updated": "2026-12-03T16:32:29.479241+08:00",
+      "original_author": "Scott Rick",
+      "description": "談錢傷感情，不談錢萬萬不行。改變金錢觀思維，生活百事順暢無礙，透過本書認識你的金錢心理，教導找出的適合自己和諧金錢心態。在金錢和健全關係中取得最佳平衡！讓你的生活與理財之路不再崎嶇。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
       "ratings": {
         "kobo": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA?sId=989f62ff-efb9-4f43-b598-9b338f8739b2&ssId=cn8qZ-Km0B5oG90KLeka2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050118200?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.6,
-          "count": 8,
-          "url": "https://moo.im/a/26jqsQ",
-          "raw_url": "https://readmoo.com/book/210210895000101"
-        },
-        "goodreads": {
-          "score": 4.13,
-          "count": 505,
-          "url": "https://www.goodreads.com/book/show/54500037",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B08CD3V6Y2/ref=x_gr_bb_kindle",
-          "confidence": 55,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 173,
-          "url": "https://www.amazon.com/gp/product/B08CD3V6Y2/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.21
-    },
-    {
-      "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
-      "author": "湯姆．狄馬克、提摩西．李斯特",
-      "original_title": "Peopleware: Productive Projects and Teams, 3rd Edition",
-      "isbn": "3119869916240",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/peopleware-5?sId=c13df286-6dfb-43f4-b114-8d3cb6b87c10&ssId=c5E8lBurgALIshkcpv4kf&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$340",
-      "cover_url": "covers/peopleware-5.jpg",
-      "sale_price": "NT$99",
-      "date": "12/04",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
-      "on_sale": true,
-      "publisher": "城邦出版集團",
-      "publish_date": "2020年10月15日",
-      "language": "Chinese (Traditional)",
-      "original_author": "Tom DeMarco; Timothy Lister",
-      "description": "如何真正發揮人才的力量、凝聚高生產力的團隊，這本書做了最佳建議。對於今天越來越重要的知識型產業、創意產業，這本書都值得參考。使你的專案、生產力，都能有效提升，對於管理者來說，每年都應該重讀一次。",
-      "last_updated": "2026-12-03T16:32:29.479241+08:00",
-      "ratings": {
-        "kobo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5?sId=c13df286-6dfb-43f4-b114-8d3cb6b87c10&ssId=c5E8lBurgALIshkcpv4kf&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
-        },
-        "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050078693?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.kobo.com/tw/zh/ebook/FwdH7kLwyzGhtchdBczoyg?sId=47f1f7fe-1850-4ae4-ba1f-1a1270e41524&ssId=ajhg_-qAa4DeMJ3VfuTua&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
+        },
+        "books_com": {
+          "score": 3.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050261596?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.6,
-          "count": 8,
-          "url": "https://moo.im/a/79dDRZ",
-          "raw_url": "https://readmoo.com/book/210159562000101"
+          "score": 4.7,
+          "count": 3,
+          "url": "https://moo.im/a/79jlTW",
+          "raw_url": "https://readmoo.com/book/210383027000101"
         },
         "goodreads": {
-          "score": 4.14,
-          "count": 9996,
-          "url": "https://www.goodreads.com/book/show/67825",
+          "score": 3.74,
+          "count": 276,
+          "url": "https://www.goodreads.com/book/show/126919601",
           "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B00DY5A8X2/ref=x_gr_bb_kindle",
+          "amazon_url": "https://www.amazon.com/gp/product/B0C1X6XZJP/ref=x_gr_bb_kindle",
           "confidence": 90,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.4,
-          "count": 1197,
-          "url": "https://www.amazon.com/gp/product/B00DY5A8X2/ref=x_gr_bb_kindle"
+          "score": 4.6,
+          "count": 34,
+          "url": "https://www.amazon.com/-/zh_TW/Scott-Rick-ebook/dp/B0C1X6XZJP/ref=sr_1_1"
         }
       },
-      "avg_score": 4.2
+      "avg_score": 4.09
     },
     {
-      "title": "白话零信任",
-      "author": "冀托",
-      "original_title": "",
-      "isbn": "7584047379524",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/1hXxd1TORzOaw8_8IbmPjQ?sId=1a3dee49-fb06-42e2-9a35-33e258c088c7&ssId=0jjRerxbUl-Jv8HOWO4MQ&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$199",
-      "cover_url": "covers/1hXxd1TORzOaw8_8IbmPjQ.jpg",
+      "title": "超越AI的思考架構",
+      "author": "庫基耶（Kenneth Cukier）;麥爾荀伯格（Viktor Mayer-Schönberger）;德菲爾利科德（Francis de Véricourt）",
+      "original_title": "Framers:Human Advantage in an Age of Technology and Turmoil",
+      "isbn": "9786263553484",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/ai-139?utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$360",
+      "cover_url": "covers/ai-139.jpg",
       "sale_price": "NT$99",
-      "date": "12/04",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
+      "date": "12/11",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
       "on_sale": true,
-      "publisher": "电子工业出版社",
-      "publish_date": "2022年6月1日",
-      "language": "Chinese (Simplified)",
-      "original_author": null,
-      "description": "零信任是近年來安全領域的熱門話題，已經在多個行業進入落地階段。本書總結了零信任應對各類安全威脅的防禦手段，介紹了如何根據實際情況規劃、建設零信任網路，如何使用零信任進行整體安全運營。",
-      "last_updated": "2026-12-03T16:45:29.512833+08:00",
+      "publisher": "天下文化出版社",
+      "publish_date": "2023年8月31日",
+      "language": "Chinese (Traditional)",
+      "original_author": "Kenneth Cukier; Viktor Mayer-Schönberger; Francis de Véricourt",
+      "description": "以思維造局迎戰數位變局，AI善於計算，但想解決問題，依然得靠人類獨有的思考架構。在這個全球動盪的時代，我們應該擴增自己的架構庫，以便因應各種問題，將事情看得更深、更透澈，找出理想的新思考架構。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/1hXxd1TORzOaw8_8IbmPjQ?sId=1a3dee49-fb06-42e2-9a35-33e258c088c7&ssId=0jjRerxbUl-Jv8HOWO4MQ&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
+          "url": "https://www.kobo.com/tw/zh/ebook/ai-139?utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050178007?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 2.5,
+          "count": 2,
+          "url": "https://moo.im/a/1grszH",
+          "raw_url": "https://readmoo.com/book/210288616000101"
+        },
+        "goodreads": {
+          "score": 3.52,
+          "count": 588,
+          "url": "https://www.goodreads.com/book/show/55502856",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B08JKPL48K/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.3,
+          "count": 186,
+          "url": "https://www.amazon.com/-/zh_TW/Kenneth-Cukier-ebook/dp/B08JKPL48K/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.03
+    },
+    {
+      "title": "开蒙：京剧常识与鉴赏一本通",
+      "author": "张永和 张婧",
+      "original_title": "",
+      "isbn": "7584049665830",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/pqXyn9enNz2Rc1ZEionA5Q?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$199",
+      "cover_url": "covers/pqXyn9enNz2Rc1ZEionA5Q.jpg",
+      "sale_price": "NT$99",
+      "date": "12/11",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
+      "on_sale": true,
+      "publisher": "华文出版社",
+      "publish_date": "2023年5月1日",
+      "language": "Chinese (Simplified)",
+      "original_author": null,
+      "description": "本書是一部瞭解京劇基本常識與鑒賞方法的圖文百科式入門讀物。意在引導廣大青少年瞭解京劇，走近國粹。幫助他們通過對京劇基本常識與外在形式包括唱念做打、手眼身法步等的把握，感悟京劇藝術的魅力。",
+      "last_updated": "2026-12-10T09:45:55.655893+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/pqXyn9enNz2Rc1ZEionA5Q?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
         },
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/CN11780449?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/CN11895979?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": null,
@@ -167,256 +167,195 @@
       "avg_score": null
     },
     {
-      "title": "漫長的告別【偵探馬羅系列最高傑作】—獨家收錄村上春樹日版譯後記",
-      "author": "瑞蒙．錢德勒",
-      "original_title": "The Long Goodbye",
-      "isbn": "3029571348704",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/XLhDu0VEsTelw23pLGEnhw?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=3&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$266",
-      "cover_url": "covers/XLhDu0VEsTelw23pLGEnhw.jpg",
+      "title": "米奇7號",
+      "author": "愛德華．艾希頓",
+      "original_title": "Mickey 7",
+      "isbn": "9786269673315",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/rsQ8w0X0BDKbffD12re_ow?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=3&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$294",
+      "cover_url": "covers/rsQ8w0X0BDKbffD12re_ow.jpg",
       "sale_price": "NT$99",
-      "date": "12/05",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
+      "date": "12/12",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
       "on_sale": true,
-      "publisher": "時報出版",
-      "publish_date": "2008年7月1日",
+      "publisher": "圓神出版事業機構",
+      "publish_date": "2023年1月1日",
       "language": "Chinese (Traditional)",
-      "original_author": "Raymond Chandler",
-      "description": "故事從加州的一處酒店開場，私家偵探馬羅遇到了一個穿著得體、蒼白有禮但臉上有疤的男子，接下來他們將開始一段短暫卻要命的友誼，這段已經被視為偵探小說史上經典的動人友情將會為馬羅帶來難以探測的危機。",
-      "last_updated": "2026-12-03T16:45:28.996856+08:00",
+      "original_author": "Edward Ashton",
+      "description": "死亡不好玩，但偏偏要死了才有活路，那該怎麼辦？在太空任務中，靠著高科技複製技術，米奇總是能起死回生。兩位米奇要先攜手躲過所有基地人員的考驗，可拋可棄的宇宙級社畜求生指南，死活都要看。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
       "ratings": {
         "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/XLhDu0VEsTelw23pLGEnhw?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=3&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
+          "score": 3.7,
+          "count": 25,
+          "url": "https://www.kobo.com/tw/zh/ebook/rsQ8w0X0BDKbffD12re_ow?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=3&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
         },
         "books_com": {
           "score": 4.0,
-          "count": 11,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050106910?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "count": 10,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050150326?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.4,
-          "count": 74,
-          "url": "https://moo.im/a/05ntDM",
-          "price_reg": 266,
-          "price_promo": null,
-          "raw_url": "https://readmoo.com/book/210193080000101"
+          "score": 4.3,
+          "count": 280,
+          "url": "https://moo.im/a/5kuDKO",
+          "raw_url": "https://readmoo.com/book/210258642000101"
         },
         "goodreads": {
-          "score": 4.19,
-          "count": 49078,
-          "url": "https://www.goodreads.com/book/show/2054",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false,
-          "amazon_url": "https://www.amazon.com/dp/0394757688"
+          "score": 3.78,
+          "count": 66452,
+          "url": "https://www.goodreads.com/book/show/62030429",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
         },
         "amazon_com": {
           "score": 4.3,
-          "count": 5903,
-          "url": "https://www.amazon.com/dp/0394757688"
+          "count": 10081,
+          "url": "https://www.amazon.com/-/zh_TW/Edward-Ashton-ebook/dp/B092T7R689/ref=sr_1_1"
         }
       },
-      "avg_score": 4.2
+      "avg_score": 4.08
     },
     {
-      "title": "23對染色體",
-      "author": "馬特．瑞德利",
-      "original_title": "Genome: the Autobiography of a species in 23 Chapters",
-      "isbn": "9786263180741",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$360",
-      "cover_url": "covers/_DmxvBuMnjC6LrhmA0i94Q.jpg",
+      "title": "萬物簡史（上）：天地奇航",
+      "author": "比爾．布萊森",
+      "original_title": "A Short History of Nearly Everything",
+      "isbn": "9789865252465",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/gT8dm33pLD-ghq16H05hQQ?sId=c71c292a-ab44-429a-870c-b7065c1afcd1&ssId=GL8FaDEePQq_Wa9mSTIkL&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$563",
+      "cover_url": "covers/gT8dm33pLD-ghq16H05hQQ.jpg",
       "sale_price": "NT$99",
-      "date": "12/06",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
+      "date": "12/13",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
       "on_sale": true,
-      "publisher": "城邦出版集團",
-      "publish_date": "2021年11月4日",
+      "publisher": "天下文化出版社",
+      "publish_date": "2021年7月30日",
       "language": "Chinese (Traditional)",
-      "original_author": "Matt Ridley",
-      "description": "第一本詳實介紹人類基因組，既叫好又叫座的遺傳學科普書。作者從人類的23對染色體裡各選出一個新發現的基因，述說其故事，並將人類與其遠祖的歷史，由生命誕生之初娓娓道來，鋪陳到未來醫學的啟蒙之際。",
-      "last_updated": "2026-12-03T16:32:29.479241+08:00",
+      "original_author": "Bill Bryson",
+      "description": "最受歡迎的旅遊科普作家，為天地萬物寫下最動人的傳記。人類認識自然的過程，歷經了各種曲折，即便經過極大的努力，至今仍有許多未解之謎。布萊森以幽默、驚奇的方式，帶領讀者從一無所知，到近乎無所不知。",
+      "last_updated": "2026-12-10T09:45:54.709848+08:00",
       "ratings": {
         "kobo": {
+          "score": 3.7,
+          "count": 3,
+          "url": "https://www.kobo.com/tw/zh/ebook/gT8dm33pLD-ghq16H05hQQ?sId=c71c292a-ab44-429a-870c-b7065c1afcd1&ssId=GL8FaDEePQq_Wa9mSTIkL&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
+        },
+        "books_com": {
           "score": 4.5,
-          "count": 4,
-          "url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
-        },
-        "books_com": {
-          "score": 4.0,
           "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050116752?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 8,
-          "url": "https://moo.im/a/01789j",
-          "raw_url": "https://readmoo.com/book/210209784000101"
-        },
-        "goodreads": {
-          "score": 4.06,
-          "count": 28791,
-          "url": "https://www.goodreads.com/book/show/4591",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B00AXXUA7C/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 1948,
-          "url": "https://www.amazon.com/gp/product/B00AXXUA7C/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.16
-    },
-    {
-      "title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
-      "author": "Mugitaro",
-      "original_title": "東大生が日本を100人の島に例えたら 面白いほど経済がわかった!",
-      "isbn": "9789863849711",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g?sId=3a77d14c-6197-40d0-8d37-bc111d1546d1&ssId=MULazz9hLue3-9fVEwYbr&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$385",
-      "cover_url": "covers/va_Ewpr1jTGaUVPO998a7g.jpg",
-      "sale_price": "NT$99",
-      "date": "12/07",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
-      "on_sale": true,
-      "publisher": "讀書共和國出版集團",
-      "publish_date": "2023年12月27日",
-      "language": "Chinese (Traditional)",
-      "original_author": "ムギタロー",
-      "description": "東大生獨創「100人島」趣味故事，複雜的經濟學理論一讀就懂。書中的島嶼故事皆改編自現實世界的經濟時事，作者會在每章末詳細解說來龍去脈，帶領讀者了解全球經濟大事，吸收到最全面且系統化的經濟學知識。",
-      "last_updated": "2026-12-03T16:45:29.275041+08:00",
-      "ratings": {
-        "kobo": {
-          "score": 4.2,
-          "count": 5,
-          "url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g?sId=3a77d14c-6197-40d0-8d37-bc111d1546d1&ssId=MULazz9hLue3-9fVEwYbr&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 7,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050195173?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.9,
-          "count": 14,
-          "url": "https://moo.im/a/68uyAS",
-          "price_reg": 385,
-          "price_promo": null,
-          "raw_url": "https://readmoo.com/book/210306294000101"
-        },
-        "goodreads": {
-          "score": 3.5,
-          "count": 2,
-          "url": "https://www.goodreads.com/book/show/125552983",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false,
-          "amazon_url": "https://www.amazon.co.jp/dp/480140099X"
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 488,
-          "url": "https://www.amazon.co.jp/dp/480140099X"
-        }
-      },
-      "avg_score": 4.21
-    },
-    {
-      "title": "危險心智：司法精神醫學專家的暴力犯罪檔案",
-      "author": "塔吉．納森醫師、Dr. Taj Nathan",
-      "original_title": "Dangerous Minds: A Forensic Psychiatrist's Quest to Understand Violence",
-      "isbn": "9789864931712",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/g-1l2TVd2Dm9qrw78jTuMg?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$364",
-      "cover_url": "covers/g-1l2TVd2Dm9qrw78jTuMg.jpg",
-      "sale_price": "NT$99",
-      "date": "12/08",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
-      "on_sale": true,
-      "publisher": "大雁文化事業股份有限公司",
-      "publish_date": "2024年4月1日",
-      "language": "Chinese (Traditional)",
-      "original_author": null,
-      "description": "從事司法精神醫學工作超過二十年，塔吉．納森醫師透過經手的奇特案件，探討暴力行為背後的心理歷程。以令人信服的醫學角度分析這些病患，是如何受到童年創傷或社會與文化影響，才選擇往危險行為靠攏。",
-      "last_updated": "2026-12-03T16:32:29.479241+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/g-1l2TVd2Dm9qrw78jTuMg?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050212845?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050098205?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": 4.7,
-          "count": 6,
-          "url": "https://moo.im/a/09inFN",
-          "raw_url": "https://readmoo.com/book/210324263000101"
+          "count": 46,
+          "url": "https://moo.im/a/agpyMU",
+          "raw_url": "https://readmoo.com/book/210189408000101"
         },
         "goodreads": {
-          "score": 4.06,
-          "count": 215,
-          "url": "https://www.goodreads.com/book/show/58557307",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B0B4JGMPTJ/ref=x_gr_bb_kindle",
-          "confidence": 55,
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 19978,
+          "url": "https://www.amazon.com/-/zh_TW/Bill-Bryson-ebook/dp/B000FBFNII/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.25
+    },
+    {
+      "title": "厭女：日本的女性嫌惡（全新增訂版）",
+      "author": "上野千鶴子",
+      "original_title": "",
+      "isbn": "9789863235620",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/9AN7QfUl2zOoOpFaof2xUQ?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$199",
+      "cover_url": "covers/9AN7QfUl2zOoOpFaof2xUQ.jpg",
+      "sale_price": "NT$99",
+      "date": "12/14",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
+      "on_sale": true,
+      "publisher": "聯合文學出版社",
+      "publish_date": "2023年9月7日",
+      "language": "Chinese (Traditional)",
+      "original_author": null,
+      "description": "女性主義經典力作。為何女子被弄得很難搞？你可能從來不知道，自己患了厭女症。日本女性主義學者上野千鶴子剖析日本社會「性」與「性別」相關議題，所有的理所當然與難以啟齒的不快，都是厭女症作祟。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
+      "ratings": {
+        "kobo": {
+          "score": 4.5,
+          "count": 48,
+          "url": "https://www.kobo.com/tw/zh/ebook/9AN7QfUl2zOoOpFaof2xUQ?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 5,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050180011?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 95,
+          "url": "https://moo.im/a/0swJTW",
+          "raw_url": "https://readmoo.com/book/210290762000101"
+        },
+        "goodreads": {
+          "score": 4.39,
+          "count": 958,
+          "url": "https://www.goodreads.com/book/isbn/9789863235620",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/B0CHMFJM59/ref=x_gr_bb_kindle",
+          "confidence": 65,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.4,
-          "count": 215,
-          "url": "https://www.amazon.com/gp/product/B0B4JGMPTJ/ref=x_gr_bb_kindle"
+          "score": 4.5,
+          "count": 7,
+          "url": "https://www.amazon.com/-/zh_TW/%E4%B8%8A%E9%87%8E%E5%8D%83%E9%B6%B4%E5%AD%90-ebook/dp/B0CHMFJM59/ref=sr_1_1"
         }
       },
-      "avg_score": 4.18
+      "avg_score": 4.27
     },
     {
-      "title": "動動天才：伸展、重訓前提升運動感的高效法",
-      "author": "JIDAI",
-      "original_title": "「動き」の天才になる!：筋トレ・ストレッチ以前の運動センスを高める方法",
-      "isbn": "9789863708247",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw?sId=148ddfa9-3c55-4e5f-ab78-2724fb913167&ssId=Wy1e-an07iT1-zMprFbw1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203",
-      "kobo_price": "NT$294",
-      "cover_url": "covers/SVu_2iIjjz6yhHVTAu7iaw.jpg",
+      "title": "這樣管理Z世代：不討好也不打擊的11條「平衡感」法則，帶出穩定新世代人才！",
+      "author": "橫山信弘",
+      "original_title": "若者に辞められると困るので、強く言えません：マネジャーの心の負担を減らす11のルール",
+      "isbn": "9786267691311",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/z-11-1?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=5&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$280",
+      "cover_url": "covers/z-11-1.jpg",
       "sale_price": "NT$99",
-      "date": "12/09",
-      "sale_start": "2026-12-03",
-      "sale_end": "2026-12-09",
+      "date": "12/15",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
       "on_sale": true,
-      "publisher": "楓書坊文化出版社",
-      "publish_date": "2025年8月11日",
+      "publisher": "城邦出版集團",
+      "publish_date": "2025年4月15日",
       "language": "Chinese (Traditional)",
       "original_author": null,
-      "description": "成為運用身體的天才。隨著本書六大章節的介紹，一起練習如何提高對身體的熟悉度，在維持身心的協調、能量順暢流動後，不僅能提升運動效果，也會在不知不覺間，感受到身體更加靈敏輕盈的改變。",
-      "last_updated": "2026-12-03T16:32:29.479241+08:00",
+      "description": "管理Z世代屬下，不必討好也不刻意嚴厲，只要掌握「平衡感」。本書中整理出11條管理溝通術，協助管理者在這個變化不斷的新世代有效管理員工、進行溝通，在不同工作情境與突發狀況下也能輕鬆應對。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw?sId=148ddfa9-3c55-4e5f-ab78-2724fb913167&ssId=Wy1e-an07iT1-zMprFbw1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261203"
+          "url": "https://www.kobo.com/tw/zh/ebook/z-11-1?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=5&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
         },
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050276341?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050268247?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 3.0,
+          "score": 4.0,
           "count": 1,
-          "url": "https://moo.im/a/07yCDX",
-          "raw_url": "https://readmoo.com/book/210403755000101"
+          "url": "https://moo.im/a/28fvHQ",
+          "raw_url": "https://readmoo.com/book/210391823000101"
         },
         "goodreads": {
           "score": null,
@@ -429,11 +368,64 @@
         },
         "amazon_com": {
           "score": 4.0,
-          "count": 204,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4814203012/ref=sr_1_1"
+          "count": 68,
+          "url": "https://www.amazon.co.jp/-/zh/dp/B0CQZFX63W/ref=sr_1_1"
         }
       },
-      "avg_score": 4.1
+      "avg_score": 4.11
+    },
+    {
+      "title": "有趣到睡不著的演化：沒有你我也無法生存？",
+      "author": "長谷川英祐",
+      "original_title": "面白くて眠れなくなる進化論",
+      "isbn": "9786269845293",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/_3yNL1BFdDOauTYaFKJXww?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=8&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210",
+      "kobo_price": "NT$266",
+      "cover_url": "covers/_3yNL1BFdDOauTYaFKJXww.jpg",
+      "sale_price": "NT$99",
+      "date": "12/16",
+      "sale_start": "2026-12-10",
+      "sale_end": "2026-12-16",
+      "on_sale": true,
+      "publisher": "讀書共和國出版集團",
+      "publish_date": "2025年4月9日",
+      "language": "Chinese (Traditional)",
+      "original_author": null,
+      "description": "千萬別把它當作睡前讀物，因為你一翻開就停不下來！書本舉出多種生物為例，用科學觀點說明生物「為何」、「如何」發展出這些奇特生態，並闡述演化論的歷史以及未來的發展。一起踏上演化論的探險之旅吧。",
+      "last_updated": "2026-12-10T09:29:57.457227+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/_3yNL1BFdDOauTYaFKJXww?sId=548909d6-6be5-44cf-8e15-c13c18377edc&ssId=FAQlcUueAbge5FHS1Smj7&cPos=8&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261210"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050259140?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/69uJYZ",
+          "raw_url": "https://readmoo.com/book/210381244000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.2,
+          "count": 20,
+          "url": "https://www.amazon.co.jp/-/zh/dp/B01B409NRA/ref=sr_1_3"
+        }
+      },
+      "avg_score": 4.15
     }
   ]
 }
