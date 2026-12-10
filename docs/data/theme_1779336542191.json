@@ -1,50 +1,346 @@
 {
   "source_url": "https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion",
-  "updated_at": "2026-11-26T09:29:36.089605+08:00",
+  "updated_at": "2026-12-10T09:48:28.186222+08:00",
   "books": [
     {
-      "title": "每天用得到的心理學",
-      "author": "韓昭苑 한소원",
-      "original_title": "심리학은 어떻게 삶의 무 기가 되는가",
-      "original_author": "한소원",
-      "isbn": "9786267862995",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/S4-R24qsxjiKOTA4rev-Xg?sId=dd9c6bf9-26a5-4204-acc2-ad6e59a72512&ssId=S-zFWoXFCCLFXvShI5jFb&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=publicationpicks-20261218",
-      "kobo_price": "NT$294",
-      "cover_url": "covers/S4-R24qsxjiKOTA4rev-Xg.jpg",
-      "sale_price": "NT$250",
-      "price_source": "readmoo_orig",
-      "sale_end": "11/26",
-      "description": "首爾大學心理學系教授帶你從日常可能遇到的問題出發，搭配經典研究、實驗和生活案例，解析背後的心理機制，再告訴你如何運用在現實生活中。84個心理學法則，幫助你調整行為、提升效率，也讓自己活得更幸福！",
-      "publish_date": "2026年11月12日",
-      "last_updated": "2026-11-26T09:29:36.089605+08:00",
-      "listed_at": "2026-11-19",
-      "short_affiliate_url": "https://reurl.cc/k9DWp9",
+      "title": "AI帝國",
+      "author": "郝珂靈",
+      "original_title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
+      "original_author": "Karen Hao",
+      "isbn": "9786266529103",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/ai-openai?sId=25878f9e-11b0-4fd9-9d87-42285869d93e&ssId=6cgzs2HktaL83AVwTNGqq&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$562",
+      "cover_url": "covers/ai-openai.jpg",
+      "sale_price": "NT$478",
+      "price_source": "kobo",
+      "sale_end": "12/9",
+      "description": "造福全人類的承諾？從科技巨頭的辦公室到全球各地的勞工與社群，科技記者郝珂靈歷時5年追蹤這家公司，並透過本書揭開一個令人難以迴避的問題：當少數企業握有模型、資本和制定規則的影響力，誰能參與決定AI的未來？",
+      "publish_date": "2026年11月25日",
+      "last_updated": "2026-12-10T09:48:28.186222+08:00",
+      "listed_at": "2026-11-26",
+      "short_affiliate_url": "https://reurl.cc/NOzg0x",
       "genre_tags": [
-        "非小說",
-        "健康與幸福",
-        "心理學",
-        "諮詢",
-        "非小說",
-        "健康與幸福",
-        "自助",
-        "自我改善",
-        "勵志"
+        "企業與金融",
+        "經濟學",
+        "經濟發展"
       ],
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/S4-R24qsxjiKOTA4rev-Xg?sId=dd9c6bf9-26a5-4204-acc2-ad6e59a72512&ssId=S-zFWoXFCCLFXvShI5jFb&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=publicationpicks-20261218"
+          "url": "https://www.kobo.com/tw/zh/ebook/ai-openai?sId=25878f9e-11b0-4fd9-9d87-42285869d93e&ssId=6cgzs2HktaL83AVwTNGqq&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050364159?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365260?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/drvMSU"
+          "url": "https://moo.im/a/13optB"
+        },
+        "goodreads": {
+          "score": 4.02,
+          "count": 18090,
+          "url": "https://www.goodreads.com/book/show/222725518",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.4,
+          "count": 2692,
+          "url": "https://www.amazon.com/gp/product/B0DQSQKMY4/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.19
+    },
+    {
+      "title": "提問：開啟未來的力量",
+      "author": "拉妮．沃森",
+      "original_title": "Q: The Hidden Power of Questions in a World That Wants Answers",
+      "original_author": "Lani Watson",
+      "isbn": "9786264333191",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Q0Zq6Rcb8TuXKXxOrqlmtQ?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=2&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$336",
+      "cover_url": "covers/Q0Zq6Rcb8TuXKXxOrqlmtQ.jpg",
+      "sale_price": "NT$286",
+      "price_source": "readmoo_orig",
+      "sale_end": "12/10",
+      "description": "專研問題學的哲學家，帶來培養提問心態的十個練習工具。想知道你是屬於哪種類型的提問者？本書將帶領我們走上一段顛覆想像的旅程，探索提問的藝術與科學，將改變你對世界的看法，重拾你早在學會說話之前就已學會的技能。",
+      "publish_date": "2026年12月1日",
+      "last_updated": "2026-12-10T10:01:33.597505+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/Q0Zq6Rcb8TuXKXxOrqlmtQ?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=2&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365915?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/9bpwBX",
+          "price_reg": 336,
+          "price_promo": null,
+          "raw_url": "https://readmoo.com/book/210512777000101"
+        },
+        "goodreads": {
+          "score": 3.74,
+          "count": 56,
+          "url": "https://www.goodreads.com/book/show/243591795",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0FZKH9PCZ/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.4,
+          "count": 39,
+          "url": "https://www.amazon.com/gp/product/B0FZKH9PCZ/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.13
+    },
+    {
+      "title": "未來始於Z世代",
+      "author": "提姆‧艾爾默 Tim Elmore",
+      "original_title": "The Future Begins with Z: Nine Strategies to Lead Generation Z as They Disrupt the Workplace",
+      "original_author": "Tim Elmore",
+      "isbn": "9786267873854",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/z-104?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=3&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$394",
+      "cover_url": "covers/z-104.jpg",
+      "sale_price": "NT$335",
+      "price_source": "readmoo_orig",
+      "sale_end": "12/10",
+      "description": "Z世代如何引領我們成為更好的人？本書融合研究數據、心理學及真實案例，濃縮作者培訓年輕世代的豐富經歷，以務實且深具洞察力的筆法，剖析形塑Z世代的脈絡及價值觀，挖掘Z世代的潛能，把「地雷」變「黃金」。",
+      "publish_date": "2026年11月27日",
+      "last_updated": "2026-12-10T09:48:28.186222+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/z-104?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=3&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 5,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365863?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/5hvzUW",
+          "raw_url": "https://readmoo.com/book/210513744000101"
+        },
+        "goodreads": {
+          "score": 4.0,
+          "count": 77,
+          "url": "https://www.goodreads.com/book/show/229124246",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B0F1FF7WL9/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.7,
+          "count": 59,
+          "url": "https://www.amazon.com/gp/product/B0F1FF7WL9/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.2
+    },
+    {
+      "title": "重返大氣層",
+      "author": "艾瑞克．伯格",
+      "original_title": "Reentry",
+      "original_author": "Eric Berger",
+      "isbn": "9786264660587",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/spacex-14?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=5&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$390",
+      "cover_url": "covers/spacex-14.jpg",
+      "sale_price": "NT$332",
+      "price_source": "readmoo_orig",
+      "sale_end": "12/11",
+      "description": "SpaceX最瘋狂的工程血淚史。一家搖搖欲墜、瀕臨破產的新創公司，如何逆襲登頂全球太空霸主，開創航太新時代？前所未聞的內部訪談、未曾公開的技術失誤，一場驚心動魄、令人如歷其境的真實企業史詩！",
+      "publish_date": "2026年11月27日",
+      "last_updated": "2026-12-10T09:48:28.186222+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/spacex-14?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=5&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365846?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/19egDI",
+          "raw_url": "https://readmoo.com/book/210513601000101"
+        },
+        "goodreads": {
+          "score": 4.46,
+          "count": 1672,
+          "url": "https://www.goodreads.com/book/show/205309521",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0CS8WZRNJ/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.7,
+          "count": 896,
+          "url": "https://www.amazon.com/gp/product/B0CS8WZRNJ/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.34
+    },
+    {
+      "title": "Token經濟",
+      "author": "白惠天、袁曉輝、司曉",
+      "original_title": "Token经济",
+      "original_author": null,
+      "isbn": "9786267916636",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/token-token?sId=c30c76c9-f815-46fe-9391-1316bb5274e3&ssId=SkvXH82Jjr_YEI7oIY8Yd&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$360",
+      "cover_url": "covers/token-token.jpg",
+      "sale_price": "NT$306",
+      "price_source": "",
+      "sale_end": "12/16",
+      "description": "掌握Token效率，算力開銷就能沉澱為智力資產。本書由騰訊研究院院長司曉、高級顧問袁曉輝與高級研究員白惠天共同撰寫，系統拆解Token經濟的運作邏輯，帶你掌握以Token效率為核心的成本治理與商業決策。",
+      "publish_date": "2026年12月2日",
+      "last_updated": "2026-12-10T09:59:25.160168+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/fr/zh/ebook/token-token?sId=c30c76c9-f815-46fe-9391-1316bb5274e3&ssId=SkvXH82Jjr_YEI7oIY8Yd&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/03byHY",
+          "raw_url": "https://readmoo.com/book/210514671000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.amazon.com/-/zh_TW/Gerald-Yang-ebook/dp/B0GML7S59M/ref=sr_1_1"
+        }
+      },
+      "avg_score": null
+    },
+    {
+      "title": "暴雪風雲錄",
+      "author": "傑森．史奈爾",
+      "original_title": "PLAY NICE: THE RISE, FALL, AND FUTURE OF BLIZZARD ENTERTAINMENT",
+      "original_author": null,
+      "isbn": "9786267901953",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Hy0vaNRvgzOpVwgMwis4wg?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$380",
+      "cover_url": "covers/Hy0vaNRvgzOpVwgMwis4wg.jpg",
+      "sale_price": "NT$323",
+      "price_source": "readmoo_orig",
+      "sale_end": "12/16",
+      "description": "遊戲史上打造出最多款熱門遊戲的公司，讓遊戲變成如同體育競賽的催生者！以第一手資料撰寫而成，本書記錄了暴雪娛樂長達三十多年的奇幻旅程，從混沌管理到甜甜圈理論，讓我們看見何謂「流淌著暴雪的藍色血液」。",
+      "publish_date": "2026年12月2日",
+      "last_updated": "2026-12-10T09:48:28.186222+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/Hy0vaNRvgzOpVwgMwis4wg?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050366407?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/koqwDR",
+          "raw_url": "https://readmoo.com/book/210514766000101"
+        },
+        "goodreads": {
+          "score": 4.15,
+          "count": 8036,
+          "url": "https://www.goodreads.com/book/show/207567968",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B0CTZNNF87/ref=x_gr_bb_kindle",
+          "confidence": 40,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": 4.5,
+          "count": 1736,
+          "url": "https://www.amazon.com/-/zh_TW/Play-Nice-Future-Blizzard-Entertainment/dp/B0CWJWR739/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.23
+    },
+    {
+      "title": "成果思維",
+      "author": "柳朗道",
+      "original_title": "인정받는 노력：일을 했으면 성과를 내라",
+      "original_author": "류랑도",
+      "isbn": "9786267916469",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/sEX3lcHSeD-PDTNZTXBzcw?sId=47c39101-84dc-4410-8260-9074c255b9eb&ssId=OK1CUdmgfMQETOajHGaA2&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$330",
+      "cover_url": "covers/sEX3lcHSeD-PDTNZTXBzcw.jpg",
+      "sale_price": "NT$281",
+      "price_source": "readmoo_orig",
+      "sale_end": "12/16",
+      "description": "如何從單純「被動執行」到精準「交付價值」？韓國績效管理權威柳朗道將多年企業顧問與績效教練經驗，整理成一套從成果逆向規劃的工作方法，改變30萬名上班族的工作方式：不再急著開始做，而是先看清楚終點，再決定目標！",
+      "publish_date": "2026年12月2日",
+      "last_updated": "2026-12-10T09:48:28.186222+08:00",
+      "listed_at": "2026-12-10",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/sEX3lcHSeD-PDTNZTXBzcw?sId=47c39101-84dc-4410-8260-9074c255b9eb&ssId=OK1CUdmgfMQETOajHGaA2&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365253?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/cgsuwN",
+          "raw_url": "https://readmoo.com/book/210514672000101"
         },
         "goodreads": {
           "score": null,
@@ -64,121 +360,54 @@
       "avg_score": null
     },
     {
-      "title": "記憶操控",
-      "author": "史蒂夫．拉米瑞茲",
-      "original_title": "How to Change a Memory: One Neuroscientist’s Quest to Alter the Past",
-      "original_author": "Steve Ramirez",
-      "isbn": "9786264701969",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/FbWUGuNF9jSZmnaEFlzMWA?sId=11bce5f7-8274-44cc-bf41-fcd1781ddab6&ssId=MbiYmbjaR4AukTDu3_PaS&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$360",
-      "cover_url": "covers/FbWUGuNF9jSZmnaEFlzMWA.jpg",
-      "sale_price": "NT$306",
-      "price_source": "readmoo_orig",
-      "sale_end": "11/30",
-      "description": "神經科學最新研究，全面啟動創傷、焦慮、失憶療法新方向。本書作者拉米瑞茲，透過自身的研究歷程以及失去摯友的創傷過往，一步步說明神經科學中記憶研究的發展與現況，包括基礎科學及精神治療上的可能運用。",
-      "publish_date": "2026年10月30日",
-      "last_updated": "2026-11-26T09:29:36.089605+08:00",
-      "listed_at": "2026-11-26",
-      "genre_tags": [
-        "非小說",
-        "健康與幸福",
-        "自助",
-        "自我改善",
-        "記憶改進",
-        "非小說",
-        "科學與自然",
-        "科學"
-      ],
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/FbWUGuNF9jSZmnaEFlzMWA?sId=11bce5f7-8274-44cc-bf41-fcd1781ddab6&ssId=MbiYmbjaR4AukTDu3_PaS&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050361507?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/6bevyG",
-          "raw_url": "https://readmoo.com/book/210509051000101"
-        },
-        "goodreads": {
-          "score": 4.19,
-          "count": 102,
-          "url": "https://www.goodreads.com/book/show/228065082",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0F647YTCH/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.1,
-          "count": 30,
-          "url": "https://www.amazon.com/gp/product/B0F647YTCH/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.16,
-      "short_affiliate_url": "https://reurl.cc/QN8gX5"
-    },
-    {
-      "title": "AI帝國",
-      "author": "郝珂靈",
-      "original_title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
+      "title": "既是生病，也是一道心傷：哈佛精神科教我看見心靈的傷，發掘療癒希望",
+      "author": "亞當．史登",
+      "original_title": "Committed: Dispatches from a Psychiatrist in Training",
       "original_author": null,
-      "isbn": "9786266529103",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/ai-openai?sId=25878f9e-11b0-4fd9-9d87-42285869d93e&ssId=6cgzs2HktaL83AVwTNGqq&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$562",
-      "cover_url": "covers/ai-openai.jpg",
-      "sale_price": "NT$478",
+      "isbn": "9786267946107",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?srsltid=AY6E9633MNg8UYS3J0ui-mq_--_MmmXgUhfNV6ja0gu_HIHYwr5Hckoh&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$370",
+      "cover_url": "covers/xq-hr_iiujycoblf1py-5q.jpg",
+      "sale_price": "NT$315",
       "price_source": "readmoo_orig",
-      "sale_end": "12/9",
-      "description": "造福全人類的承諾？從科技巨頭的辦公室到全球各地的勞工與社群，科技記者郝珂靈歷時5年追蹤這家公司，並透過本書揭開一個令人難以迴避的問題：當少數企業握有模型、資本和制定規則的影響力，誰能參與決定AI的未來？",
-      "publish_date": "2026年11月25日",
-      "last_updated": "2026-11-26T09:29:36.089605+08:00",
-      "listed_at": "2026-11-26",
-      "genre_tags": [
-        "企業與金融",
-        "經濟學",
-        "經濟發展"
-      ],
+      "sale_end": "12/23",
+      "description": "左右治療結果的，除了生物介入手法是否見效之外，醫師能否與病患建立連結、合作，也同等重要。史登記錄自己在哈佛精神科四年的住院醫師訓練，在陪伴病患探索心傷之餘，他也重新理解愛與失去，並看見人心如何形塑人生。",
+      "publish_date": "2026年12月9日",
+      "last_updated": "2026-12-10T09:58:09.577233+08:00",
+      "listed_at": "2026-12-10",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/ai-openai?sId=25878f9e-11b0-4fd9-9d87-42285869d93e&ssId=6cgzs2HktaL83AVwTNGqq&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+          "url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?srsltid=AY6E9633MNg8UYS3J0ui-mq_--_MmmXgUhfNV6ja0gu_HIHYwr5Hckoh&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
         },
         "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365260?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202611"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367013?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/13optB",
-          "raw_url": "https://readmoo.com/book/210513450000101"
+          "url": "https://moo.im/a/4bzEGO",
+          "raw_url": "https://readmoo.com/book/210514464000101"
         },
         "goodreads": {
-          "score": 4.02,
-          "count": 17748,
-          "url": "https://www.goodreads.com/book/show/222725518",
+          "score": 3.87,
+          "count": 3424,
+          "url": "https://www.goodreads.com/book/show/53968493",
           "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B0DQSQKMY4/ref=x_gr_bb_kindle",
+          "amazon_url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle",
           "confidence": 55,
           "cross_validated": true
         },
         "amazon_com": {
           "score": 4.4,
-          "count": 2555,
-          "url": "https://www.amazon.com/gp/product/B0DQSQKMY4/ref=x_gr_bb_kindle"
+          "count": 853,
+          "url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.19,
-      "short_affiliate_url": "https://reurl.cc/NOzg0x"
+      "avg_score": 4.17
     }
   ]
 }
