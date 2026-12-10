@@ -1,71 +1,22 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-12-09T01:38:09.251923+08:00",
+  "updated_at": "2026-12-10T10:06:40.809834+08:00",
   "books": [
-    {
-      "title": "與死者協商",
-      "author": "瑪格麗特．愛特伍",
-      "original_title": "Negotiating with the Dead : A Writer on Writing",
-      "original_author": "Margaret Atwood",
-      "isbn": "9789864897094",
-      "cover_url": "https://cdn.readmoo.com/cover/nk/dlmozeq_460x580.jpg",
-      "publish_date": "2022/10/17",
-      "date": "12/9",
-      "readmoo_url": "https://readmoo.com/book/210252236000101",
-      "daily_price": 99,
-      "daily_price_reg": 315,
-      "daily_discount_label": "22折",
-      "description": "或許所有的寫作，其深層動機都是來自對「人必有死」這一點的畏懼和驚迷\n──想要冒險前往地府一遊，並將某樣事物或某個人帶回人世。一本引人入勝的書――博學但不拘小節，俏皮詼諧但很務實。",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050145060?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.0,
-          "count": 13,
-          "url": "https://moo.im/a/bryQSU",
-          "raw_url": "https://readmoo.com/book/210252236000101"
-        },
-        "goodreads": {
-          "score": 3.9,
-          "count": 5398,
-          "url": "https://www.goodreads.com/book/show/17647",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0FBGQPMJ8/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 179,
-          "url": "https://www.amazon.com/-/zh_TW/Negotiating-Dead-Writing-Margaret-Atwood/dp/1400032601/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.15
-    },
     {
       "title": "貓戰士十週年紀念版 首部曲之一：荒野新生",
       "author": "艾琳．杭特",
       "original_title": "Warriors 1：Into the Wild",
       "original_author": "Erin Hunter",
       "isbn": "9789864438785",
-      "cover_url": "https://cdn.readmoo.com/cover/ea/khehnbk_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/ea/khehnbk_460x580.jpg?v=1704953762",
       "publish_date": "2019/08/01",
       "date": "12/10",
       "readmoo_url": "https://readmoo.com/book/210159302000101",
       "daily_price": 99,
       "daily_price_reg": 175,
-      "daily_discount_label": "",
+      "daily_discount_label": "4折",
       "description": "邪惡勢力興起，原本平靜的荒野也不再安全。天真的寵物貓羅斯提，勇敢邁入野生貓族的世界，實現了星族火之預言的第一步。",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "last_updated": "2026-12-10T10:06:40.809834+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -85,11 +36,11 @@
         },
         "goodreads": {
           "score": 4.32,
-          "count": 129671,
+          "count": 129708,
           "url": "https://www.goodreads.com/book/show/111332",
-          "note": "title+author",
+          "note": "re-fetch",
           "amazon_url": "",
-          "confidence": 75,
+          "confidence": 90,
           "cross_validated": null
         },
         "amazon_com": {
@@ -106,7 +57,7 @@
       "original_title": "이제 독성관계는 정리합니다",
       "original_author": null,
       "isbn": "9786267181188",
-      "cover_url": "https://cdn.readmoo.com/cover/fg/8eehmcl_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/fg/8eehmcl_460x580.jpg?v=1664517695",
       "publish_date": "2022/10/03",
       "date": "12/11",
       "readmoo_url": "https://readmoo.com/book/210247031000101",
@@ -114,7 +65,7 @@
       "daily_price_reg": 265,
       "daily_discount_label": "",
       "description": "你不想失去對他們的愛，\n所以忍受著各種痛苦和不合理，\n想著總有一天他們也會改變——\n但這種魔法般的事，絕對不會發生。不夠優秀的我，面對父親日復一日的言語暴力，繼續忍耐才是「孝順」嗎？",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "last_updated": "2026-12-10T10:06:40.809834+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -137,7 +88,7 @@
           "count": 1,
           "url": "https://www.goodreads.com/book/isbn/9786267181188",
           "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/6267181189/ref=x_gr_bb_amazon",
+          "amazon_url": "",
           "confidence": 20,
           "cross_validated": null
         },
@@ -155,7 +106,7 @@
       "original_title": "",
       "original_author": null,
       "isbn": "9789869857512",
-      "cover_url": "https://cdn.readmoo.com/cover/ha/8gk8ohc_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/ha/8gk8ohc_460x580.jpg?v=1579163955",
       "publish_date": "2020/01/22",
       "date": "12/12",
       "readmoo_url": "https://readmoo.com/book/210127544000101",
@@ -163,7 +114,7 @@
       "daily_price_reg": 154,
       "daily_discount_label": "",
       "description": "29歲單身、後青春期女孩，\n工作忙碌、愛情迷惘、還轉不了大人……\n纖細豐沛的女性情感、奔放線條與手繪水彩水墨，\n法國安古蘭駐村藝術家、楊丞琳《我不認識你》MV插 畫──NIN首部漫畫作品。我們變得忙碌、迷惘，卻不曾停止追求生命的意義。",
-      "last_updated": "2026-12-09T01:47:06.738170+08:00",
+      "last_updated": "2026-12-10T10:14:03.681606+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -185,10 +136,10 @@
           "score": 3.0,
           "count": 1,
           "url": "https://www.goodreads.com/book/isbn/9789869857512",
-          "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/9869857515/ref=x_gr_bb_amazon",
-          "confidence": 20,
-          "cross_validated": false
+          "note": "re-fetch",
+          "amazon_url": "",
+          "confidence": 60,
+          "cross_validated": null
         },
         "amazon_com": {
           "score": null,
@@ -204,7 +155,7 @@
       "original_title": "Um Tímann og Vatnið (On Time and Water)",
       "original_author": "Andri Snær Magnason",
       "isbn": "9786269557059",
-      "cover_url": "https://cdn.readmoo.com/cover/e9/hg9hnec_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/e9/hg9hnec_460x580.jpg?v=1652840670",
       "publish_date": "2022/05/18",
       "date": "12/13",
       "readmoo_url": "https://readmoo.com/book/210230102000101",
@@ -212,7 +163,7 @@
       "daily_price_reg": 315,
       "daily_discount_label": "",
       "description": "本書出自冰島最知名的重磅作家安德烈・賽恩・馬納松之手。",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "last_updated": "2026-12-10T10:06:40.809834+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -232,7 +183,7 @@
         },
         "goodreads": {
           "score": 4.26,
-          "count": 4015,
+          "count": 4017,
           "url": "https://www.goodreads.com/book/isbn/9786269557059",
           "note": "isbn",
           "amazon_url": "",
@@ -253,7 +204,7 @@
       "original_title": "ユー。 ジャニーズの性加害を告発して",
       "original_author": null,
       "isbn": "9786263497528",
-      "cover_url": "https://cdn.readmoo.com/cover/8h/985glh8_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/8h/985glh8_460x580.jpg?v=1722408660",
       "publish_date": "2024/08/01",
       "date": "12/14",
       "readmoo_url": "https://readmoo.com/book/210340722000101",
@@ -261,7 +212,7 @@
       "daily_price_reg": 252,
       "daily_discount_label": "",
       "description": "曾經培育出無數偶像的搖籃\n為何成為性侵醜聞的溫床？一代偶像帝國，就此走入歷史……\n✦\n「為什麼大家都知道，卻沒人告訴我？",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "last_updated": "2026-12-10T10:06:40.809834+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -283,10 +234,10 @@
           "score": 3.0,
           "count": 7,
           "url": "https://www.goodreads.com/book/show/217043598",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/4163917373/ref=x_gr_bb_amazon",
-          "confidence": 30,
-          "cross_validated": false
+          "note": "re-fetch",
+          "amazon_url": "",
+          "confidence": 80,
+          "cross_validated": null
         },
         "amazon_com": {
           "score": 4.2,
@@ -302,7 +253,7 @@
       "original_title": "どっちを選ぶ? 糖質制限vsカロリー制限データBook",
       "original_author": null,
       "isbn": "9789869393331",
-      "cover_url": "https://cdn.readmoo.com/cover/ql/morkvei_460x580.jpg",
+      "cover_url": "https://cdn.readmoo.com/cover/ql/morkvei_460x580.jpg?v=1644918697",
       "publish_date": "2016/12/29",
       "date": "12/15",
       "readmoo_url": "https://readmoo.com/book/210216334000101",
@@ -310,7 +261,7 @@
       "daily_price_reg": 245,
       "daily_discount_label": "",
       "description": "糖尿病友、高血糖患者、體重控制必備！限醣、生酮、阿金飲食等最需要！",
-      "last_updated": "2026-12-09T01:38:09.251923+08:00",
+      "last_updated": "2026-12-10T10:06:40.809834+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -344,6 +295,55 @@
         }
       },
       "avg_score": 4.1
+    },
+    {
+      "title": "三都傳奇",
+      "author": "月翔",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786263553767",
+      "cover_url": "https://cdn.readmoo.com/cover/fh/bgggml7_460x580.jpg?v=1694053187",
+      "publish_date": "2023/09/08",
+      "date": "12/16",
+      "readmoo_url": "https://readmoo.com/book/210289207000101",
+      "daily_price": 99,
+      "daily_price_reg": 338,
+      "daily_discount_label": "",
+      "description": "京都．名古屋．東京\n從西到東，沿著千年歷史長河探索\n淬鍊日本3大城市的文化精華\n帶您發現知名景點背後的動人傳說\n- 畫說○西京：從平安時代的盛唐遺風，到日本人的心靈故鄉――京都\n- 戲說○中京：從戰國時代的兵家必爭，到全國票選的「最無聊城市」――名古屋\n- 笑說○東京：從江戶時代的「將軍膝蓋」，到傲視全球的Mega City――東京",
+      "last_updated": "2026-12-10T10:14:04.685153+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050178823?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.8,
+          "count": 22,
+          "url": "https://moo.im/a/koKLUY",
+          "raw_url": "https://readmoo.com/book/210289207000101"
+        },
+        "goodreads": {
+          "score": 3.5,
+          "count": 2,
+          "url": "https://www.goodreads.com/book/show/216786118",
+          "note": "zh-title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/6263553766/ref=x_gr_bb_amazon",
+          "confidence": 30,
+          "cross_validated": false
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.22
     }
   ]
 }
