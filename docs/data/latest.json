@@ -237,7 +237,7 @@
       "language": "Chinese (Traditional)",
       "original_author": "Bill Bryson",
       "description": "最受歡迎的旅遊科普作家，為天地萬物寫下最動人的傳記。人類認識自然的過程，歷經了各種曲折，即便經過極大的努力，至今仍有許多未解之謎。布萊森以幽默、驚奇的方式，帶領讀者從一無所知，到近乎無所不知。",
-      "last_updated": "2026-12-10T09:45:54.709848+08:00",
+      "last_updated": "2026-12-10T11:42:19.571545+08:00",
       "ratings": {
         "kobo": {
           "score": 3.7,
@@ -256,9 +256,12 @@
           "raw_url": "https://readmoo.com/book/210189408000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": ""
+          "score": 4.21,
+          "count": 439932,
+          "url": "https://www.goodreads.com/book/show/21.A_Short_History_of_Nearly_Everything",
+          "note": "manual-verified",
+          "confidence": 100,
+          "cross_validated": false
         },
         "amazon_com": {
           "score": 4.6,
@@ -266,7 +269,7 @@
           "url": "https://www.amazon.com/-/zh_TW/Bill-Bryson-ebook/dp/B000FBFNII/ref=sr_1_1"
         }
       },
-      "avg_score": 4.25
+      "avg_score": 4.28
     },
     {
       "title": "厭女：日本的女性嫌惡（全新增訂版）",
