@@ -1,56 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-10T10:15:33.881664+08:00",
+  "updated_at": "2026-12-14T21:38:42.848206+08:00",
   "books": [
-    {
-      "title": "德米安【獨家收錄詹姆斯・法蘭科專文導讀】：埃米爾．辛克萊年少時的故事（徬徨少年時）",
-      "author": "赫曼．赫塞",
-      "original_title": "Demian: Die Geschichte von Emil Sinclairs Jugend",
-      "original_author": "Hermann Hesse",
-      "isbn": "9789864895267",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/011/44/E050114489.jpg&v=619b4594k&w=1146&h=600",
-      "publish_date": "2021/11/17",
-      "date_start": "12/10",
-      "date_end": "12/10",
-      "date_label": "12/10(四)",
-      "product_url": "https://www.books.com.tw/products/E050114489",
-      "daily_price": 99,
-      "daily_price_reg": 300,
-      "last_updated": "2026-12-10T10:15:33.881664+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 7,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050114489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.4,
-          "count": 17,
-          "url": "https://moo.im/a/34akqv",
-          "raw_url": "https://readmoo.com/book/210206254000101"
-        },
-        "goodreads": {
-          "score": 4.14,
-          "count": 150899,
-          "url": "https://www.goodreads.com/book/show/24861",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.5,
-          "count": 2198,
-          "url": "https://www.amazon.com/gp/product/B07PNZ9QX1/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.24
-    },
     {
       "title": "莫內思考：七個美感視角，培養你的感性直覺力",
       "author": "田嶋樹哩",
@@ -65,7 +16,7 @@
       "product_url": "https://www.books.com.tw/products/E050346398",
       "daily_price": 99,
       "daily_price_reg": 420,
-      "last_updated": "2026-12-10T10:15:33.881664+08:00",
+      "last_updated": "2026-12-14T21:38:42.848206+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -101,20 +52,20 @@
       "avg_score": 4.15
     },
     {
-      "title": "幽浮超圖解：飛碟、基地、外星人，異象天開的絕祕報告書",
-      "author": "亞當·奧爾索奇·博德曼",
-      "original_title": "An Illustrated History of UFOs",
-      "original_author": "Adam Allsuch Boardman",
-      "isbn": "9789864597291",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/72/E050317230.jpg&v=698a01ffk&w=1146&h=600",
-      "publish_date": "2026/02/28",
-      "date_start": "12/12",
-      "date_end": "12/13",
-      "date_label": "12/12(六)-12/13(日)",
-      "product_url": "https://www.books.com.tw/products/E050317230",
-      "daily_price": 66,
-      "daily_price_reg": 480,
-      "last_updated": "2026-12-10T10:15:33.881664+08:00",
+      "title": "N5-N1 新日檢慣用語大全：精選出題頻率最高的必考慣用表現，全級數一次通過！（附音檔）",
+      "author": "金星坤",
+      "original_title": "JLPT 한권으로 끝내기 빈출표현 N5~N1",
+      "original_author": null,
+      "isbn": "9789864543977",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/024/54/E050245424.jpg&v=676bbcd5k&w=1146&h=600",
+      "publish_date": "2024/11/28",
+      "date_start": "12/18",
+      "date_end": "12/18",
+      "date_label": "12/18(五)",
+      "product_url": "https://www.books.com.tw/products/E050245424",
+      "daily_price": 99,
+      "daily_price_reg": 549,
+      "last_updated": "2026-12-14T21:38:42.848206+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -124,62 +75,13 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050317230?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://moo.im/a/borLUX",
-          "raw_url": "https://readmoo.com/book/210452847000101"
-        },
-        "goodreads": {
-          "score": 4.11,
-          "count": 487,
-          "url": "https://www.goodreads.com/book/show/54453736",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/1910620696/ref=x_gr_bb_amazon",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 388,
-          "url": "https://www.amazon.com/gp/product/1910620696/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.26
-    },
-    {
-      "title": "忙得要命卻沒成果？高效率人士的50個行動準則",
-      "author": "",
-      "original_title": "要領がいい人が見えないところでやっている50のこと",
-      "original_author": "石川和男",
-      "isbn": "9786267841518",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/84/E050318443.jpg&v=698d8d54k&w=1146&h=600",
-      "publish_date": "2026/03/04",
-      "date_start": "12/12",
-      "date_end": "12/13",
-      "date_label": "12/12(六)-12/13(日)",
-      "product_url": "https://www.books.com.tw/products/E050318443",
-      "daily_price": 66,
-      "daily_price_reg": 420,
-      "last_updated": "2026-12-10T10:15:33.881664+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050318443?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050245424?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": 5.0,
           "count": 1,
-          "url": "https://moo.im/a/67tuHT",
-          "raw_url": "https://readmoo.com/book/210456921000101"
+          "url": "https://moo.im/a/brszNY",
+          "raw_url": "https://readmoo.com/book/210363180000101"
         },
         "goodreads": {
           "score": null,
@@ -191,28 +93,126 @@
           "cross_validated": null
         },
         "amazon_com": {
-          "score": 4.4,
-          "count": 187,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4756923658/ref=sr_1_1"
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "我的一天從4點30分開始：當你酣睡時，有人已醒來實現夢想！",
+      "author": "金有真",
+      "original_title": "나의 하루는 4시 30분에 시작된다",
+      "original_author": null,
+      "isbn": "9789861756769",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132493.jpg&v=62873ff5k&w=1146&h=600",
+      "publish_date": "2022/06/01",
+      "date_start": "12/17",
+      "date_end": "12/17",
+      "date_label": "12/17(四)",
+      "product_url": "https://www.books.com.tw/products/E050132493",
+      "daily_price": 99,
+      "daily_price_reg": 290,
+      "last_updated": "2026-12-14T21:38:42.848206+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132493?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 130,
+          "url": "https://moo.im/a/0ilrUZ",
+          "raw_url": "https://readmoo.com/book/210230633000101"
+        },
+        "goodreads": {
+          "score": 3.7,
+          "count": 68,
+          "url": "https://www.goodreads.com/book/isbn/9789861756769",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/9861756760/ref=x_gr_bb_amazon",
+          "confidence": 50,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.19
+    },
+    {
+      "title": "執行力的20個槓桿：從下定決心、採取行動到堅持下去，全面提升執行力，實現理想人生",
+      "author": "李珉圭",
+      "original_title": "실행이 답이다：행동과 실천의 심리학",
+      "original_author": null,
+      "isbn": "9786263619159",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/023/99/E050239949.jpg&v=6721aa7dk&w=1146&h=600",
+      "publish_date": "2024/11/01",
+      "date_start": "12/16",
+      "date_end": "12/16",
+      "date_label": "12/16(三)",
+      "product_url": "https://www.books.com.tw/products/E050239949",
+      "daily_price": 99,
+      "daily_price_reg": 390,
+      "last_updated": "2026-12-14T21:38:42.848206+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050239949?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 2,
+          "url": "https://moo.im/a/jnsvyV",
+          "raw_url": "https://readmoo.com/book/210355305000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
         }
       },
       "avg_score": 4.16
     },
     {
-      "title": "尋找亞馬遜森林之花：從英國藝術家瑪格麗特‧蜜的日記窺見日漸消失的熱帶雨林",
-      "author": "瑪格麗特‧蜜",
-      "original_title": "Flowers of the Amazon Forests：The Botanical Art of MARGARET MEE",
-      "original_author": "Margaret Mee",
-      "isbn": "9789864089277",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/016/71/E050167150.jpg&v=64929d36k&w=1146&h=600",
-      "publish_date": "2023/05/25",
-      "date_start": "12/11",
-      "date_end": "12/11",
-      "date_label": "12/11(五)",
-      "product_url": "https://www.books.com.tw/products/E050167150",
+      "title": "柳林風聲【帶領你傾聽內在、找回自己的英國自然文學經典．全譯本】",
+      "author": "肯尼思．葛拉罕",
+      "original_title": "The Wind in the Willows",
+      "original_author": "Kenneth Grahame",
+      "isbn": "9789864899531",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/022/08/E050220893.jpg&v=6669114dk&w=1146&h=600",
+      "publish_date": "2024/06/12",
+      "date_start": "12/15",
+      "date_end": "12/15",
+      "date_label": "12/15(二)",
+      "product_url": "https://www.books.com.tw/products/E050220893",
       "daily_price": 99,
-      "daily_price_reg": 760,
-      "last_updated": "2026-12-10T10:15:33.881664+08:00",
+      "daily_price_reg": 320,
+      "last_updated": "2026-12-14T21:45:17.684516+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -222,30 +222,29 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050167150?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050220893?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
+          "score": 4.0,
           "count": 1,
-          "url": "https://moo.im/a/19suvG",
-          "raw_url": "https://readmoo.com/book/210278412000101"
+          "url": "https://moo.im/a/7kqCLV",
+          "raw_url": "https://readmoo.com/book/210333119000101"
         },
         "goodreads": {
-          "score": 4.5,
-          "count": 18,
-          "url": "https://www.goodreads.com/book/show/2287848",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon",
-          "confidence": 95,
-          "cross_validated": true
+          "score": 4.02,
+          "count": 251758,
+          "url": "https://www.goodreads.com/book/show/5659",
+          "note": "manual-verified",
+          "confidence": 100,
+          "cross_validated": false
         },
         "amazon_com": {
-          "score": 4.7,
-          "count": 56,
-          "url": "https://www.amazon.com/gp/product/1869901088/ref=x_gr_bb_amazon"
+          "score": 4.8,
+          "count": 6,
+          "url": "https://www.amazon.com/gp/product/0684180006/ref=x_gr_bb_amazon"
         }
       },
-      "avg_score": 4.21
+      "avg_score": 4.13
     }
   ]
 }
