@@ -1,22 +1,22 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-14T21:38:42.848206+08:00",
+  "updated_at": "2026-12-17T10:09:38.070366+08:00",
   "books": [
     {
-      "title": "莫內思考：七個美感視角，培養你的感性直覺力",
-      "author": "田嶋樹哩",
-      "original_title": "モネ思考：いつもの景色が“傑作” に変わる幸せの習慣",
-      "original_author": "Juri Tajima",
-      "isbn": "9786267857311",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/034/63/E050346398.jpg&v=6a58fd65k&w=1146&h=600",
-      "publish_date": "2026/07/18",
-      "date_start": "12/14",
-      "date_end": "12/14",
-      "date_label": "12/14(一)",
-      "product_url": "https://www.books.com.tw/products/E050346398",
+      "title": "我的一天從4點30分開始：當你酣睡時，有人已醒來實現夢想！",
+      "author": "金有真",
+      "original_title": "나의 하루는 4시 30분에 시작된다",
+      "original_author": null,
+      "isbn": "9789861756769",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132493.jpg&v=62873ff5k&w=1146&h=600",
+      "publish_date": "2022/06/01",
+      "date_start": "12/17",
+      "date_end": "12/17",
+      "date_label": "12/17(四)",
+      "product_url": "https://www.books.com.tw/products/E050132493",
       "daily_price": 99,
-      "daily_price_reg": 420,
-      "last_updated": "2026-12-14T21:38:42.848206+08:00",
+      "daily_price_reg": 290,
+      "last_updated": "2026-12-17T10:09:38.070366+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -25,31 +25,178 @@
         },
         "books_com": {
           "score": 5.0,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050346398?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132493?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 130,
+          "url": "https://moo.im/a/0ilrUZ",
+          "raw_url": "https://readmoo.com/book/210230633000101"
+        },
+        "goodreads": {
+          "score": 3.7,
+          "count": 68,
+          "url": "https://www.goodreads.com/book/isbn/9789861756769",
+          "note": "isbn",
+          "amazon_url": "",
+          "confidence": 50,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.19
+    },
+    {
+      "title": "咖啡時間的自我對話：5分鐘改寫潛意識，實現任何目標（收錄夢想成真「自我對話腳本」）",
+      "author": "克莉絲汀．黑姆施泰特",
+      "original_title": "Coffee Self-Talk: 5 Minutes a Day to Start Living Your Magical Life",
+      "original_author": "Kristen Helmstetter",
+      "isbn": "9789861756776",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132492.jpg&v=62873ff5k&w=1146&h=600",
+      "publish_date": "2022/06/01",
+      "date_start": "12/21",
+      "date_end": "12/21",
+      "date_label": "12/21(一)",
+      "product_url": "https://www.books.com.tw/products/E050132492",
+      "daily_price": 99,
+      "daily_price_reg": 340,
+      "last_updated": "2026-12-17T10:09:38.070366+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132492?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.3,
+          "count": 21,
+          "url": "https://moo.im/a/8bczBY",
+          "raw_url": "https://readmoo.com/book/210230632000101"
+        },
+        "goodreads": {
+          "score": 3.75,
+          "count": 1697,
+          "url": "https://www.goodreads.com/book/show/61387995",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.5,
+          "count": 8791,
+          "url": "https://www.amazon.com/-/zh_TW/Kristen-Helmstetter-ebook/dp/B0B5Y773GB/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.15
+    },
+    {
+      "title": "王爾德童話故事集：王爾德逝世125週年日月紀念版，完整收錄《快樂王子》與《石榴屋》",
+      "author": "奧斯卡．王爾德",
+      "original_title": "The Happy Prince and Other Tales & A House of Pomegranates（Sun & Moon Edition）",
+      "original_author": "Oscar Wilde",
+      "isbn": "9786267728154",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/028/44/E050284482.jpg&v=689d5fc7k&w=1146&h=600",
+      "publish_date": "2025/08/20",
+      "date_start": "12/19",
+      "date_end": "12/20",
+      "date_label": "12/19(六)-12/20(日)",
+      "product_url": "https://www.books.com.tw/products/E050284482",
+      "daily_price": 66,
+      "daily_price_reg": 349,
+      "last_updated": "2026-12-17T10:17:06.871177+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050284482?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.7,
+          "count": 3,
+          "url": "https://moo.im/a/3axFPR",
+          "raw_url": "https://readmoo.com/book/210406575000101"
+        },
+        "goodreads": {
+          "score": 4.16,
+          "count": 34705,
+          "url": "https://www.goodreads.com/book/show/779021",
+          "note": "manual-verified",
+          "confidence": 100,
+          "cross_validated": false,
+          "amazon_url": "https://www.amazon.com/dp/B0082ZICI2"
+        },
+        "amazon_com": {
+          "score": 4.3,
+          "count": 2679,
+          "url": "https://www.amazon.com/dp/B0082ZICI2"
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "用數字做決策的思考術：從選擇伴侶到解讀財報，會跑Excel，也要學會用數據分析做更好的決定",
+      "author": "GLOBIS商學院｜著、鈴木健一（Kenichi SUZUKI）｜執筆",
+      "original_title": "定量分析の教科書",
+      "original_author": null,
+      "isbn": "9789869624435",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/45/E050154563.jpg&v=640170c1k&w=1146&h=600",
+      "publish_date": "2023/03/07",
+      "date_start": "12/19",
+      "date_end": "12/20",
+      "date_label": "12/19(六)-12/20(日)",
+      "product_url": "https://www.books.com.tw/products/E050154563",
+      "daily_price": 66,
+      "daily_price_reg": 450,
+      "last_updated": "2026-12-17T10:09:38.070366+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050154563?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": 5.0,
           "count": 1,
-          "url": "https://moo.im/a/jBFGJY",
-          "raw_url": "https://readmoo.com/book/210488629000101"
+          "url": "https://moo.im/a/14ghtA",
+          "raw_url": "https://readmoo.com/book/210267193000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
+          "score": 3.0,
+          "count": 2,
+          "url": "https://www.goodreads.com/book/isbn/9789869624435",
+          "note": "isbn",
+          "amazon_url": "https://www.amazon.com/gp/product/986962443X/ref=x_gr_bb_amazon",
           "confidence": 20,
-          "cross_validated": null
+          "cross_validated": false
         },
         "amazon_com": {
-          "score": 4.7,
-          "count": 21,
-          "url": "https://www.amazon.co.jp/-/zh/dp/486723205X/ref=sr_1_1"
+          "score": 4.1,
+          "count": 235,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4492533818/ref=sr_1_1"
         }
       },
-      "avg_score": 4.15
+      "avg_score": 4.12
     },
     {
       "title": "N5-N1 新日檢慣用語大全：精選出題頻率最高的必考慣用表現，全級數一次通過！（附音檔）",
@@ -65,7 +212,7 @@
       "product_url": "https://www.books.com.tw/products/E050245424",
       "daily_price": 99,
       "daily_price_reg": 549,
-      "last_updated": "2026-12-14T21:38:42.848206+08:00",
+      "last_updated": "2026-12-17T10:09:38.070366+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -99,152 +246,6 @@
         }
       },
       "avg_score": 4.17
-    },
-    {
-      "title": "我的一天從4點30分開始：當你酣睡時，有人已醒來實現夢想！",
-      "author": "金有真",
-      "original_title": "나의 하루는 4시 30분에 시작된다",
-      "original_author": null,
-      "isbn": "9789861756769",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132493.jpg&v=62873ff5k&w=1146&h=600",
-      "publish_date": "2022/06/01",
-      "date_start": "12/17",
-      "date_end": "12/17",
-      "date_label": "12/17(四)",
-      "product_url": "https://www.books.com.tw/products/E050132493",
-      "daily_price": 99,
-      "daily_price_reg": 290,
-      "last_updated": "2026-12-14T21:38:42.848206+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 4,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132493?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 130,
-          "url": "https://moo.im/a/0ilrUZ",
-          "raw_url": "https://readmoo.com/book/210230633000101"
-        },
-        "goodreads": {
-          "score": 3.7,
-          "count": 68,
-          "url": "https://www.goodreads.com/book/isbn/9789861756769",
-          "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/9861756760/ref=x_gr_bb_amazon",
-          "confidence": 50,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.19
-    },
-    {
-      "title": "執行力的20個槓桿：從下定決心、採取行動到堅持下去，全面提升執行力，實現理想人生",
-      "author": "李珉圭",
-      "original_title": "실행이 답이다：행동과 실천의 심리학",
-      "original_author": null,
-      "isbn": "9786263619159",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/023/99/E050239949.jpg&v=6721aa7dk&w=1146&h=600",
-      "publish_date": "2024/11/01",
-      "date_start": "12/16",
-      "date_end": "12/16",
-      "date_label": "12/16(三)",
-      "product_url": "https://www.books.com.tw/products/E050239949",
-      "daily_price": 99,
-      "daily_price_reg": 390,
-      "last_updated": "2026-12-14T21:38:42.848206+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050239949?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://moo.im/a/jnsvyV",
-          "raw_url": "https://readmoo.com/book/210355305000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.16
-    },
-    {
-      "title": "柳林風聲【帶領你傾聽內在、找回自己的英國自然文學經典．全譯本】",
-      "author": "肯尼思．葛拉罕",
-      "original_title": "The Wind in the Willows",
-      "original_author": "Kenneth Grahame",
-      "isbn": "9789864899531",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/022/08/E050220893.jpg&v=6669114dk&w=1146&h=600",
-      "publish_date": "2024/06/12",
-      "date_start": "12/15",
-      "date_end": "12/15",
-      "date_label": "12/15(二)",
-      "product_url": "https://www.books.com.tw/products/E050220893",
-      "daily_price": 99,
-      "daily_price_reg": 320,
-      "last_updated": "2026-12-14T21:45:17.684516+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050220893?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://moo.im/a/7kqCLV",
-          "raw_url": "https://readmoo.com/book/210333119000101"
-        },
-        "goodreads": {
-          "score": 4.02,
-          "count": 251758,
-          "url": "https://www.goodreads.com/book/show/5659",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 6,
-          "url": "https://www.amazon.com/gp/product/0684180006/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.13
     }
   ]
 }
