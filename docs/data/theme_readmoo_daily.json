@@ -1,154 +1,7 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-12-17T10:04:48.147226+08:00",
+  "updated_at": "2026-12-21T09:33:29.403863+08:00",
   "books": [
-    {
-      "title": "活出精采自由人生！長壽時代下的100條致勝法則",
-      "author": "勝間和代",
-      "original_title": "一生自由に豊かに生きる！100歳時代の勝間式人生戦略ハック100",
-      "original_author": null,
-      "isbn": "9786267548660",
-      "cover_url": "https://cdn.readmoo.com/cover/7b/c372hfe_460x580.jpg?v=1743219422",
-      "publish_date": "2025/03/24",
-      "date": "12/18",
-      "readmoo_url": "https://readmoo.com/book/210375937000101",
-      "daily_price": 99,
-      "daily_price_reg": 315,
-      "daily_discount_label": "",
-      "description": "100年的人生，你準備好了嗎？隨著醫學進步與社會變遷，人類壽命正不斷延長。",
-      "last_updated": "2026-12-14T20:56:37.403328+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050255306?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/1aBCMZ",
-          "raw_url": "https://readmoo.com/book/210375937000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 523,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4046061863/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.18
-    },
-    {
-      "title": "10分鐘伸展操",
-      "author": "中野．詹姆士．修一、田畑尚吾（監修）",
-      "original_title": "血管を強くする循環系ストレッチ",
-      "original_author": null,
-      "isbn": "9789863707677",
-      "cover_url": "https://cdn.readmoo.com/cover/8h/98cel8f_460x580.jpg?v=1737617702",
-      "publish_date": "2025/02/07",
-      "date": "12/19",
-      "readmoo_url": "https://readmoo.com/book/210368754000101",
-      "daily_price": 99,
-      "daily_price_reg": 245,
-      "daily_discount_label": "",
-      "description": "現代人生活繁忙，\n無論學生族、上班族，\n常常一坐就是幾個小時過去。隨著長時間久坐、不規律的生活習慣，\n都會造成運動量缺乏、血液循環不佳等問題，\n更進一步引發高血壓、糖尿病等危害健康的慢性病。",
-      "last_updated": "2026-12-14T20:56:37.403328+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050249011?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://moo.im/a/bosILM",
-          "raw_url": "https://readmoo.com/book/210368754000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 3.8,
-          "count": 83,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4763140264/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.09
-    },
-    {
-      "title": "再玩個一關就好了",
-      "author": "傑米．麥迪根",
-      "original_title": "Getting Gamers : The Psychology of Video Games and Their Impact on the People who Play Them",
-      "original_author": "Jamie Madigan",
-      "isbn": "9786263618749",
-      "cover_url": "https://cdn.readmoo.com/cover/8f/35b8lg7_460x580.jpg?v=1727687633",
-      "publish_date": "2024/10/01",
-      "date": "12/20",
-      "readmoo_url": "https://readmoo.com/book/210350370000101",
-      "daily_price": 149,
-      "daily_price_reg": 474,
-      "daily_discount_label": "",
-      "description": "此時此刻，全球每兩人當中就有一位是遊戲玩家！從系列新作必定引發全球關注的《暗黑破壞神》《俠盜獵車手》，伴隨數位社群發展，讓叔伯阿姨與輕玩家們也風靡的《開心農場》《Pokémon GO》。",
-      "last_updated": "2026-12-14T20:56:37.403328+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 4,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050236257?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.3,
-          "count": 9,
-          "url": "https://moo.im/a/29fTUY",
-          "raw_url": "https://readmoo.com/book/210350370000101"
-        },
-        "goodreads": {
-          "score": 4.01,
-          "count": 496,
-          "url": "https://www.goodreads.com/book/show/26160478",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B014ZT5SQM/ref=x_gr_bb_kindle",
-          "confidence": 55,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 170,
-          "url": "https://www.amazon.com/gp/product/B014ZT5SQM/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.19
-    },
     {
       "title": "極簡人脈",
       "author": "永松茂久",
@@ -161,9 +14,9 @@
       "readmoo_url": "https://readmoo.com/book/210389195000101",
       "daily_price": 99,
       "daily_price_reg": 252,
-      "daily_discount_label": "",
+      "daily_discount_label": "28折",
       "description": "如果明天就是世界末日，你要與誰共度此生？「人脈至上」時代下\n與人的連結太少，就令人感到無謂的焦慮；\n但花在這麼多人身上的心力與時間，\n最後卻可能化為泡影──\n人脈愈廣，真的愈有價值嗎？",
-      "last_updated": "2026-12-17T10:04:48.147226+08:00",
+      "last_updated": "2026-12-21T09:33:29.403863+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -295,6 +148,202 @@
         }
       },
       "avg_score": 4.1
+    },
+    {
+      "title": "回到地球",
+      "author": "妮可．斯托特",
+      "original_title": "",
+      "original_author": "Nicole Stott",
+      "isbn": "9786269577842",
+      "cover_url": "https://cdn.readmoo.com/cover/pz/mrhfurq_460x580.jpg?v=1672041627",
+      "publish_date": "2022/12/27",
+      "date": "12/24",
+      "readmoo_url": "https://readmoo.com/book/210257887000101",
+      "daily_price": 99,
+      "daily_price_reg": 364,
+      "daily_discount_label": "",
+      "description": "我們都在一艘巨大的太空船上，她的名字就叫做「地球」\n如同絕大多數太空人一樣，妮可・斯托特有幸親眼見證到我們這顆晶瑩絢麗的蔚藍家園從外太空「升起」，心中亦產生了無限的敬畏和讚歎，並收穫了三則最重要的感悟——\n我們真的住在太空中的一顆星球上\n我們都是地球的一分子\n而且唯一重要的邊界，就是保護我們免受太空致命真空威脅的那條細藍線\n在國際太空站上，太空人必須不分彼此地緊密合作，才能確保生存。",
+      "last_updated": "2026-12-21T09:41:42.400695+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050149573?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.0,
+          "count": 1,
+          "url": "https://moo.im/a/46cfCT",
+          "raw_url": "https://readmoo.com/book/210257887000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.16
+    },
+    {
+      "title": "腰線雕塑術",
+      "author": "HIROTA NAO",
+      "original_title": "たった5日でウエスト-7cm 美くびれデザイン",
+      "original_author": null,
+      "isbn": "9789863708001",
+      "cover_url": "https://cdn.readmoo.com/cover/ll/boi9qjc_460x580.jpg?v=1750822284",
+      "publish_date": "2025/06/27",
+      "date": "12/25",
+      "readmoo_url": "https://readmoo.com/book/210395753000101",
+      "daily_price": 99,
+      "daily_price_reg": 252,
+      "daily_discount_label": "",
+      "description": "厭倦了一再失敗的減重計畫，總是甩不掉那一圈小腹嗎？《腰線雕塑術：5天打造緊緻小蠻腰》作者、人氣美肌瑜珈老師HIROTA NAO，\n曾經也是一位對身材感到自卑、討厭運動的女孩。",
+      "last_updated": "2026-12-21T09:33:29.403863+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050271609?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/26bmuO",
+          "raw_url": "https://readmoo.com/book/210395753000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 3.7,
+          "count": 929,
+          "url": "https://www.amazon.co.jp/-/zh/dp/4344040120/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.07
+    },
+    {
+      "title": "為了好好活著，我們最終走向更壞",
+      "author": "林率兒",
+      "original_title": "최선의 삶",
+      "original_author": "임솔아",
+      "isbn": "9789865071721",
+      "cover_url": "https://cdn.readmoo.com/cover/a5/a4e6ibg_460x580.jpg?v=1600833068",
+      "publish_date": "2020/08/27",
+      "date": "12/26",
+      "readmoo_url": "https://readmoo.com/book/210154275000101",
+      "daily_price": 99,
+      "daily_price_reg": 224,
+      "daily_discount_label": "",
+      "description": "韓國知名創作歌手IU最念念不忘的人生小說！文學村大學小說獎大賞作品，初試啼聲即衝擊韓國文壇！",
+      "last_updated": "2026-12-21T09:33:29.403863+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050074409?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.8,
+          "count": 43,
+          "url": "https://moo.im/a/0eqzIP",
+          "raw_url": "https://readmoo.com/book/210154275000101"
+        },
+        "goodreads": {
+          "score": 3.32,
+          "count": 46,
+          "url": "https://www.goodreads.com/book/show/35463939",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B08LDMFMYG/ref=x_gr_bb_kindle",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.07
+    },
+    {
+      "title": "動物的武器",
+      "author": "道格拉斯．艾姆蘭",
+      "original_title": "Animal Weapons : The Evolution of Battle",
+      "original_author": "Douglas J. Emlen",
+      "isbn": "9789862358122",
+      "cover_url": "https://cdn.readmoo.com/cover/ij/ibjqpqg_460x580.jpg?v=1721642810",
+      "publish_date": "2020/02/27",
+      "date": "12/27",
+      "readmoo_url": "https://readmoo.com/book/210340122000101",
+      "daily_price": 99,
+      "daily_price_reg": 266,
+      "daily_discount_label": "",
+      "description": "我不知道第三次世界大戰會用什麼武器，\n但第四次世界大戰應該會用棍子和石頭。",
+      "last_updated": "2026-12-21T09:33:29.403863+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050227478?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/78bfnP",
+          "raw_url": "https://readmoo.com/book/210340122000101"
+        },
+        "goodreads": {
+          "score": 3.89,
+          "count": 681,
+          "url": "https://www.goodreads.com/book/show/20696035",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B00JTIOXQ6/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 141,
+          "url": "https://www.amazon.com/gp/product/B00JTIOXQ6/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.19
     }
   ]
 }
