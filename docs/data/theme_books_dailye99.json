@@ -1,56 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-17T10:09:38.070366+08:00",
+  "updated_at": "2026-12-21T09:46:28.867615+08:00",
   "books": [
-    {
-      "title": "我的一天從4點30分開始：當你酣睡時，有人已醒來實現夢想！",
-      "author": "金有真",
-      "original_title": "나의 하루는 4시 30분에 시작된다",
-      "original_author": null,
-      "isbn": "9789861756769",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132493.jpg&v=62873ff5k&w=1146&h=600",
-      "publish_date": "2022/06/01",
-      "date_start": "12/17",
-      "date_end": "12/17",
-      "date_label": "12/17(四)",
-      "product_url": "https://www.books.com.tw/products/E050132493",
-      "daily_price": 99,
-      "daily_price_reg": 290,
-      "last_updated": "2026-12-17T10:09:38.070366+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 4,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132493?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 130,
-          "url": "https://moo.im/a/0ilrUZ",
-          "raw_url": "https://readmoo.com/book/210230633000101"
-        },
-        "goodreads": {
-          "score": 3.7,
-          "count": 68,
-          "url": "https://www.goodreads.com/book/isbn/9789861756769",
-          "note": "isbn",
-          "amazon_url": "",
-          "confidence": 50,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.19
-    },
     {
       "title": "咖啡時間的自我對話：5分鐘改寫潛意識，實現任何目標（收錄夢想成真「自我對話腳本」）",
       "author": "克莉絲汀．黑姆施泰特",
@@ -65,7 +16,7 @@
       "product_url": "https://www.books.com.tw/products/E050132492",
       "daily_price": 99,
       "daily_price_reg": 340,
-      "last_updated": "2026-12-17T10:09:38.070366+08:00",
+      "last_updated": "2026-12-21T09:46:28.867615+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -87,132 +38,34 @@
           "score": 3.75,
           "count": 1697,
           "url": "https://www.goodreads.com/book/show/61387995",
-          "note": "title+author",
-          "amazon_url": "",
-          "confidence": 75,
-          "cross_validated": null
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B0B5Y773GB/ref=x_gr_bb_kindle",
+          "confidence": 95,
+          "cross_validated": true
         },
         "amazon_com": {
           "score": 4.5,
-          "count": 8791,
-          "url": "https://www.amazon.com/-/zh_TW/Kristen-Helmstetter-ebook/dp/B0B5Y773GB/ref=sr_1_1"
+          "count": 8794,
+          "url": "https://www.amazon.com/gp/product/B0B5Y773GB/ref=x_gr_bb_kindle"
         }
       },
       "avg_score": 4.15
     },
     {
-      "title": "王爾德童話故事集：王爾德逝世125週年日月紀念版，完整收錄《快樂王子》與《石榴屋》",
-      "author": "奧斯卡．王爾德",
-      "original_title": "The Happy Prince and Other Tales & A House of Pomegranates（Sun & Moon Edition）",
-      "original_author": "Oscar Wilde",
-      "isbn": "9786267728154",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/028/44/E050284482.jpg&v=689d5fc7k&w=1146&h=600",
-      "publish_date": "2025/08/20",
-      "date_start": "12/19",
-      "date_end": "12/20",
-      "date_label": "12/19(六)-12/20(日)",
-      "product_url": "https://www.books.com.tw/products/E050284482",
-      "daily_price": 66,
-      "daily_price_reg": 349,
-      "last_updated": "2026-12-17T10:17:06.871177+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050284482?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.7,
-          "count": 3,
-          "url": "https://moo.im/a/3axFPR",
-          "raw_url": "https://readmoo.com/book/210406575000101"
-        },
-        "goodreads": {
-          "score": 4.16,
-          "count": 34705,
-          "url": "https://www.goodreads.com/book/show/779021",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false,
-          "amazon_url": "https://www.amazon.com/dp/B0082ZICI2"
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 2679,
-          "url": "https://www.amazon.com/dp/B0082ZICI2"
-        }
-      },
-      "avg_score": 4.17
-    },
-    {
-      "title": "用數字做決策的思考術：從選擇伴侶到解讀財報，會跑Excel，也要學會用數據分析做更好的決定",
-      "author": "GLOBIS商學院｜著、鈴木健一（Kenichi SUZUKI）｜執筆",
-      "original_title": "定量分析の教科書",
+      "title": "IELTS 雅思閱讀 情境學習法：漸進理解 10 大情境、 圖表題",
+      "author": "賴世雄、Andrew Betsis、Lawrence Mamas",
+      "original_title": "",
       "original_author": null,
-      "isbn": "9789869624435",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/45/E050154563.jpg&v=640170c1k&w=1146&h=600",
-      "publish_date": "2023/03/07",
-      "date_start": "12/19",
-      "date_end": "12/20",
-      "date_label": "12/19(六)-12/20(日)",
-      "product_url": "https://www.books.com.tw/products/E050154563",
-      "daily_price": 66,
-      "daily_price_reg": 450,
-      "last_updated": "2026-12-17T10:09:38.070366+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050154563?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/14ghtA",
-          "raw_url": "https://readmoo.com/book/210267193000101"
-        },
-        "goodreads": {
-          "score": 3.0,
-          "count": 2,
-          "url": "https://www.goodreads.com/book/isbn/9789869624435",
-          "note": "isbn",
-          "amazon_url": "https://www.amazon.com/gp/product/986962443X/ref=x_gr_bb_amazon",
-          "confidence": 20,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.1,
-          "count": 235,
-          "url": "https://www.amazon.co.jp/-/zh/dp/4492533818/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.12
-    },
-    {
-      "title": "N5-N1 新日檢慣用語大全：精選出題頻率最高的必考慣用表現，全級數一次通過！（附音檔）",
-      "author": "金星坤",
-      "original_title": "JLPT 한권으로 끝내기 빈출표현 N5~N1",
-      "original_author": null,
-      "isbn": "9789864543977",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/024/54/E050245424.jpg&v=676bbcd5k&w=1146&h=600",
-      "publish_date": "2024/11/28",
-      "date_start": "12/18",
-      "date_end": "12/18",
-      "date_label": "12/18(五)",
-      "product_url": "https://www.books.com.tw/products/E050245424",
+      "isbn": "9786267225004",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/53/E050305355.jpg&v=692f9ca0k&w=1146&h=600",
+      "publish_date": "2025/12/10",
+      "date_start": "12/25",
+      "date_end": "12/25",
+      "date_label": "12/25(五)",
+      "product_url": "https://www.books.com.tw/products/E050305355",
       "daily_price": 99,
-      "daily_price_reg": 549,
-      "last_updated": "2026-12-17T10:09:38.070366+08:00",
+      "daily_price_reg": 599,
+      "last_updated": "2026-12-21T09:51:25.809161+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -222,13 +75,13 @@
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050245424?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305355?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/brszNY",
-          "raw_url": "https://readmoo.com/book/210363180000101"
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/17ACEL",
+          "raw_url": "https://readmoo.com/book/210447542000101"
         },
         "goodreads": {
           "score": null,
@@ -245,7 +98,154 @@
           "url": ""
         }
       },
-      "avg_score": 4.17
+      "avg_score": null
+    },
+    {
+      "title": "反PUA生存指南：每一次說「不」，都是勇敢的練習",
+      "author": "任康磊",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786264182867",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/027/63/E050276325.jpg&v=68871a8bk&w=1146&h=600",
+      "publish_date": "2025/08/01",
+      "date_start": "12/24",
+      "date_end": "12/24",
+      "date_label": "12/24(四)",
+      "product_url": "https://www.books.com.tw/products/E050276325",
+      "daily_price": 99,
+      "daily_price_reg": 380,
+      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050276325?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.8,
+          "count": 4,
+          "url": "https://moo.im/a/6etxBV",
+          "raw_url": "https://readmoo.com/book/210401758000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.16
+    },
+    {
+      "title": "金錢的另一端是「人」：高盛前交易員教你大人、小孩都看得懂的幸福經濟學",
+      "author": "田內學",
+      "original_title": "お金のむこうに人がいる：元ゴールドマン．サックス金利トレーダーが書いた予備知識のいらない経済新入門",
+      "original_author": null,
+      "isbn": "9789861344140",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/70/E050127062.jpg&v=6234300fk&w=1146&h=600",
+      "publish_date": "2022/04/01",
+      "date_start": "12/23",
+      "date_end": "12/23",
+      "date_label": "12/23(三)",
+      "product_url": "https://www.books.com.tw/products/E050127062",
+      "daily_price": 99,
+      "daily_price_reg": 350,
+      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 3,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050127062?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.6,
+          "count": 37,
+          "url": "https://moo.im/a/9CINOU",
+          "raw_url": "https://readmoo.com/book/210222939000101"
+        },
+        "goodreads": {
+          "score": 4.33,
+          "count": 6,
+          "url": "https://www.goodreads.com/book/show/60911489",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B09B9MQPZ1/ref=x_gr_bb_kindle",
+          "confidence": 45,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.5,
+          "count": 1558,
+          "url": "https://www.amazon.com/gp/product/B09B9MQPZ1/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.25
+    },
+    {
+      "title": "希臘羅馬神話：永恆的諸神、英雄、愛情與冒險故事【2024全新封面版】",
+      "author": "伊迪絲・漢彌敦",
+      "original_title": "Mythology: Timeless Tales of Gods and Heroes",
+      "original_author": "Edith Hamilton",
+      "isbn": "9789864899135",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/021/37/E050213725.jpg&v=661f6186k&w=1146&h=600",
+      "publish_date": "2024/04/15",
+      "date_start": "12/22",
+      "date_end": "12/22",
+      "date_label": "12/22(二)",
+      "product_url": "https://www.books.com.tw/products/E050213725",
+      "daily_price": 99,
+      "daily_price_reg": 399,
+      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 4.0,
+          "count": 3,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050213725?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.8,
+          "count": 11,
+          "url": "https://moo.im/a/47lmwN",
+          "raw_url": "https://readmoo.com/book/210325635000101"
+        },
+        "goodreads": {
+          "score": 4.04,
+          "count": 61957,
+          "url": "https://www.goodreads.com/book/show/8889013",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B071LDBDTM/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.8,
+          "count": 10578,
+          "url": "https://www.amazon.com/gp/product/B071LDBDTM/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.26
     }
   ]
 }
