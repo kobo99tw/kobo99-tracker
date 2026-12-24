@@ -1,148 +1,148 @@
 {
   "year": 2026,
-  "week": 51,
-  "kobo_url": "https://www.kobo.com/zh/blog/weekly-dd99-2026-w51",
-  "sale_label": "NT$99 特價：12/17（四）～12/23（三）",
-  "sale_start": "2026-12-17",
-  "sale_end": "2026-12-23",
+  "week": 52,
+  "kobo_url": "https://www.kobo.com/zh/blog/weekly-d99-2026-w52",
+  "sale_label": "NT$99 特價：12/24（四）～12/30（三）",
+  "sale_start": "2026-12-24",
+  "sale_end": "2026-12-30",
   "on_sale": true,
-  "updated_at": "2026-12-17T09:40:58.629312+08:00",
+  "updated_at": "2026-12-24T09:58:32.856360+08:00",
   "books": [
     {
-      "title": "好問：化異見為助力的關鍵說服力",
-      "author": "特雷．高迪、陳珮榆",
-      "original_title": "Doesn’t Hurt to Ask : Using the Power of Questions to Communicate, Connect, and Persuade",
-      "isbn": "9789860651348",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/TBM13eFNmjGvyT7Dcmnorg?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=4&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
+      "title": "隱性偏見: 為什麼我們無法平等看待每個人? 打破慣性思維的認知陷阱。世界經濟論壇年度最佳書籍!",
+      "author": "潔西卡．諾黛兒",
+      "original_title": "The End of Bias: A Beginning: The Science and Practice of Overcoming Unconscious Bias.",
+      "isbn": "9786267181287",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/ILMIjbO9kDeAAZAceRQ3hQ?sId=ed3e800a-5324-43f6-835a-703f692fbce0&ssId=VjM4nSoGGrTTCfCH_vvHu&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
       "kobo_price": "NT$315",
-      "cover_url": "covers/TBM13eFNmjGvyT7Dcmnorg.jpg",
+      "cover_url": "covers/ILMIjbO9kDeAAZAceRQ3hQ.jpg",
       "sale_price": "NT$99",
-      "date": "12/17",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
+      "date": "12/24",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
       "on_sale": true,
-      "publisher": "讀書共和國出版集團",
-      "publish_date": "2021年5月12日",
+      "publisher": "平安文化有限公司",
+      "publish_date": "2022年10月31日",
       "language": "Chinese (Traditional)",
-      "original_author": "Trey Gowdy",
-      "description": "爭吵，解決不了對立，有效提問，才能讓人不知不覺被你打動，前美國聯邦檢察官暨眾議院議員──特雷‧高迪，匯集20年法律工作與政黨協商的案例經驗，教你如何有效溝通，幫助你在爭論中證明或駁斥觀點。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
+      "original_author": "Jessica Nordell",
+      "description": "為什麼我們無法平等看待每個人？全面破解「慣性思維」的認知陷阱。想要扭轉腦中的刻板印象，我們必須從自己的思維著手，擺脫成見的框架，讓理性驅動思考，就能突破認知藩籬，成就不設限的聰明人生。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
       "ratings": {
         "kobo": {
-          "score": 4.4,
-          "count": 19,
-          "url": "https://www.kobo.com/tw/zh/ebook/TBM13eFNmjGvyT7Dcmnorg?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=4&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
+          "score": 5.0,
+          "count": 8,
+          "url": "https://www.kobo.com/tw/zh/ebook/ILMIjbO9kDeAAZAceRQ3hQ?sId=ed3e800a-5324-43f6-835a-703f692fbce0&ssId=VjM4nSoGGrTTCfCH_vvHu&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
         },
         "books_com": {
-          "score": 4.5,
-          "count": 3,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050092368?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050145456?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.3,
-          "count": 11,
-          "url": "https://moo.im/a/2grvCF",
-          "raw_url": "https://readmoo.com/book/210179766000101"
+          "score": 4.4,
+          "count": 27,
+          "url": "https://moo.im/a/0iwzSZ",
+          "raw_url": "https://readmoo.com/book/210252578000101"
         },
         "goodreads": {
-          "score": 4.17,
-          "count": 1721,
-          "url": "https://www.goodreads.com/book/show/53919987",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B084GBT41F/ref=x_gr_bb_kindle",
-          "confidence": 95,
+          "score": 4.2,
+          "count": 1442,
+          "url": "https://www.goodreads.com/book/show/52079610",
+          "note": "author",
+          "amazon_url": "https://www.amazon.com/gp/product/B07WYSGSWC/ref=x_gr_bb_kindle",
+          "confidence": 70,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.8,
-          "count": 5361,
-          "url": "https://www.amazon.com/gp/product/B084GBT41F/ref=x_gr_bb_kindle"
+          "score": 4.6,
+          "count": 220,
+          "url": "https://www.amazon.com/gp/product/B07WYSGSWC/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.28
+      "avg_score": 4.26
     },
     {
-      "title": "全人療癒：你就是自己最棒的治療師，400萬人見證的每日自我修復療程（附未來自我日誌實作導引）",
-      "author": "妮可．勒佩拉",
-      "original_title": "How to Do The Work: Recognize Your Patterns, Heal From Your Past, and Create Your Self",
-      "isbn": "9789861756202",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=4&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$273",
-      "cover_url": "covers/Icvs8i8l9j-IUafTc4Eo4w.jpg",
+      "title": "決策的藝術：做出好決定的三個關鍵思考，讓你活出不後悔的人生",
+      "author": "特雷．高迪",
+      "original_title": "Start, Stay, or Leave : The Art of Decision Making",
+      "isbn": "9786263614840",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/LNcAqa2ntjeKmXTTAIgETw?sId=26a2cb54-deb2-446b-ba55-ac85620af334&ssId=vD17iUPijTGRlEOIhuC9a&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$356",
+      "cover_url": "covers/LNcAqa2ntjeKmXTTAIgETw.jpg",
       "sale_price": "NT$99",
-      "date": "12/18",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
+      "date": "12/25",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
       "on_sale": true,
-      "publisher": "圓神出版事業機構",
-      "publish_date": "2021年8月1日",
+      "publisher": "遠流出版",
+      "publish_date": "2024年2月1日",
       "language": "Chinese (Traditional)",
-      "original_author": "Nicole LePera",
-      "description": "一位心理學家的身心靈覺醒，成為400萬人見證的國際自癒運動，一年內全球近百萬人響應。如果你正走在自我成長的路上，這本書你非讀不可，沒有人比你更懂你，更能療癒你自己。因為，你就是自己最棒的治療師。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
+      "original_author": "Trey Gowdy",
+      "description": "決策品質決定了人生品質，美好人生就從良好的決策開始。想活出什麼樣的人生，沒有別人可以給你標準答案。當你越來越熟練自己何時要開始、留下和離開，就會離心目中閃亮的目的地，越來越接近。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
       "ratings": {
         "kobo": {
-          "score": 5.0,
-          "count": 3,
-          "url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=4&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/LNcAqa2ntjeKmXTTAIgETw?sId=26a2cb54-deb2-446b-ba55-ac85620af334&ssId=vD17iUPijTGRlEOIhuC9a&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
         },
         "books_com": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050099128?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050200838?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
-          "count": 16,
-          "url": "https://moo.im/a/0jtCGR",
-          "raw_url": "https://readmoo.com/book/210189485000101"
+          "score": 4.2,
+          "count": 9,
+          "url": "https://moo.im/a/79hFJS",
+          "raw_url": "https://readmoo.com/book/210313801000101"
         },
         "goodreads": {
-          "score": 4.11,
-          "count": 36831,
-          "url": "https://www.goodreads.com/book/show/50997029",
-          "note": "re-fetch",
-          "amazon_url": "",
+          "score": 4.31,
+          "count": 944,
+          "url": "https://www.goodreads.com/book/show/59575957",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B09L6SL6XH/ref=x_gr_bb_kindle",
           "confidence": 90,
-          "cross_validated": null
+          "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.8,
-          "count": 16596,
-          "url": "https://www.amazon.com/gp/product/B089SZ9JKW/ref=x_gr_bb_kindle"
+          "score": 4.7,
+          "count": 1496,
+          "url": "https://www.amazon.com/gp/product/B09L6SL6XH/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.3
+      "avg_score": 4.29
     },
     {
-      "title": "扪虱记",
-      "author": "李仰勇",
+      "title": "传奇投资人的智慧",
+      "author": "",
       "original_title": "",
-      "isbn": "7584046678744",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/FPz5_URa-zO6KZubBgjodw?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=8&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$199",
-      "cover_url": "covers/FPz5_URa-zO6KZubBgjodw.jpg",
+      "isbn": "7553521739862",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/FjW_0e2PmD6iuMFM1A_QKQ?sId=8c0d91bc-9364-438a-8b0b-3c2536645d8b&ssId=4uxOPYtYr5mp2toN5nTVT&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$1024",
+      "cover_url": "covers/FjW_0e2PmD6iuMFM1A_QKQ.jpg",
       "sale_price": "NT$99",
-      "date": "12/18",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
+      "date": "12/25",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
       "on_sale": true,
-      "publisher": "华文出版社",
-      "publish_date": "2022年4月1日",
+      "publisher": "中信出版集团股份有限公司",
+      "publish_date": "2022年3月1日",
       "language": "Chinese (Simplified)",
       "original_author": null,
-      "description": "本書是一部歷史小說。故事背景取自群雄紛起的五胡十六國時期。主人公王猛助苻堅誅殺暴君苻生，政變登基，率六萬精兵擊敗前燕四十萬大軍，成就了功逾孔明的千古偉業，本書適合大眾讀者，特別是歷史愛好者閱讀。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
+      "description": "巴菲特如何看公司？傳奇投資人的智慧系列，幫你讀懂投資界7位關鍵人物，理解投資大問題，輕鬆入門投資世界。如果你想一窺幾位投資天才的成長歷程和思想洞見，不妨從本系列圖書中尋找答案。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/FPz5_URa-zO6KZubBgjodw?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=8&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
+          "url": "https://www.kobo.com/tw/zh/ebook/FjW_0e2PmD6iuMFM1A_QKQ?sId=8c0d91bc-9364-438a-8b0b-3c2536645d8b&ssId=4uxOPYtYr5mp2toN5nTVT&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
         },
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/CN11821605?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": ""
         },
         "readmoo": {
           "score": null,
@@ -161,275 +161,275 @@
         "amazon_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.amazon.com/-/zh_TW/%E4%BB%B0%E5%8B%87%E8%91%97-%E6%9D%8E-ebook/dp/B0BXDF55MZ/ref=sr_1_1"
+          "url": ""
         }
       },
       "avg_score": null
     },
     {
-      "title": "佩吉男孩：他的破框與跨越（好萊塢知名影星艾略特．佩吉唯一親筆自傳）",
-      "author": "艾略特．佩吉",
-      "original_title": "Pageboy",
-      "isbn": "9786263494534",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/oa98PHDCcTepkhKrxoepVw?sId=54a91eef-12a6-40e1-bc2c-e1b9f6905e7f&ssId=fHOKi7Dlcd4NtKoyWomJz&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$336",
-      "cover_url": "covers/oa98PHDCcTepkhKrxoepVw.jpg",
+      "title": "林肯在中陰",
+      "author": "喬治．桑德斯",
+      "original_title": "Lincoln In The Bardo",
+      "isbn": "3029571377162",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/8CeBJNOL6juw-wqwTUUwfA?sId=d6c87d0c-1fbf-42bc-8337-a26d1ae524de&ssId=3A_RZaTls5ccSE6jr9ZGd&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$322",
+      "cover_url": "covers/8CeBJNOL6juw-wqwTUUwfA.jpg",
       "sale_price": "NT$99",
-      "date": "12/19",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
-      "on_sale": true,
-      "publisher": "采實文化",
-      "publish_date": "2023年10月26日",
-      "language": "Chinese (Traditional)",
-      "original_author": "Elliot Page",
-      "description": "獲選《時代》雜誌百大最有影響力人物艾略特．佩吉唯一親筆自傳。這不僅僅是突破框架和跨越性別的故事，更是世上任何人找到真實的自己，必經的成長旅程。寫給所有正走在自我探尋這條路上的人。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
-      "ratings": {
-        "kobo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.kobo.com/tw/zh/ebook/oa98PHDCcTepkhKrxoepVw?sId=54a91eef-12a6-40e1-bc2c-e1b9f6905e7f&ssId=fHOKi7Dlcd4NtKoyWomJz&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050185155?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.2,
-          "count": 9,
-          "url": "https://moo.im/a/djqANV",
-          "raw_url": "https://readmoo.com/book/210297355000101"
-        },
-        "goodreads": {
-          "score": 3.72,
-          "count": 80116,
-          "url": "https://www.goodreads.com/book/show/60473073",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0B54L5MQW/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 3538,
-          "url": "https://www.amazon.com/gp/product/B0B54L5MQW/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.07
-    },
-    {
-      "title": "回到地球",
-      "author": "妮可．斯托特",
-      "original_title": "",
-      "isbn": "7362269577842",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/81pIxPKawTSIHpfjE3re7Q?sId=6e4a071c-1868-47fc-aac1-2c60928949ea&ssId=kxNcMUVfteMTEqbz9zhTO&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$364",
-      "cover_url": "covers/81pIxPKawTSIHpfjE3re7Q.jpg",
-      "sale_price": "NT$99",
-      "date": "12/20",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
-      "on_sale": true,
-      "publisher": "知田出版",
-      "publish_date": "2022年12月27日",
-      "language": "Chinese (Traditional)",
-      "original_author": "Nicole Stott",
-      "description": "我們都在一艘巨大的太空船上，她的名字就叫做「地球」。跳脫地面人的視角，從更高的層次來審視我們唯一的家園，以及我們對她的使命。八則動人的地球故事，你不必上太空，也能找到自己的地球升起時刻。",
-      "last_updated": "2026-12-17T09:49:02.864706+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/81pIxPKawTSIHpfjE3re7Q?sId=6e4a071c-1868-47fc-aac1-2c60928949ea&ssId=kxNcMUVfteMTEqbz9zhTO&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050149573?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://moo.im/a/46cfCT",
-          "raw_url": "https://readmoo.com/book/210257887000101"
-        },
-        "goodreads": {
-          "score": 3.88,
-          "count": 231,
-          "url": "https://www.goodreads.com/book/show/57007982",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false,
-          "amazon_url": "https://www.amazon.com/dp/B08W511HJ8"
-        },
-        "amazon_com": {
-          "score": 4.8,
-          "count": 87,
-          "url": "https://www.amazon.com/dp/B08W511HJ8"
-        }
-      },
-      "avg_score": 4.17
-    },
-    {
-      "title": "羅素的幸福哲學：從憂鬱厭世到用熱情擁抱世界",
-      "author": "伯特蘭．羅素(Bertrand Russell)",
-      "original_title": "The Conquest of Happiness",
-      "isbn": "9786264193955",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/SkekTo3M_ji_L-CAG0-D5g?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$245",
-      "cover_url": "covers/SkekTo3M_ji_L-CAG0-D5g.jpg",
-      "sale_price": "NT$99",
-      "date": "12/21",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
+      "date": "12/26",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
       "on_sale": true,
       "publisher": "時報出版",
-      "publish_date": "2025年5月9日",
+      "publish_date": "2019年3月26日",
       "language": "Chinese (Traditional)",
-      "original_author": "Bertrand Russell",
-      "description": "羅素以現代邏輯學的奠基者聞名於世。本書融合了哲學、心理學和社會學的分析，諸多文句也充滿了洞見和積極意義，無怪乎當代的哲學大師丹尼爾．丹尼特稱讚本書為「自我成長類書籍的原型」。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
+      "original_author": "George Saunders",
+      "description": "2017年英國曼布克獎得獎小說。150年來，林肯夜訪墓園悼念亡子不過是歷史文獻中一筆蒼白紀錄。這本小說竟以「鬼」的視角重述史實，解放了文學與歷史、虛構與真實的界線，一本關於偉大的愛與失去的故事。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
       "ratings": {
         "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/SkekTo3M_ji_L-CAG0-D5g?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=1&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
-        },
-        "books_com": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050265853?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
           "score": 4.5,
-          "count": 2,
-          "url": "https://moo.im/a/befKSZ",
-          "raw_url": "https://readmoo.com/book/210391753000101"
-        },
-        "goodreads": {
-          "score": 4.02,
-          "count": 17060,
-          "url": "https://www.goodreads.com/book/show/136969109",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0DZ1DGMC7/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 44,
-          "url": "https://www.amazon.com/gp/product/B0DZ1DGMC7/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.13
-    },
-    {
-      "title": "逆轉自體免疫疾病(二版)：整合六大照護關鍵，幫你戰勝過敏、濕疹、乾癬、甲狀腺、類風濕性關節炎……等慢性發炎疾病",
-      "author": "潘茉．吉波拉",
-      "original_title": "Beat Autoimmune: The 6 Keys to Reverse Your Condition and Reclaim Your Health",
-      "isbn": "9786267313220",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/YIQeixe73z-y07I90iqkGg?sId=b418bad3-f082-44fc-ac73-246c2abbe8b4&ssId=9L4pOkSNvDOcHpBLFxKkd&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$199",
-      "cover_url": "covers/YIQeixe73z-y07I90iqkGg.jpg",
-      "sale_price": "NT$99",
-      "date": "12/22",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
-      "on_sale": true,
-      "publisher": "大雁文化事業股份有限公司",
-      "publish_date": "2023年6月14日",
-      "language": "Chinese (Traditional)",
-      "original_author": "Palmer Kippola",
-      "description": "再會，永別了！自體免疫疑難雜症！自體免疫疾病是可以治癒的，本書將運用自體免疫等式，帶你告別惱人病症。本書探討了導致自身免疫疾病的六個根本原因，而它們也正是幫助你恢復健康的關鍵因素。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/YIQeixe73z-y07I90iqkGg?sId=b418bad3-f082-44fc-ac73-246c2abbe8b4&ssId=9L4pOkSNvDOcHpBLFxKkd&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
+          "count": 15,
+          "url": "https://www.kobo.com/tw/zh/ebook/8CeBJNOL6juw-wqwTUUwfA?sId=d6c87d0c-1fbf-42bc-8337-a26d1ae524de&ssId=3A_RZaTls5ccSE6jr9ZGd&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050166257?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 17,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050042922?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
           "score": 4.3,
-          "count": 3,
-          "url": "https://moo.im/a/6lnxFG",
-          "raw_url": "https://readmoo.com/book/210277994000101"
+          "count": 88,
+          "url": "https://moo.im/a/1CHKWY",
+          "raw_url": "https://readmoo.com/book/220108139000101"
         },
         "goodreads": {
-          "score": 4.01,
-          "count": 496,
-          "url": "https://www.goodreads.com/book/show/41882502",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B07F5Y8XBP/ref=x_gr_bb_kindle",
-          "confidence": 95,
+          "score": 3.75,
+          "count": 189552,
+          "url": "https://www.goodreads.com/book/show/29906980",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B01FPH2N0C/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.0,
+          "count": 19803,
+          "url": "https://www.amazon.com/gp/product/B01FPH2N0C/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.1
+    },
+    {
+      "title": "我的野蠻室友：細菌、真菌、節肢動物與人同居的奇妙自然史",
+      "author": "羅伯．唐恩",
+      "original_title": "Never Home Alone",
+      "isbn": "3119864778997",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/U-cffHhCSzeBZidOaoow2g?sId=ede87572-9bbb-406e-a673-fad98059053b&ssId=mDmR6ZLqeYlnsEnMLm90Y&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$320",
+      "cover_url": "covers/U-cffHhCSzeBZidOaoow2g.jpg",
+      "sale_price": "NT$99",
+      "date": "12/27",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
+      "on_sale": true,
+      "publisher": "城邦出版集團",
+      "publish_date": "2020年10月6日",
+      "language": "Chinese (Traditional)",
+      "original_author": "Rob Dunn",
+      "description": "家中不可或缺的小生物，如何幫助人類增強免疫力？為你揭開迷人的微觀世界，帶你用全新眼光認識這些與你親密接觸的「室友」，它們為我們打造的生物多樣性，不僅讓我們更健康、幸福，也讓我們的生活更多采多姿。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
+      "ratings": {
+        "kobo": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/U-cffHhCSzeBZidOaoow2g?sId=ede87572-9bbb-406e-a673-fad98059053b&ssId=mDmR6ZLqeYlnsEnMLm90Y&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050077761?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.8,
+          "count": 18,
+          "url": "https://moo.im/a/eoDRXY",
+          "raw_url": "https://readmoo.com/book/210158069000101"
+        },
+        "goodreads": {
+          "score": 4.2,
+          "count": 2623,
+          "url": "https://www.goodreads.com/book/show/39088985",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B07B8DCG1J/ref=x_gr_bb_kindle",
+          "confidence": 90,
           "cross_validated": true
         },
         "amazon_com": {
           "score": 4.6,
-          "count": 609,
-          "url": "https://www.amazon.com/gp/product/B07F5Y8XBP/ref=x_gr_bb_kindle"
+          "count": 376,
+          "url": "https://www.amazon.com/gp/product/B07B8DCG1J/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.2
+      "avg_score": 4.25
     },
     {
-      "title": "六極物理：極快、極大、極重、極小、極熱、極冷，探索極限世界",
-      "author": "嚴伯鈞",
-      "original_title": "",
-      "isbn": "9789571394800",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/gto2WqeWkjCwynKa_6mXow?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217",
-      "kobo_price": "NT$199",
-      "cover_url": "covers/gto2WqeWkjCwynKa_6mXow.jpg",
+      "title": "巴西：被殖民掠奪的熱帶天堂，以狂歡掩飾創傷的森巴王國",
+      "author": "莉莉亞．蘇瓦茲、海洛伊莎．史塔寧",
+      "original_title": "Brazil: A Biography",
+      "isbn": "9789570865189",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Z_wSHsIEUDG22T435ZCclA?sId=e97b9de1-0a8f-43f5-9f00-df1123b08a5b&ssId=7WJFL13PUQQ23yn6q386H&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$442",
+      "cover_url": "covers/Z_wSHsIEUDG22T435ZCclA.jpg",
       "sale_price": "NT$99",
-      "date": "12/23",
-      "sale_start": "2026-12-17",
-      "sale_end": "2026-12-23",
+      "date": "12/28",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
       "on_sale": true,
-      "publisher": "時報出版",
-      "publish_date": "2021年10月15日",
+      "publisher": "聯經出版事業公司",
+      "publish_date": "2022年10月27日",
       "language": "Chinese (Traditional)",
-      "original_author": null,
-      "description": "穿越六個極限世界，讓科學延伸你的感知力。本書絕非你對科學好奇心和求知欲的終點，而是讓你把從中學到的物理學思維做為求知的起點，從此奔向更加廣闊的、神祕的海洋，送給每位讀者的物理啟蒙書。",
-      "last_updated": "2026-12-17T09:40:58.629312+08:00",
+      "original_author": "Lilia Moritz Schwarcz; Heloisa Murgel Starling",
+      "description": "一個守望著奇蹟和救世主的國家，從16世紀到現代，南美巨人500年傳記。本書由兩位首屈一指的巴西女性學者執筆，具原創性的學術研究，描繪巴西豐富、混雜而戲劇性的歷史，重新建構這個國族史詩般的故事。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
+      "ratings": {
+        "kobo": {
+          "score": 3.2,
+          "count": 5,
+          "url": "https://www.kobo.com/tw/zh/ebook/Z_wSHsIEUDG22T435ZCclA?sId=e97b9de1-0a8f-43f5-9f00-df1123b08a5b&ssId=7WJFL13PUQQ23yn6q386H&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
+        },
+        "books_com": {
+          "score": 3.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050145080?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.4,
+          "count": 8,
+          "url": "https://moo.im/a/07kIMP",
+          "raw_url": "https://readmoo.com/book/210251994000101"
+        },
+        "goodreads": {
+          "score": 4.33,
+          "count": 1648,
+          "url": "https://www.goodreads.com/book/show/38616797",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 224,
+          "url": "https://www.amazon.com/Brazil-Biography-Lilia-M-Schwarcz/dp/0374538484/ref=sr_1_2"
+        }
+      },
+      "avg_score": 4.21
+    },
+    {
+      "title": "理應快樂：賽局理論與生活之道",
+      "author": "考希克・巴蘇",
+      "original_title": "Reason to Be Happy: Why logical thinking is the key to a better life",
+      "isbn": "9786267523452",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/K2SvFS7ZBD6ABDV8nQJXPw?sId=6c28cb53-0b5d-48f6-be83-5bf2bf7ba1ec&ssId=gqyDagvKozjmcdx_5R77I&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$322",
+      "cover_url": "covers/K2SvFS7ZBD6ABDV8nQJXPw.jpg",
+      "sale_price": "NT$99",
+      "date": "12/29",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
+      "on_sale": true,
+      "publisher": "讀書共和國出版集團",
+      "publish_date": "2025年7月30日",
+      "language": "Chinese (Traditional)",
+      "original_author": "Kaushik Basu",
+      "description": "人類的歷史是一場不斷說故事與自我欺騙的過程。從個人思考錯覺、理性內耗，延伸到集體道德困境與社會制度的設計缺口出發，帶你找到人生真正的幸福起源，唯有理解這些互動與邏輯，才能做出真正清明的選擇。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
+      "ratings": {
+        "kobo": {
+          "score": 2.7,
+          "count": 3,
+          "url": "https://www.kobo.com/tw/zh/ebook/K2SvFS7ZBD6ABDV8nQJXPw?sId=6c28cb53-0b5d-48f6-be83-5bf2bf7ba1ec&ssId=gqyDagvKozjmcdx_5R77I&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
+        },
+        "books_com": {
+          "score": 4.0,
+          "count": 4,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050276019?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.5,
+          "count": 6,
+          "url": "https://moo.im/a/16mwBO",
+          "raw_url": "https://readmoo.com/book/210401827000101"
+        },
+        "goodreads": {
+          "score": 2.97,
+          "count": 78,
+          "url": "https://www.goodreads.com/book/show/62897741",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0BHLHDKH2/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.2,
+          "count": 36,
+          "url": "https://www.amazon.com/gp/product/B0BHLHDKH2/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 3.94
+    },
+    {
+      "title": "別擔心，世界總會擁抱你：紐約「孤獨大使」的100個接納自我、與人連結的提案",
+      "author": "露絲．魏斯特海默、皮耶．勒胡、艾莉森．吉爾伯特",
+      "original_title": "The Joy of Connections",
+      "isbn": "9786267537954",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/BTkoed0s4jOz9SLCnDh51w?sId=26a2cb54-deb2-446b-ba55-ac85620af334&ssId=vD17iUPijTGRlEOIhuC9a&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224",
+      "kobo_price": "NT$332",
+      "cover_url": "covers/BTkoed0s4jOz9SLCnDh51w.jpg",
+      "sale_price": "NT$99",
+      "date": "12/30",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
+      "on_sale": true,
+      "publisher": "悅知文化",
+      "publish_date": "2025年5月15日",
+      "language": "Chinese (Traditional)",
+      "original_author": "Ruth K. Westheimer",
+      "description": "孤獨是當今的流行病，健康風險相當於每天抽15根菸。作者以溫暖的筆觸，提供現代人可以迅速緩解絕望與孤立感，對抗孤獨感、增強連結的100個務實建議，不必驚天動地的改變，只需從微小的行動開始。",
+      "last_updated": "2026-12-24T09:58:32.856360+08:00",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/gto2WqeWkjCwynKa_6mXow?sId=9c3853a3-24d3-4763-ad61-c075d6687463&ssId=5rGUG7m_KRGDiIzVmTvco&cPos=7&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261217"
+          "url": "https://www.kobo.com/tw/zh/ebook/BTkoed0s4jOz9SLCnDh51w?sId=26a2cb54-deb2-446b-ba55-ac85620af334&ssId=vD17iUPijTGRlEOIhuC9a&cPos=2&utm_source=twblog&utm_medium=99list&utm_campaign=coin99_20261224"
         },
         "books_com": {
           "score": null,
           "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/0010904903?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050264096?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/dehjTW",
-          "raw_url": "https://readmoo.com/book/210204048000101"
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/68clFH",
+          "raw_url": "https://readmoo.com/book/210386996000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
+          "score": 4.25,
+          "count": 4,
+          "url": "https://www.goodreads.com/book/show/221264779",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0CW1G6HTS/ref=x_gr_bb_kindle",
+          "confidence": 60,
+          "cross_validated": true
         },
         "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
+          "score": 4.4,
+          "count": 207,
+          "url": "https://www.amazon.com/gp/product/B0CW1G6HTS/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.17
+      "avg_score": 4.21
     }
   ]
 }
