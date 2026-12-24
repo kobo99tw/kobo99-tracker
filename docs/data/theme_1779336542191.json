@@ -1,175 +1,28 @@
 {
   "source_url": "https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion",
-  "updated_at": "2026-12-17T09:54:12.297871+08:00",
+  "updated_at": "2026-12-24T10:13:25.204433+08:00",
   "books": [
-    {
-      "title": "Token經濟",
-      "author": "白惠天、袁曉輝、司曉",
-      "original_title": "Token经济",
-      "original_author": null,
-      "isbn": "9786267916636",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/token-token?sId=c30c76c9-f815-46fe-9391-1316bb5274e3&ssId=SkvXH82Jjr_YEI7oIY8Yd&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$360",
-      "cover_url": "covers/token-token.jpg",
-      "sale_price": "NT$306",
-      "price_source": "",
-      "sale_end": "12/16",
-      "description": "掌握Token效率，算力開銷就能沉澱為智力資產。本書由騰訊研究院院長司曉、高級顧問袁曉輝與高級研究員白惠天共同撰寫，系統拆解Token經濟的運作邏輯，帶你掌握以Token效率為核心的成本治理與商業決策。",
-      "publish_date": "2026年12月2日",
-      "last_updated": "2026-12-17T10:01:36.816431+08:00",
-      "listed_at": "2026-12-10",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/fr/zh/ebook/token-token?sId=c30c76c9-f815-46fe-9391-1316bb5274e3&ssId=SkvXH82Jjr_YEI7oIY8Yd&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365489?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/03byHY"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null
-    },
-    {
-      "title": "暴雪風雲錄",
-      "author": "傑森．史奈爾",
-      "original_title": "PLAY NICE: THE RISE, FALL, AND FUTURE OF BLIZZARD ENTERTAINMENT",
-      "original_author": null,
-      "isbn": "9786267901953",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Hy0vaNRvgzOpVwgMwis4wg?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$380",
-      "cover_url": "covers/Hy0vaNRvgzOpVwgMwis4wg.jpg",
-      "sale_price": "NT$323",
-      "price_source": "kobo",
-      "sale_end": "12/16",
-      "description": "遊戲史上打造出最多款熱門遊戲的公司，讓遊戲變成如同體育競賽的催生者！以第一手資料撰寫而成，本書記錄了暴雪娛樂長達三十多年的奇幻旅程，從混沌管理到甜甜圈理論，讓我們看見何謂「流淌著暴雪的藍色血液」。",
-      "publish_date": "2026年12月2日",
-      "last_updated": "2026-12-17T10:00:33.992857+08:00",
-      "listed_at": "2026-12-10",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/Hy0vaNRvgzOpVwgMwis4wg?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050366407?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/koqwDR"
-        },
-        "goodreads": {
-          "score": 4.15,
-          "count": 8054,
-          "url": "https://www.goodreads.com/book/show/207567968",
-          "note": "manual-verified",
-          "confidence": 100,
-          "cross_validated": false,
-          "amazon_url": "https://www.amazon.com/dp/1538725436"
-        },
-        "amazon_com": {
-          "score": 4.5,
-          "count": 1740,
-          "url": "https://www.amazon.com/-/zh_TW/Play-Nice-Future-Blizzard-Entertainment/dp/1538725436/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.23
-    },
-    {
-      "title": "成果思維",
-      "author": "柳朗道",
-      "original_title": "인정받는 노력：일을 했으면 성과를 내라",
-      "original_author": "류랑도",
-      "isbn": "9786267916469",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/sEX3lcHSeD-PDTNZTXBzcw?sId=47c39101-84dc-4410-8260-9074c255b9eb&ssId=OK1CUdmgfMQETOajHGaA2&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$330",
-      "cover_url": "covers/sEX3lcHSeD-PDTNZTXBzcw.jpg",
-      "sale_price": "NT$281",
-      "price_source": "kobo",
-      "sale_end": "12/16",
-      "description": "如何從單純「被動執行」到精準「交付價值」？韓國績效管理權威柳朗道將多年企業顧問與績效教練經驗，整理成一套從成果逆向規劃的工作方法，改變30萬名上班族的工作方式：不再急著開始做，而是先看清楚終點，再決定目標！",
-      "publish_date": "2026年12月2日",
-      "last_updated": "2026-12-17T09:54:12.297871+08:00",
-      "listed_at": "2026-12-10",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/sEX3lcHSeD-PDTNZTXBzcw?sId=47c39101-84dc-4410-8260-9074c255b9eb&ssId=OK1CUdmgfMQETOajHGaA2&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365253?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/cgsuwN"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null
-    },
     {
       "title": "既是生病，也是一道心傷：哈佛精神科教我看見心靈的傷，發掘療癒希望",
       "author": "亞當．史登",
       "original_title": "Committed: Dispatches from a Psychiatrist in Training",
       "original_author": null,
       "isbn": "9786267946107",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?srsltid=AY6E9633MNg8UYS3J0ui-mq_--_MmmXgUhfNV6ja0gu_HIHYwr5Hckoh&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
       "kobo_price": "NT$370",
       "cover_url": "covers/xq-hr_iiujycoblf1py-5q.jpg",
       "sale_price": "NT$315",
-      "price_source": "readmoo_orig",
+      "price_source": "kobo",
       "sale_end": "12/23",
       "description": "左右治療結果的，除了生物介入手法是否見效之外，醫師能否與病患建立連結、合作，也同等重要。史登記錄自己在哈佛精神科四年的住院醫師訓練，在陪伴病患探索心傷之餘，他也重新理解愛與失去，並看見人心如何形塑人生。",
       "publish_date": "2026年12月9日",
-      "last_updated": "2026-12-17T09:54:12.297871+08:00",
+      "last_updated": "2026-12-24T10:13:25.204433+08:00",
       "listed_at": "2026-12-10",
       "ratings": {
         "kobo": {
           "score": null,
           "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?srsltid=AY6E9633MNg8UYS3J0ui-mq_--_MmmXgUhfNV6ja0gu_HIHYwr5Hckoh&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+          "url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
         },
         "books_com": {
           "score": null,
@@ -183,7 +36,7 @@
         },
         "goodreads": {
           "score": 3.87,
-          "count": 3428,
+          "count": 3432,
           "url": "https://www.goodreads.com/book/show/53968493",
           "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle",
@@ -192,7 +45,7 @@
         },
         "amazon_com": {
           "score": 4.4,
-          "count": 853,
+          "count": 856,
           "url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle"
         }
       },
@@ -208,11 +61,11 @@
       "kobo_price": "NT$336",
       "cover_url": "covers/VkDkCXdUbzi20otUejjd7g.jpg",
       "sale_price": "NT$286",
-      "price_source": "readmoo_orig",
+      "price_source": "kobo",
       "sale_end": "12/23",
       "description": "你是不是常聽人說：「投資很難，散戶很難成功。」如果你對市場感到困惑，你並不孤單。績效打敗大盤的關鍵，就是尋找具備成長潛力的個股長期投資，現在，CNBC財經專家吉姆．克雷默要把這套觀念和方法交給你了！",
       "publish_date": "2026年12月9日",
-      "last_updated": "2026-12-17T09:54:12.297871+08:00",
+      "last_updated": "2026-12-24T10:13:25.204433+08:00",
       "listed_at": "2026-12-17",
       "ratings": {
         "kobo": {
@@ -228,25 +81,124 @@
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/89jpsK",
-          "raw_url": "https://readmoo.com/book/210516000000101"
+          "url": "https://moo.im/a/89jpsK"
         },
         "goodreads": {
           "score": 4.22,
-          "count": 835,
+          "count": 840,
           "url": "https://www.goodreads.com/book/show/231409474",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B0F4RGS9TF/ref=x_gr_bb_kindle",
-          "confidence": 55,
-          "cross_validated": true
+          "note": "re-fetch",
+          "amazon_url": "",
+          "confidence": 90,
+          "cross_validated": null
         },
         "amazon_com": {
           "score": 4.7,
-          "count": 1220,
+          "count": 1225,
           "url": "https://www.amazon.com/gp/product/B0F4RGS9TF/ref=x_gr_bb_kindle"
         }
       },
       "avg_score": 4.27
+    },
+    {
+      "title": "地球真的獨一無二嗎？",
+      "author": "馬里歐．李維歐（Mario Livio）、傑克．索斯塔克（Jack Szostak）",
+      "original_title": "Is Earth Exceptional?: The Quest for Cosmic Life",
+      "original_author": null,
+      "isbn": "9786264702591",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/66h61u6mjjKJQ4rM8YUaGg?sId=aeeef42c-313a-4683-9305-2de298955df2&ssId=fnKDlRgUpRSRjpUmkH1b-&cPos=2&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$360",
+      "cover_url": "covers/66h61u6mjjKJQ4rM8YUaGg.jpg",
+      "sale_price": "NT$306",
+      "price_source": "readmoo_orig",
+      "sale_end": "1/6",
+      "description": "生命究竟是億萬分之一的意外奇蹟，還是宇宙中無所不在的必然？我們在宇宙中是孤獨的嗎？人類從古至今的疑問，如今有了最新的理解！本書可說是科普書中的《達文西密碼》，從頭到尾令人欲罷不能。",
+      "publish_date": "2026年12月23日",
+      "last_updated": "2026-12-24T10:17:53.822717+08:00",
+      "listed_at": "2026-12-24",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/66h61u6mjjKJQ4rM8YUaGg?sId=aeeef42c-313a-4683-9305-2de298955df2&ssId=fnKDlRgUpRSRjpUmkH1b-&cPos=2&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050368181?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/136CDY",
+          "raw_url": "https://readmoo.com/book/210518625000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.19
+    },
+    {
+      "title": "自由民主為何失去人心？",
+      "author": "戴倫．艾塞默魯、Daron Acemoglu",
+      "original_title": "What Happened to Liberal Democracy?: Remaking a Politics of Shared Prosperity",
+      "original_author": null,
+      "isbn": "9786264702546",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Wdlhv7RD5D6_2WVR9KDisw?sId=0e5e9158-af3d-4bb4-bb91-f517e8ee3e0c&ssId=aq1P3mzDp4c-PDYPchNya&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$540",
+      "cover_url": "covers/Wdlhv7RD5D6_2WVR9KDisw.jpg",
+      "sale_price": "NT$459",
+      "price_source": "readmoo_orig",
+      "sale_end": "1/6",
+      "description": "《自由的窄廊》作者最新力作。共享繁榮、公共服務與發聲權，曾讓自由民主贏得人心；如今這三項承諾一一落空，民眾的信任隨之流失。諾貝爾經濟學獎得主從經濟、科技與政治思想，探究衰落的根源與重建之道。",
+      "publish_date": "2026年12月23日",
+      "last_updated": "2026-12-24T10:17:53.822717+08:00",
+      "listed_at": "2026-12-24",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/Wdlhv7RD5D6_2WVR9KDisw?sId=0e5e9158-af3d-4bb4-bb91-f517e8ee3e0c&ssId=aq1P3mzDp4c-PDYPchNya&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050368004?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/07pxAK",
+          "raw_url": "https://readmoo.com/book/210516541000101"
+        },
+        "goodreads": {
+          "score": 3.87,
+          "count": 351,
+          "url": "https://www.goodreads.com/book/show/268760935",
+          "note": "zh-title+author",
+          "amazon_url": "",
+          "confidence": 60,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.17
     }
   ]
 }
