@@ -1,105 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-21T09:46:28.867615+08:00",
+  "updated_at": "2026-12-24T09:45:33.379393+08:00",
   "books": [
-    {
-      "title": "咖啡時間的自我對話：5分鐘改寫潛意識，實現任何目標（收錄夢想成真「自我對話腳本」）",
-      "author": "克莉絲汀．黑姆施泰特",
-      "original_title": "Coffee Self-Talk: 5 Minutes a Day to Start Living Your Magical Life",
-      "original_author": "Kristen Helmstetter",
-      "isbn": "9789861756776",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/013/24/E050132492.jpg&v=62873ff5k&w=1146&h=600",
-      "publish_date": "2022/06/01",
-      "date_start": "12/21",
-      "date_end": "12/21",
-      "date_label": "12/21(一)",
-      "product_url": "https://www.books.com.tw/products/E050132492",
-      "daily_price": 99,
-      "daily_price_reg": 340,
-      "last_updated": "2026-12-21T09:46:28.867615+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050132492?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.3,
-          "count": 21,
-          "url": "https://moo.im/a/8bczBY",
-          "raw_url": "https://readmoo.com/book/210230632000101"
-        },
-        "goodreads": {
-          "score": 3.75,
-          "count": 1697,
-          "url": "https://www.goodreads.com/book/show/61387995",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B0B5Y773GB/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.5,
-          "count": 8794,
-          "url": "https://www.amazon.com/gp/product/B0B5Y773GB/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.15
-    },
-    {
-      "title": "IELTS 雅思閱讀 情境學習法：漸進理解 10 大情境、 圖表題",
-      "author": "賴世雄、Andrew Betsis、Lawrence Mamas",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786267225004",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/53/E050305355.jpg&v=692f9ca0k&w=1146&h=600",
-      "publish_date": "2025/12/10",
-      "date_start": "12/25",
-      "date_end": "12/25",
-      "date_label": "12/25(五)",
-      "product_url": "https://www.books.com.tw/products/E050305355",
-      "daily_price": 99,
-      "daily_price_reg": 599,
-      "last_updated": "2026-12-21T09:51:25.809161+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305355?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/17ACEL",
-          "raw_url": "https://readmoo.com/book/210447542000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": null
-    },
     {
       "title": "反PUA生存指南：每一次說「不」，都是勇敢的練習",
       "author": "任康磊",
@@ -114,7 +16,7 @@
       "product_url": "https://www.books.com.tw/products/E050276325",
       "daily_price": 99,
       "daily_price_reg": 380,
-      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "last_updated": "2026-12-24T09:45:33.379393+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -150,20 +52,20 @@
       "avg_score": 4.16
     },
     {
-      "title": "金錢的另一端是「人」：高盛前交易員教你大人、小孩都看得懂的幸福經濟學",
-      "author": "田內學",
-      "original_title": "お金のむこうに人がいる：元ゴールドマン．サックス金利トレーダーが書いた予備知識のいらない経済新入門",
-      "original_author": null,
-      "isbn": "9789861344140",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/012/70/E050127062.jpg&v=6234300fk&w=1146&h=600",
-      "publish_date": "2022/04/01",
-      "date_start": "12/23",
-      "date_end": "12/23",
-      "date_label": "12/23(三)",
-      "product_url": "https://www.books.com.tw/products/E050127062",
+      "title": "膽大進化的強者之道：喬丹、柯比御用訓練師，從卓越到無敵的頂尖心智訓練課",
+      "author": "提姆．葛洛佛 Tim S. Grover、莎里．溫克 Shari Wenk",
+      "original_title": "Relentless：From Good to Great to Unstoppable",
+      "original_author": "Tim S. Grover; Shari Wenk",
+      "isbn": "9786267624470",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/54/E050305418.jpg&v=692fe191k&w=1146&h=600",
+      "publish_date": "2025/12/12",
+      "date_start": "12/28",
+      "date_end": "12/28",
+      "date_label": "12/28(一)",
+      "product_url": "https://www.books.com.tw/products/E050305418",
       "daily_price": 99,
-      "daily_price_reg": 350,
-      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "daily_price_reg": 390,
+      "last_updated": "2026-12-24T09:45:33.379393+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -171,48 +73,97 @@
           "url": ""
         },
         "books_com": {
-          "score": 5.0,
-          "count": 3,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050127062?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305418?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.6,
-          "count": 37,
-          "url": "https://moo.im/a/9CINOU",
-          "raw_url": "https://readmoo.com/book/210222939000101"
+          "score": 5.0,
+          "count": 1,
+          "url": "https://moo.im/a/3txHKS",
+          "raw_url": "https://readmoo.com/book/210434724000101"
         },
         "goodreads": {
-          "score": 4.33,
-          "count": 6,
-          "url": "https://www.goodreads.com/book/show/60911489",
+          "score": 3.95,
+          "count": 23411,
+          "url": "https://www.goodreads.com/book/show/17354208",
           "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B09B9MQPZ1/ref=x_gr_bb_kindle",
-          "confidence": 45,
-          "cross_validated": true
+          "amazon_url": "",
+          "confidence": 40,
+          "cross_validated": null
         },
         "amazon_com": {
-          "score": 4.5,
-          "count": 1558,
-          "url": "https://www.amazon.com/gp/product/B09B9MQPZ1/ref=x_gr_bb_kindle"
+          "score": 4.6,
+          "count": 13643,
+          "url": "https://www.amazon.com/-/zh_TW/%E3%80%8ARelentless%EF%BC%9A-Good-Great-Unstoppable%E3%80%8B%E5%9C%96%E6%9B%B8-Grover/dp/1476714207/ref=sr_1_1"
         }
       },
-      "avg_score": 4.25
+      "avg_score": 4.2
     },
     {
-      "title": "希臘羅馬神話：永恆的諸神、英雄、愛情與冒險故事【2024全新封面版】",
-      "author": "伊迪絲・漢彌敦",
-      "original_title": "Mythology: Timeless Tales of Gods and Heroes",
-      "original_author": "Edith Hamilton",
-      "isbn": "9789864899135",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/021/37/E050213725.jpg&v=661f6186k&w=1146&h=600",
-      "publish_date": "2024/04/15",
-      "date_start": "12/22",
-      "date_end": "12/22",
-      "date_label": "12/22(二)",
-      "product_url": "https://www.books.com.tw/products/E050213725",
-      "daily_price": 99,
-      "daily_price_reg": 399,
-      "last_updated": "2026-12-21T09:46:28.867615+08:00",
+      "title": "鼻子通了，身體90%的問題也好了：從根源搞定鼻塞、打呼、疼痛、疲勞、失眠、失智！權威名醫教你最有效的護鼻實踐全書",
+      "author": "李相德、黃健祐",
+      "original_title": "코가 뚫리면 인생도 뚫린다 (Breathe through your nose, break through in your life)",
+      "original_author": null,
+      "isbn": "9786267683835",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/70/E050307080.jpg&v=693ae7dak&w=1146&h=600",
+      "publish_date": "2025/12/06",
+      "date_start": "12/26",
+      "date_end": "12/28",
+      "date_label": "12/26(六)-12/28(一)",
+      "product_url": "https://www.books.com.tw/products/E050307080",
+      "daily_price": 66,
+      "daily_price_reg": 450,
+      "last_updated": "2026-12-24T09:45:33.379393+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050307080?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.0,
+          "count": 2,
+          "url": "https://moo.im/a/mnFGIM",
+          "raw_url": "https://readmoo.com/book/210436946000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "你不該看到的金融真相：從華爾街神話到市場幻象，洞悉金錢背後的操控與陷阱",
+      "author": "喬許．布朗（Joshua Brown）",
+      "original_title": "You Weren’t Supposed To See That: Secrets Every Investor Should Know",
+      "original_author": "喬許．布朗（Joshua Brown）",
+      "isbn": "9786267549469",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/64/E050316428.jpg&v=698308d6k&w=1146&h=600",
+      "publish_date": "2026/02/06",
+      "date_start": "12/26",
+      "date_end": "12/28",
+      "date_label": "12/26(六)-12/28(一)",
+      "product_url": "https://www.books.com.tw/products/E050316428",
+      "daily_price": 66,
+      "daily_price_reg": 480,
+      "last_updated": "2026-12-24T09:45:33.379393+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -221,31 +172,80 @@
         },
         "books_com": {
           "score": 4.0,
-          "count": 3,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050213725?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "count": 5,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050316428?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.8,
-          "count": 11,
-          "url": "https://moo.im/a/47lmwN",
-          "raw_url": "https://readmoo.com/book/210325635000101"
+          "score": 3.9,
+          "count": 15,
+          "url": "https://moo.im/a/0knCTW",
+          "raw_url": "https://readmoo.com/book/210452130000101"
         },
         "goodreads": {
-          "score": 4.04,
-          "count": 61957,
-          "url": "https://www.goodreads.com/book/show/8889013",
+          "score": 4.09,
+          "count": 565,
+          "url": "https://www.goodreads.com/book/show/203579220",
           "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B071LDBDTM/ref=x_gr_bb_kindle",
+          "amazon_url": "https://www.amazon.com/gp/product/B0HKKKGNQP/ref=x_gr_bb_kindle",
           "confidence": 55,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.8,
-          "count": 10578,
-          "url": "https://www.amazon.com/gp/product/B071LDBDTM/ref=x_gr_bb_kindle"
+          "score": 4.5,
+          "count": 419,
+          "url": "https://www.amazon.com/gp/product/B0HKKKGNQP/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.26
+      "avg_score": 4.17
+    },
+    {
+      "title": "IELTS 雅思閱讀 情境學習法：漸進理解 10 大情境、 圖表題",
+      "author": "賴世雄、Andrew Betsis、Lawrence Mamas",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786267225004",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/53/E050305355.jpg&v=692f9ca0k&w=1146&h=600",
+      "publish_date": "2025/12/10",
+      "date_start": "12/25",
+      "date_end": "12/25",
+      "date_label": "12/25(五)",
+      "product_url": "https://www.books.com.tw/products/E050305355",
+      "daily_price": 99,
+      "daily_price_reg": 599,
+      "last_updated": "2026-12-24T09:51:05.027512+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305355?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/17ACEL",
+          "raw_url": "https://readmoo.com/book/210447542000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": null
     }
   ]
 }
