@@ -847,7 +847,7 @@ function render() {
         book.original_title ? { "alternateName": book.original_title } : {},
         {
           "offers": Object.assign(
-            { "@type": "Offer", "price": "99", "priceCurrency": "TWD", "availability": "https://schema.org/InStock" },
+            { "@type": "Offer", "price": String(salePrice(book)), "priceCurrency": "TWD", "availability": "https://schema.org/InStock" },
             book.kobo_url ? { "url": cleanKoboUrl(book.kobo_url) } : {}
           )
         }
