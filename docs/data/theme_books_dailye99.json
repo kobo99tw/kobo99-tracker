@@ -1,56 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-24T09:45:33.379393+08:00",
+  "updated_at": "2026-12-28T09:45:45.657378+08:00",
   "books": [
-    {
-      "title": "反PUA生存指南：每一次說「不」，都是勇敢的練習",
-      "author": "任康磊",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786264182867",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/027/63/E050276325.jpg&v=68871a8bk&w=1146&h=600",
-      "publish_date": "2025/08/01",
-      "date_start": "12/24",
-      "date_end": "12/24",
-      "date_label": "12/24(四)",
-      "product_url": "https://www.books.com.tw/products/E050276325",
-      "daily_price": 99,
-      "daily_price_reg": 380,
-      "last_updated": "2026-12-24T09:45:33.379393+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050276325?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 3.8,
-          "count": 4,
-          "url": "https://moo.im/a/6etxBV",
-          "raw_url": "https://readmoo.com/book/210401758000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.16
-    },
     {
       "title": "膽大進化的強者之道：喬丹、柯比御用訓練師，從卓越到無敵的頂尖心智訓練課",
       "author": "提姆．葛洛佛 Tim S. Grover、莎里．溫克 Shari Wenk",
@@ -65,7 +16,7 @@
       "product_url": "https://www.books.com.tw/products/E050305418",
       "daily_price": 99,
       "daily_price_reg": 390,
-      "last_updated": "2026-12-24T09:45:33.379393+08:00",
+      "last_updated": "2026-12-28T09:45:45.657378+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -85,36 +36,36 @@
         },
         "goodreads": {
           "score": 3.95,
-          "count": 23411,
+          "count": 23422,
           "url": "https://www.goodreads.com/book/show/17354208",
-          "note": "title",
+          "note": "re-fetch",
           "amazon_url": "",
-          "confidence": 40,
+          "confidence": 90,
           "cross_validated": null
         },
         "amazon_com": {
           "score": 4.6,
-          "count": 13643,
+          "count": 13646,
           "url": "https://www.amazon.com/-/zh_TW/%E3%80%8ARelentless%EF%BC%9A-Good-Great-Unstoppable%E3%80%8B%E5%9C%96%E6%9B%B8-Grover/dp/1476714207/ref=sr_1_1"
         }
       },
       "avg_score": 4.2
     },
     {
-      "title": "鼻子通了，身體90%的問題也好了：從根源搞定鼻塞、打呼、疼痛、疲勞、失眠、失智！權威名醫教你最有效的護鼻實踐全書",
-      "author": "李相德、黃健祐",
-      "original_title": "코가 뚫리면 인생도 뚫린다 (Breathe through your nose, break through in your life)",
-      "original_author": null,
-      "isbn": "9786267683835",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/70/E050307080.jpg&v=693ae7dak&w=1146&h=600",
-      "publish_date": "2025/12/06",
-      "date_start": "12/26",
-      "date_end": "12/28",
-      "date_label": "12/26(六)-12/28(一)",
-      "product_url": "https://www.books.com.tw/products/E050307080",
-      "daily_price": 66,
-      "daily_price_reg": 450,
-      "last_updated": "2026-12-24T09:45:33.379393+08:00",
+      "title": "美食怪奇物語：令人捧腹又吃驚的飲食趣聞與真相",
+      "author": "麥特‧西格",
+      "original_title": "The Secret History of Food: Strange but True Stories About the Origins of Everything We Eat",
+      "original_author": "Matt Siegel",
+      "isbn": "9786267244098",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/44/E050154443.jpg&v=63feda68k&w=1146&h=600",
+      "publish_date": "2023/03/08",
+      "date_start": "1/1",
+      "date_end": "1/1",
+      "date_label": "1/1(五)",
+      "product_url": "https://www.books.com.tw/products/E050154443",
+      "daily_price": 99,
+      "daily_price_reg": 420,
+      "last_updated": "2026-12-28T09:45:45.657378+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -122,48 +73,48 @@
           "url": ""
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050307080?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050154443?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.0,
-          "count": 2,
-          "url": "https://moo.im/a/mnFGIM",
-          "raw_url": "https://readmoo.com/book/210436946000101"
+          "score": 4.7,
+          "count": 15,
+          "url": "https://moo.im/a/dkltwz",
+          "raw_url": "https://readmoo.com/book/210264611000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
+          "score": 3.61,
+          "count": 5202,
+          "url": "https://www.goodreads.com/book/show/56197437",
+          "note": "author",
+          "amazon_url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle",
+          "confidence": 70,
+          "cross_validated": true
         },
         "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
+          "score": 4.2,
+          "count": 382,
+          "url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.17
+      "avg_score": 4.06
     },
     {
-      "title": "你不該看到的金融真相：從華爾街神話到市場幻象，洞悉金錢背後的操控與陷阱",
-      "author": "喬許．布朗（Joshua Brown）",
-      "original_title": "You Weren’t Supposed To See That: Secrets Every Investor Should Know",
-      "original_author": "喬許．布朗（Joshua Brown）",
-      "isbn": "9786267549469",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/031/64/E050316428.jpg&v=698308d6k&w=1146&h=600",
-      "publish_date": "2026/02/06",
-      "date_start": "12/26",
-      "date_end": "12/28",
-      "date_label": "12/26(六)-12/28(一)",
-      "product_url": "https://www.books.com.tw/products/E050316428",
-      "daily_price": 66,
-      "daily_price_reg": 480,
-      "last_updated": "2026-12-24T09:45:33.379393+08:00",
+      "title": "鼠疫【全新名家譯本】（特別收錄哲學解析〈一部存在主義小說的後現代閱讀〉）",
+      "author": "卡繆",
+      "original_title": "La Peste",
+      "original_author": "Albert Camus",
+      "isbn": "9789864895410",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/011/37/E050113760.jpg&v=618cda2dk&w=1146&h=600",
+      "publish_date": "2021/11/08",
+      "date_start": "12/31",
+      "date_end": "12/31",
+      "date_label": "12/31(四)",
+      "product_url": "https://www.books.com.tw/products/E050113760",
+      "daily_price": 99,
+      "daily_price_reg": 380,
+      "last_updated": "2026-12-28T09:45:45.657378+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -171,48 +122,48 @@
           "url": ""
         },
         "books_com": {
-          "score": 4.0,
-          "count": 5,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050316428?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050113760?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 3.9,
-          "count": 15,
-          "url": "https://moo.im/a/0knCTW",
-          "raw_url": "https://readmoo.com/book/210452130000101"
+          "score": 4.6,
+          "count": 12,
+          "url": "https://moo.im/a/9cjmEQ",
+          "raw_url": "https://readmoo.com/book/210204991000101"
         },
         "goodreads": {
-          "score": 4.09,
-          "count": 565,
-          "url": "https://www.goodreads.com/book/show/203579220",
+          "score": 4.02,
+          "count": 341185,
+          "url": "https://www.goodreads.com/book/show/770754",
           "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B0HKKKGNQP/ref=x_gr_bb_kindle",
+          "amazon_url": "https://www.amazon.com/gp/product/B094BWZMQC/ref=x_gr_bb_kindle",
           "confidence": 55,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.5,
-          "count": 419,
-          "url": "https://www.amazon.com/gp/product/B0HKKKGNQP/ref=x_gr_bb_kindle"
+          "score": 4.3,
+          "count": 2661,
+          "url": "https://www.amazon.com/gp/product/B094BWZMQC/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.17
+      "avg_score": 4.16
     },
     {
-      "title": "IELTS 雅思閱讀 情境學習法：漸進理解 10 大情境、 圖表題",
-      "author": "賴世雄、Andrew Betsis、Lawrence Mamas",
-      "original_title": "",
+      "title": "那些心煩意亂只是小事一樁",
+      "author": "李玉仙",
+      "original_title": "즐거운 어른",
       "original_author": null,
-      "isbn": "9786267225004",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/53/E050305355.jpg&v=692f9ca0k&w=1146&h=600",
-      "publish_date": "2025/12/10",
-      "date_start": "12/25",
-      "date_end": "12/25",
-      "date_label": "12/25(五)",
-      "product_url": "https://www.books.com.tw/products/E050305355",
+      "isbn": "9786267721469",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/029/90/E050299082.jpg&v=6901d3b2k&w=1146&h=600",
+      "publish_date": "2025/11/03",
+      "date_start": "12/30",
+      "date_end": "12/30",
+      "date_label": "12/30(三)",
+      "product_url": "https://www.books.com.tw/products/E050299082",
       "daily_price": 99,
-      "daily_price_reg": 599,
-      "last_updated": "2026-12-24T09:51:05.027512+08:00",
+      "daily_price_reg": 399,
+      "last_updated": "2026-12-28T09:45:45.657378+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -220,23 +171,23 @@
           "url": ""
         },
         "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305355?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050299082?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/17ACEL",
-          "raw_url": "https://readmoo.com/book/210447542000101"
+          "score": 3.5,
+          "count": 2,
+          "url": "https://moo.im/a/mwBKWZ",
+          "raw_url": "https://readmoo.com/book/210425878000101"
         },
         "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
+          "score": 3.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/show/243865253",
+          "note": "zh-title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0G1YFXJ75/ref=x_gr_bb_kindle",
+          "confidence": 30,
           "cross_validated": null
         },
         "amazon_com": {
@@ -245,7 +196,56 @@
           "url": ""
         }
       },
-      "avg_score": null
+      "avg_score": 4.16
+    },
+    {
+      "title": "童話的魅力：我們為什麼愛上童話？從〈小紅帽〉到〈美女與野獸〉，第一本以精神分析探索童話的經典研究",
+      "author": "布魯諾．貝特罕",
+      "original_title": "The Uses of Enchantment: The Meaning and Importance of Fairy Tales",
+      "original_author": "Bruno Bettelheim",
+      "isbn": "9786264090278",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/024/27/E050242799.jpg&v=67468ba4k&w=1146&h=600",
+      "publish_date": "2024/11/25",
+      "date_start": "12/29",
+      "date_end": "12/29",
+      "date_label": "12/29(二)",
+      "product_url": "https://www.books.com.tw/products/E050242799",
+      "daily_price": 99,
+      "daily_price_reg": 580,
+      "last_updated": "2026-12-28T09:45:45.657378+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050242799?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.0,
+          "count": 5,
+          "url": "https://moo.im/a/6bCSVZ",
+          "raw_url": "https://readmoo.com/book/210358898000101"
+        },
+        "goodreads": {
+          "score": 3.82,
+          "count": 6497,
+          "url": "https://www.goodreads.com/book/show/444388",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B004FGMPHG/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 569,
+          "url": "https://www.amazon.com/gp/product/B004FGMPHG/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.15
     }
   ]
 }
