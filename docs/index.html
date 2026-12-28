@@ -502,10 +502,15 @@ function fmtPubDate(s) {
   return m ? m[1] + '年' + parseInt(m[2]) + '月' : s;
 }
 
+function salePrice(book) {
+  const m = String(book.sale_price || '').match(/[\d,]+/);
+  return m ? parseInt(m[0].replace(",","")) : 99;
+}
+
 function saving(book) {
   if (!book.kobo_price) return 0;
   const m = book.kobo_price.match(/[\d,]+/);
-  return m ? parseInt(m[0].replace(",","")) - 99 : 0;
+  return m ? parseInt(m[0].replace(",","")) - salePrice(book) : 0;
 }
 
 function scClass(s) {
@@ -663,7 +668,7 @@ async function shareBook(btn) {
     `📚《${d.title}》`,
     d.author ? `✍️ ${d.author}` : '',
     d.score !== 'null' ? `⭐ 綜合評分 ${d.score}` : '',
-    d.price ? `💰 Kobo 特價 NT$99（原價 ${d.price}）` : '💰 Kobo 特價 NT$99',
+    d.price && d.price !== `NT$${d.sale}` ? `💰 Kobo 特價 NT$${d.sale}（原價 ${d.price}）` : `💰 Kobo 特價 NT$${d.sale}`,
     d.url ? `🔗 ${d.url}` : '',
   ].filter(Boolean).join('\n');
 
@@ -875,8 +880,8 @@ function render() {
 
     // 購買列：價格左、按鈕右
     const priceInfo = `<div class="price-info">
-      <span class="price-sale">NT$99</span>
-      ${book.kobo_price ? `<span class="price-original">${book.kobo_price}</span>` : ""}
+      <span class="price-sale">NT$${salePrice(book)}</span>
+      ${book.kobo_price && sv > 0 ? `<span class="price-original">${book.kobo_price}</span>` : ""}
       ${sv > 0 ? `<span class="price-saving">省NT$${sv}</span>` : ""}
     </div>`;
     const buyBtn = book.kobo_url
@@ -893,13 +898,14 @@ function render() {
         ${cart555Active(_siteCfg) ? `<button class="mark-btn m-cart${cart555Has(book.isbn)?' active':''}" onclick="toggleCart555(this)"
           data-isbn="${esc(book.isbn||'')}"
           data-title="${esc(book.title)}"
-          data-price="99"
+          data-price="${salePrice(book)}"
           data-url="${esc(book.kobo_url||'')}">🧮 ${cart555Has(book.isbn)?'已加入':'湊555'}</button>` : ''}
         <button class="mark-btn m-share" onclick="shareBook(this)"
           data-title="${esc(book.title)}"
           data-author="${esc(book.author||'')}"
           data-score="${avg ? avg.toFixed(2) : 'null'}"
           data-price="${esc(book.kobo_price||'')}"
+          data-sale="${salePrice(book)}"
           data-url="${esc(rakutenDeepLink(book.kobo_url, week99Iso(book))||'')}">📤 分享</button>
         <span class="score-badge ${cls}"${avg && avgCount < 30 ? ` title="評分人數較少（${avgCount}人），僅供參考"` : ''}>${avg ? avg.toFixed(2) : "—"}${avg && avgCount < 30 ? '<span style="font-size:.75em;opacity:.75"> ⚠</span>' : ''}</span>
       </div>`;

@@ -6,7 +6,7 @@
   "sale_start": "2026-12-24",
   "sale_end": "2026-12-30",
   "on_sale": true,
-  "updated_at": "2026-12-24T09:58:32.856360+08:00",
+  "updated_at": "2026-12-29T02:50:06.627986+08:00",
   "books": [
     {
       "title": "隱性偏見: 為什麼我們無法平等看待每個人? 打破慣性思維的認知陷阱。世界經濟論壇年度最佳書籍!",
@@ -377,6 +377,59 @@
         }
       },
       "avg_score": 3.94
+    },
+    {
+      "title": "【魔戒全集（全新修訂版）】（共三冊）：魔戒同盟、雙塔殊途、王者歸來",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/gQxVlHiKkDavMbZ-TxktOw",
+      "original_title": "The Lord of the Rings",
+      "kobo_price": "NT$149",
+      "language": "Chinese (Traditional)",
+      "isbn": "9786267800959",
+      "publish_date": "2026年12月29日",
+      "publisher": "大雁文化事業股份有限公司",
+      "description": "統御餘眾，魔戒至尊\n托爾金開創現代奇幻想像的傳奇原典，全新修訂譯本\n英國文學家托爾金筆下的《魔戒》，是由歷史、神話與奇異種族交織而成的奇幻世界。從精靈、矮人、巫師到霍比特人，從幽深森林到黑暗魔域，處處充滿奇遇。",
+      "original_author": "J. R. R. Tolkien",
+      "author": "J. R. R. 托爾金",
+      "sale_price": "NT$149",
+      "date": "12/29",
+      "sale_start": "2026-12-24",
+      "sale_end": "2026-12-30",
+      "on_sale": true,
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/gQxVlHiKkDavMbZ-TxktOw"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050368083?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/138ESZ",
+          "raw_url": "https://readmoo.com/book/210518571000101"
+        },
+        "goodreads": {
+          "score": 4.41,
+          "count": 3267301,
+          "url": "https://www.goodreads.com/book/show/61215351",
+          "note": "title+author",
+          "amazon_url": "",
+          "confidence": 75,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.9,
+          "count": 14812,
+          "url": "https://www.amazon.com/-/zh_TW/J-R-R-Tolkien-ebook/dp/B007978OY6/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.38,
+      "last_updated": "2026-12-29T02:50:06.627986+08:00",
+      "cover_url": "covers/gQxVlHiKkDavMbZ-TxktOw.jpg"
     },
     {
       "title": "別擔心，世界總會擁抱你：紐約「孤獨大使」的100個接納自我、與人連結的提案",
