@@ -1,44 +1,493 @@
 {
-  "source_url": "https://www.kobo.com/zh/blog/weekly-8585-2026-w52",
-  "updated_at": "2026-12-21T10:00:10.854898+08:00",
+  "source_url": "https://www.kobo.com/zh/blog/weekly-8585-2026-w53",
+  "updated_at": "2026-12-28T09:57:59.737784+08:00",
   "books": [
     {
-      "title": "當DEI走向極端，政治正確如何改變世界：22位傑出學者聯手，為了真正的科學而戰！",
-      "author": "勞倫斯．克勞斯",
-      "original_title": "The War on Science: Renowned Scientists and Scholars Speak Out About Current Threats to Free Speech, Open Inquiry, and the Scientific Process",
-      "original_author": "Lawrence M. Krauss",
-      "isbn": "9786267891520",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/dei-22?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=3&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$473",
-      "cover_url": "covers/dei-22.jpg",
-      "sale_price": "NT$402",
-      "price_source": "kobo",
+      "title": "最小單位工作拆解法：教你停止無效忙碌、重新規劃工作的實戰法則",
+      "author": "張明、康偉華、史偉棟",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786264206068",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/_DkmAcEjCTW9_W8y1isUSw?sId=14e8a074-1d51-4f1c-a128-bcb7aead0f7a&ssId=DAqprpwxxIwOJ-IPDNc9u&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$287",
+      "cover_url": "covers/_DkmAcEjCTW9_W8y1isUSw.jpg",
+      "sale_price": "NT$244",
+      "price_source": "readmoo_orig",
       "sale_end": "",
-      "description": "當「多元、平等、共融」（DEI）崇高口號，逐漸變成不容質疑的教條。不看風向，挑戰進步教條，滿滿政治不正確！本書立場鮮明、火氣不小，你大概不會同意其中每一個結論，不過讀完之後，你將很難再把「學術自由」視為理所當然。",
-      "publish_date": "2026年10月1日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
+      "description": "將複雜任務拆解成最小單位，降低阻力、建立流程、有序完成！每次只需專注處理一項，完成後便能掌握目前進度。從今天開始，別再望著龐大的目標傷腦筋，找出現在就能完成的那件事，真正做到「做得更少，效益更好」！",
+      "publish_date": "2026年12月15日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
       "ratings": {
         "kobo": {
-          "score": 1.0,
-          "count": 1,
-          "url": "https://www.kobo.com/tw/zh/ebook/dei-22?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=3&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/_DkmAcEjCTW9_W8y1isUSw?sId=14e8a074-1d51-4f1c-a128-bcb7aead0f7a&ssId=DAqprpwxxIwOJ-IPDNc9u&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
         },
         "books_com": {
-          "score": 3.0,
-          "count": 5,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050357700?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050368195?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.0,
-          "count": 4,
-          "url": "https://moo.im/a/0epFOQ",
-          "raw_url": "https://readmoo.com/book/210502153000101"
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/5ejlGN",
+          "raw_url": "https://readmoo.com/book/210516984000101"
         },
         "goodreads": {
-          "score": 3.22,
-          "count": 144,
-          "url": "https://www.goodreads.com/book/show/227828306",
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": null
+    },
+    {
+      "title": "性格大解析：全球熱銷突破 150 萬冊的經典性格心理學！從理解自己到讀懂他人的關係指南",
+      "author": "",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786264430944",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/RxjQ-MSOoDOna5VApLif6Q?sId=b1673698-72c9-44ac-882a-f9891e6fe8e1&ssId=q2pGaiSuKzXOcnTFxP7b7&cPos=3&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$255",
+      "cover_url": "covers/RxjQ-MSOoDOna5VApLif6Q.jpg",
+      "sale_price": "",
+      "price_source": "kobo",
+      "sale_end": "",
+      "description": "看懂自己的原生天賦，化解所有人際相處的摩擦與內耗！當我們明白自己為何會有某些反應時，內在的糾結才會解開；當你引導出自己最好的一面，身旁的人也會隨之變得更加美好。讀懂自己，也溫柔擁抱那些讓你如此耀眼的獨特之處！",
+      "publish_date": "2026年12月10日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/RxjQ-MSOoDOna5VApLif6Q?sId=b1673698-72c9-44ac-882a-f9891e6fe8e1&ssId=q2pGaiSuKzXOcnTFxP7b7&cPos=3&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367926?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": null
+    },
+    {
+      "title": "為什麼月底總是沒錢？：從訂閱、外送到縮水的洋芋片，識破日常生活中的24個消費陷阱，看懂你的錢為什麼一點一點消失",
+      "author": "克里斯．寇勒",
+      "original_title": "How They Get You: Sneaky Everyday Economics and Smart Ways to Hold on to Your Money",
+      "original_author": "Chris Kohler",
+      "isbn": "9786264602303",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/5LK9VN2XzDCDfAsE0IRs-Q?sId=2a1d8742-72db-4dfb-8cb8-5ba26e2a8462&ssId=EiTUTUqXHOl5n68pNIdlc&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$340",
+      "cover_url": "covers/5LK9VN2XzDCDfAsE0IRs-Q.jpg",
+      "sale_price": "NT$289",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "明明已經精打細算，卻還是經常「月光」？從訂閱制到超市定價背後的心理機制，作者透過擔任財經記者多年來的第一線觀察，於本書揭露了24個隱藏在你我周遭的消費陷阱，帶你看清這些機制是如何成為有效的吸金工具。",
+      "publish_date": "2026年11月24日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/5LK9VN2XzDCDfAsE0IRs-Q?sId=2a1d8742-72db-4dfb-8cb8-5ba26e2a8462&ssId=EiTUTUqXHOl5n68pNIdlc&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050366716?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/9cgxKS",
+          "raw_url": "https://readmoo.com/book/210514432000101"
+        },
+        "goodreads": {
+          "score": 4.16,
+          "count": 2503,
+          "url": "https://www.goodreads.com/book/show/239712745",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0FNNGFD8Q/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 694,
+          "url": "https://www.amazon.com/gp/product/B0FNNGFD8Q/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.26
+    },
+    {
+      "title": "想睡好覺，早上比晚上更重要：拋開數字與追蹤工具，從晨起習慣漸進調整，建立不必完美的睡眠規律與韌性，人人都是好睡人！",
+      "author": "史黛芬妮．羅米薛斯基",
+      "original_title": "Think Less, Sleep More: From Panic & Perfectionism to Stress-Free Sleep",
+      "original_author": "Stephanie Romiszewski",
+      "isbn": "9786263158528",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/gFeXNsBisj2S6vdqT9T5wg?sId=8ba6340c-f64e-4cd8-b1c1-0c7e3517e464&ssId=FDSZkKpb62n-Wq6r2MZZX&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$279",
+      "cover_url": "covers/gFeXNsBisj2S6vdqT9T5wg.jpg",
+      "sale_price": "NT$237",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "睡眠從來就不是努力才能夠得到。20年來研究睡眠醫學的作者希望本書能帶讀者重新劃對重點，也提供一種較平衡的新做法，讓睡眠自然成為我們的盟友，而非敵人。睡不好，出問題的並非睡眠，其實是我們面對睡眠的方式。",
+      "publish_date": "2026年12月3日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/gFeXNsBisj2S6vdqT9T5wg?sId=8ba6340c-f64e-4cd8-b1c1-0c7e3517e464&ssId=FDSZkKpb62n-Wq6r2MZZX&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367675?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/24kGKR",
+          "raw_url": "https://readmoo.com/book/210515956000101"
+        },
+        "goodreads": {
+          "score": 3.97,
+          "count": 319,
+          "url": "https://www.goodreads.com/book/show/240019993",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0FLYQJMSQ/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.4,
+          "count": 127,
+          "url": "https://www.amazon.com/gp/product/B0FLYQJMSQ/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "覺知你已死亡：寫給正在經歷無常的你，走過中陰，即是自由",
+      "author": "安．塔希．史雷特",
+      "original_title": "Traveling in Bardo: The Art of Living in an Impermanent World",
+      "original_author": "Ann Tashi Slater",
+      "isbn": "9786264661218",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/X_BTOtFoLzCfRWIBA9asWg?sId=67111834-f6b2-4572-bb2c-eff98eddac80&ssId=7PVS4vRhACKyZYRxSutga&cPos=1&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$405",
+      "cover_url": "covers/X_BTOtFoLzCfRWIBA9asWg.jpg",
+      "sale_price": "NT$344",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "人生的每一次轉變，都是一場微小死亡。藏裔後人橫跨三代貫穿東西方的生死離散書寫。作者經歷了外祖母藏傳葬禮的種種儀式，都將「放下」化為可觸可感之事，幫助我們與外祖母完成一件看似不可能的功課：接受死亡的事實。",
+      "publish_date": "2026年11月27日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/X_BTOtFoLzCfRWIBA9asWg?sId=67111834-f6b2-4572-bb2c-eff98eddac80&ssId=7PVS4vRhACKyZYRxSutga&cPos=1&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365845?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 5.0,
+          "count": 3,
+          "url": "https://moo.im/a/56yCHR",
+          "raw_url": "https://readmoo.com/book/210513595000101"
+        },
+        "goodreads": {
+          "score": 4.13,
+          "count": 109,
+          "url": "https://www.goodreads.com/book/show/223296113",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0DSVDMF2V/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.8,
+          "count": 71,
+          "url": "https://www.amazon.com/gp/product/B0DSVDMF2V/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.22
+    },
+    {
+      "title": "寵物與牠們的人類：從荒野夥伴到家庭成員，翻轉人寵關係的萬年共生史",
+      "author": "查爾斯．佛斯特",
+      "original_title": "Pets and Their People",
+      "original_author": "Charles Foster",
+      "isbn": "9786264702331",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/usekmX8QpDuF_tBJ73BFWQ?sId=d80c6b6f-79a8-4ff3-9269-c5434503c139&ssId=nieD4mS1BJEMSmpe_Cc8t&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$450",
+      "cover_url": "covers/usekmX8QpDuF_tBJ73BFWQ.jpg",
+      "sale_price": "NT$383",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "我們以為自己馴化了寵物，沒想到寵物也馴化了我們。一部揭露人類與寵物萬年共生關係的文明演化史。從童年成長、家庭生活、到生死哀悼，佛斯特結合歷史、動物行為與演化心理學，帶領讀者重新理解寵物在人類文明中扮演的角色。",
+      "publish_date": "2026年11月30日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/usekmX8QpDuF_tBJ73BFWQ?sId=d80c6b6f-79a8-4ff3-9269-c5434503c139&ssId=nieD4mS1BJEMSmpe_Cc8t&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050365680?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/4aijkT",
+          "raw_url": "https://readmoo.com/book/210513579000101"
+        },
+        "goodreads": {
+          "score": 3.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/show/228223030",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/1851246460/ref=x_gr_bb_amazon",
+          "confidence": 60,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.amazon.com/gp/product/1851246460/ref=x_gr_bb_amazon"
+        }
+      },
+      "avg_score": 4.16
+    },
+    {
+      "title": "向上流動：重塑慣習，打破出身與資源限制的行動策略",
+      "author": "朵莉絲．馬爾汀",
+      "original_title": "Hier geht's hoch: 21 Strategien für den Aufstieg, egal wo Sie stehen",
+      "original_author": "Doris Märtin",
+      "isbn": "9789861345857",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/uo_XwAcdez6vOUo6gSd-AQ?utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$329",
+      "cover_url": "covers/uo_XwAcdez6vOUo6gSd-AQ.jpg",
+      "sale_price": "NT$280",
+      "price_source": "kobo",
+      "sale_end": "",
+      "description": "專為翻身打造，21個改寫個人命運的行動解答！無論你是希望憑藉自身實力躍升的「第一代翻身者」；或是剛翻身，想克服不適應，甚至為下一代鋪路，創造更多可能，本書都會成為一份理解頂層社會行為邏輯、重新設計人生路徑的導航圖。",
+      "publish_date": "2026年10月1日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/uo_XwAcdez6vOUo6gSd-AQ?utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": 4.5,
+          "count": 7,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050357543?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 13,
+          "url": "https://moo.im/a/ftJQWZ",
+          "raw_url": "https://readmoo.com/book/210502763000101"
+        },
+        "goodreads": {
+          "score": 4.0,
+          "count": 8,
+          "url": "https://www.goodreads.com/book/show/121849102",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0BK3W5V1N/ref=x_gr_bb_amazon",
+          "confidence": 80,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.6,
+          "count": 3,
+          "url": "https://www.amazon.com/gp/product/B0BK3W5V1N/ref=x_gr_bb_amazon"
+        }
+      },
+      "avg_score": 4.14
+    },
+    {
+      "title": "郵局",
+      "author": "查爾斯．布考斯基",
+      "original_title": "Post Office",
+      "original_author": "Charles Bukowski",
+      "isbn": "9786267649336",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/mV1UyGPREDWI0L47kU7W8g?sId=c45b667b-0b30-4b8b-a8a5-81b81bd4a849&ssId=im4Hsxw6ShE9QZgdKyA5_&cPos=1&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$294",
+      "cover_url": "covers/mV1UyGPREDWI0L47kU7W8g.jpg",
+      "sale_price": "NT$250",
+      "price_source": "kobo",
+      "sale_end": "",
+      "description": "傳奇「髒老頭」布考斯基一舉成名首部小說，僅花費三週即寫成的荒誕爆笑半自傳故事，獻給所有被爛工作逼入絕境、對這個爛世界放聲大笑的靈魂。荒誕的人生從不讓亨利過上悠哉日子，待他步入中年，才發現他已在美國郵政局裡消磨了十餘年人生⋯⋯",
+      "publish_date": "2026年10月7日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": 4.9,
+          "count": 7,
+          "url": "https://www.kobo.com/tw/zh/ebook/mV1UyGPREDWI0L47kU7W8g?sId=c45b667b-0b30-4b8b-a8a5-81b81bd4a849&ssId=im4Hsxw6ShE9QZgdKyA5_&cPos=1&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 3,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/0011065383?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.2,
+          "count": 45,
+          "url": "https://moo.im/a/ruvFVZ",
+          "raw_url": "https://readmoo.com/book/210504535000101"
+        },
+        "goodreads": {
+          "score": 3.92,
+          "count": 145576,
+          "url": "https://www.goodreads.com/book/show/40409718",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B000SEGDNG/ref=x_gr_bb_kindle",
+          "confidence": 90,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.3,
+          "count": 7937,
+          "url": "https://www.amazon.com/gp/product/B000SEGDNG/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.14
+    },
+    {
+      "title": "我們的夜",
+      "author": "瑪里亞娜．安立奎茲",
+      "original_title": "Our Share of Night / Nuestra parte de noche",
+      "original_author": null,
+      "isbn": "9786263149403",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/AuVKAx4IaDC2vnAwTSgbCg?sId=e68e8353-cb4a-42f4-9129-bdd4fc07d608&ssId=_N2L4m5wvCf2ExEoUz48H&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$720",
+      "cover_url": "covers/AuVKAx4IaDC2vnAwTSgbCg.jpg",
+      "sale_price": "NT$612",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "從倫敦到布宜諾斯艾利斯，從童年到成年，《我們的夜》將超自然恐懼與政治創傷、家族詛咒、親情救贖緊密相扣，呈現命運、權力與愛的矛盾掙扎：有人選擇服從，有人選擇抵抗，而愛成為最終的試煉。",
+      "publish_date": "2026年12月16日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/AuVKAx4IaDC2vnAwTSgbCg?sId=e68e8353-cb4a-42f4-9129-bdd4fc07d608&ssId=_N2L4m5wvCf2ExEoUz48H&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367957?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/dBCHTY",
+          "raw_url": "https://readmoo.com/book/210516548000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.2,
+          "count": 2244,
+          "url": "https://www.amazon.com/-/zh_TW/Our-Share-Night-Mariana-Enriquez/dp/0451495152/ref=sr_1_2"
+        }
+      },
+      "avg_score": 4.17
+    },
+    {
+      "title": "冰與火之北歐神話",
+      "author": "卡洛琳．拉靈頓",
+      "original_title": "The Norse Myths: A Guide to the Gods and Heroes",
+      "original_author": "Carolyne Larrington",
+      "isbn": "9786267966662",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/4YmTEW3UQz6tfsEWM-1DOQ?sId=82c301dd-c610-465e-84e8-74b60397a074&ssId=3Vvs9tewTOkEpfC_SC8pT&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228",
+      "kobo_price": "NT$336",
+      "cover_url": "covers/4YmTEW3UQz6tfsEWM-1DOQ.jpg",
+      "sale_price": "NT$286",
+      "price_source": "readmoo_orig",
+      "sale_end": "",
+      "description": "深入淺出帶你進入超人氣文學、影視作品《冰與火之歌：權力遊戲》《雷神索爾》壯闊史詩故事的發想起源。來自遙遠北國諸神、巨人、矮人與精靈的各種傳奇故事。傳頌千年的經典神話，關於世界起源、諸神征戰糾紛與愛恨情仇的故事。",
+      "publish_date": "2026年12月9日",
+      "last_updated": "2026-12-28T09:57:59.737784+08:00",
+      "listed_at": "2026-12-28",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/4YmTEW3UQz6tfsEWM-1DOQ?sId=82c301dd-c610-465e-84e8-74b60397a074&ssId=3Vvs9tewTOkEpfC_SC8pT&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261228"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367944?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/dfjANT",
+          "raw_url": "https://readmoo.com/book/210516520000101"
+        },
+        "goodreads": {
+          "score": 3.7,
+          "count": 1567,
+          "url": "https://www.goodreads.com/book/show/30341536",
           "note": "title+author",
           "amazon_url": "",
           "confidence": 75,
@@ -46,460 +495,11 @@
         },
         "amazon_com": {
           "score": 4.6,
-          "count": 146,
-          "url": "https://www.amazon.com/-/zh_TW/Lawrence-M-Krauss-ebook/dp/B0F8C3CKWM/ref=sr_1_1"
+          "count": 270,
+          "url": "https://www.amazon.com/-/zh_TW/Carolyne-Larrington-ebook/dp/B01N2UUM1F/ref=sr_1_1"
         }
       },
-      "avg_score": 4.01
-    },
-    {
-      "title": "免疫力的真相：為什麼你愈來愈容易生病？免疫權威帶你破解迷思，從此少生病、病得輕、好得快",
-      "author": "丹尼爾‧戴維斯",
-      "original_title": "Self Defence: A Myth-Busting Guide to Immune Health",
-      "original_author": "Daniel M. Davis",
-      "isbn": "9786267916582",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/IkZ0mjlwSTW32MwzUJmKdg?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=4&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$360",
-      "cover_url": "covers/IkZ0mjlwSTW32MwzUJmKdg.jpg",
-      "sale_price": "NT$306",
-      "price_source": "readmoo_orig",
-      "sale_end": "",
-      "description": "為什麼熬夜加班會「過勞肥」？從壓力胖到憂鬱症，從慢性發炎到癌症，根源都在同一系統上！英國皇家學會科學圖書獎、生物學會圖書獎作者最新力作，帶你將自身健康納入人生計畫，用新科學精準調控免疫力。",
-      "publish_date": "2026年11月4日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/IkZ0mjlwSTW32MwzUJmKdg?sId=38b5e544-628d-4cc1-af73-dfeea0830d81&ssId=6fcIAF52Zy9RwjR4r_ZQ_&cPos=4&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 3,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050362713?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.7,
-          "count": 6,
-          "url": "https://moo.im/a/0oFLNR",
-          "raw_url": "https://readmoo.com/book/210510436000101"
-        },
-        "goodreads": {
-          "score": 3.84,
-          "count": 11,
-          "url": "https://www.goodreads.com/book/show/238192956",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/1847927564/ref=x_gr_bb_amazon",
-          "confidence": 80,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 29,
-          "url": "https://www.amazon.com/gp/product/1847927564/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.15
-    },
-    {
-      "title": "蒼蠅法則：如何用最簡單的機制，改變最頑固的行為？",
-      "author": "伊娃．凡登布魯克、提姆．登海爾",
-      "original_title": "De bromvliegmethode: Gedragsverandering in 7 eenvoudige stappen",
-      "original_author": "Eva van den Broek; Tim den Heijer",
-      "isbn": "9786267859827",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/IimMN5T13TyYGS5VhpTqeA?sId=fb2f898e-8937-4207-849c-87cfc0ee3d57&ssId=aqOls9T6Q3eDHk0mzpXZu&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$360",
-      "cover_url": "covers/IimMN5T13TyYGS5VhpTqeA.jpg",
-      "sale_price": "NT$306",
-      "price_source": "readmoo_orig",
-      "sale_end": "",
-      "description": "人的行為其實不難改變，只是從來沒有人用對方法？想改變一個人，是需要聰明的機制！在本書中，你將深入了解基於行為科學和心理學精心設計的「行為改變七步驟」，幫助你有效拆解行為阻力，順利解決複雜難題。",
-      "publish_date": "2026年12月7日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/IimMN5T13TyYGS5VhpTqeA?sId=fb2f898e-8937-4207-849c-87cfc0ee3d57&ssId=aqOls9T6Q3eDHk0mzpXZu&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367125?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/bnqtvI",
-          "raw_url": "https://readmoo.com/book/210514497000101"
-        },
-        "goodreads": {
-          "score": 3.78,
-          "count": 9,
-          "url": "https://www.goodreads.com/book/show/212238495",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/9000384990/ref=x_gr_bb_amazon",
-          "confidence": 65,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.2
-    },
-    {
-      "title": "依戀傷痕：亞裔美國人的情感動員與認同",
-      "author": "劉文",
-      "original_title": "Feeling Asian American: Racial Flexibility Between Assimilation and Oppression",
-      "original_author": null,
-      "isbn": "9786267784761",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/xU0yV4KnhDu4rf2m8ivbsw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=10&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$400",
-      "cover_url": "covers/xU0yV4KnhDu4rf2m8ivbsw.jpg",
-      "sale_price": "NT$340",
-      "price_source": "kobo",
-      "sale_end": "",
-      "description": "為什麼「亞裔」總是在被需要時被看見，卻又在關鍵時刻被視為局外人？亞裔認同不只是族裔標籤，更是一場在傷痕中定位自我的情感動員。中央研究院民族學研究所副研究員劉文，重新解構亞裔美國人的身分認同，揭開種族彈性的流動與張力！",
-      "publish_date": "2026年5月6日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/xU0yV4KnhDu4rf2m8ivbsw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=10&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050330998?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/hqxDLS",
-          "raw_url": "https://readmoo.com/book/210470077000101"
-        },
-        "goodreads": {
-          "score": 4.33,
-          "count": 3,
-          "url": "https://www.goodreads.com/book/show/210542429",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B0CZHQ78P4/ref=x_gr_bb_kindle",
-          "confidence": 10,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.amazon.com/-/zh_TW/Feeling-Asian-American-Flexibility-Assimilation/dp/0252087909/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.21
-    },
-    {
-      "title": "AI分散式領導：釋放每個人的內在CEO，賦能、橫向、自主、即知即行",
-      "author": "傑里米．布萊恩",
-      "original_title": "Unleash the Inner CEO: Make distributed leadership a reality",
-      "original_author": "Jeremy Blain",
-      "isbn": "9789864932375",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/ai-ceo?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=8&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$420",
-      "cover_url": "covers/ai-ceo.jpg",
-      "sale_price": "NT$357",
-      "price_source": "kobo",
-      "sale_end": "",
-      "description": "無層級領導革命來了！一本最具前瞻性與顛覆性的實施手冊。AI能力躍進、工作模式多樣化、人才流動加劇⋯⋯傳統的金字塔式管理，再也無法應對快速變化的局勢，重新定義職場領導力，讓員工不再聽命行事，能夠主動出擊！",
-      "publish_date": "2026年3月23日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/ai-ceo?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=8&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050324314?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/noqwRT",
-          "raw_url": "https://readmoo.com/book/210459678000101"
-        },
-        "goodreads": {
-          "score": 4.37,
-          "count": 41,
-          "url": "https://www.goodreads.com/book/show/209486825",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0CX2JRBMD/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 72,
-          "url": "https://www.amazon.com/gp/product/B0CX2JRBMD/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.24
-    },
-    {
-      "title": "健康社交說明書：人際連結的藝術與科學，哈佛社會學家用「5-3-1法則」打開人生快樂關鍵【鸚鵡螺圖書獎金獎】",
-      "author": "卡斯利・基蘭",
-      "original_title": "The art and science of connection : why social health is the missing key to living longer, healthier, and happier",
-      "original_author": "Kasley Killam",
-      "isbn": "9786267846261",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/XzFIxYXRLjCCZTh6skRocA?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=6&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$338",
-      "cover_url": "covers/XzFIxYXRLjCCZTh6skRocA.jpg",
-      "sale_price": "NT$287",
-      "price_source": "kobo",
-      "sale_end": "",
-      "description": "維持身心平衡的關鍵有3個支柱：身體上的健康、心理上的健康及社交上的健康。作者用數據、故事以及行動，以淺顯易懂的方式，揭示社交健康的重要性；無論你年紀多大，身處哪個時代，社交在你的生活及人生每個階段都關係著你的健康！",
-      "publish_date": "2026年7月16日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/XzFIxYXRLjCCZTh6skRocA?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=6&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": 4.5,
-          "count": 5,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050349611?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.7,
-          "count": 3,
-          "url": "https://moo.im/a/norRVW",
-          "raw_url": "https://readmoo.com/book/210487919000101"
-        },
-        "goodreads": {
-          "score": 3.85,
-          "count": 716,
-          "url": "https://www.goodreads.com/book/show/198530975",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0CH8H465F/ref=x_gr_bb_kindle",
-          "confidence": 90,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 131,
-          "url": "https://www.amazon.com/gp/product/B0CH8H465F/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.11
-    },
-    {
-      "title": "黃金：從宇宙誕生到金融市場，統治世界的黃金傳奇",
-      "author": "安格斯．康斯丹",
-      "original_title": "Gold：The Metal That Rules the World",
-      "original_author": "Angus Konstam",
-      "isbn": "9786267966433",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/DhR4Q5n7kjuoEn3tmt1nfw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=2&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$524",
-      "cover_url": "covers/DhR4Q5n7kjuoEn3tmt1nfw.jpg",
-      "sale_price": "",
-      "price_source": "kobo",
-      "sale_end": "",
-      "description": "人類文明史就是一部追逐黃金的故事。金光照耀之處，便是權力版圖重繪之時。從宇宙誕生，到波譎雲湧的現代金融，黃金如何深刻影響我們的世界？這不僅是一部關於黃金的歷史，更是一段關於文明、信仰、權力與人類欲望的故事。",
-      "publish_date": "2026年12月1日",
-      "last_updated": "2026-12-21T10:18:45.295248+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/DhR4Q5n7kjuoEn3tmt1nfw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=2&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": 4.0,
-          "count": 4,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367064?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "goodreads": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.goodreads.com/book/show/224993698",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/1398857920/ref=x_gr_bb_amazon",
-          "confidence": 10,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.2
-    },
-    {
-      "title": "鼓動【燎原星火版】：《絕叫",
-      "author": "葉真中顯",
-      "original_title": "鼓動",
-      "original_author": null,
-      "isbn": "9789573344940",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/T9MGIIa9_Ta3hD8mudZAxA?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=7&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$335",
-      "cover_url": "covers/T9MGIIa9_Ta3hD8mudZAxA.jpg",
-      "sale_price": "NT$285",
-      "price_source": "readmoo_orig",
-      "sale_end": "",
-      "description": "奧貫綾乃重返案發現場！《絕叫》之後醞釀十年的系列新作《鼓動》！為什麼大家要浪費力氣叫我去死呢？明明我才是那個最想殺死自己的人。光譜兩端的兇手與刑警，對生命最尖銳的質問，令人熱淚盈眶的社會派推理小說！",
-      "publish_date": "2026年10月27日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://www.kobo.com/tw/zh/ebook/T9MGIIa9_Ta3hD8mudZAxA?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=7&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": 5.0,
-          "count": 46,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050362094?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.6,
-          "count": 85,
-          "url": "https://moo.im/a/08hquA",
-          "raw_url": "https://readmoo.com/book/210506763000101"
-        },
-        "goodreads": {
-          "score": 3.77,
-          "count": 13,
-          "url": "https://www.goodreads.com/book/show/262337784",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/9573344955/ref=x_gr_bb_amazon",
-          "confidence": 65,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 118,
-          "url": "https://www.amazon.co.jp/-/zh/dp/433411167X/ref=sr_1_2"
-        }
-      },
-      "avg_score": 4.27
-    },
-    {
-      "title": "愛瑪【《女孩之城",
-      "author": "伊莉莎白．吉兒伯特",
-      "original_title": "The Signature of All Things",
-      "original_author": "Elizabeth Gilbert",
-      "isbn": "9786267952269",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/54JD_36RKjiKANgalnxDAw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=9&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221",
-      "kobo_price": "NT$392",
-      "cover_url": "covers/54JD_36RKjiKANgalnxDAw.jpg",
-      "sale_price": "NT$333",
-      "price_source": "readmoo_orig",
-      "sale_end": "",
-      "description": "當時代與軀體試圖困住她，她則以微小的苔蘚，建構出無邊無際的宇宙。歷經不被愛、不對等的恐慌，一個平凡而偉大的女人愛瑪，寫下一個最為不凡的年代。她是每個美麗靈魂的絮語，為我們想說卻從沒能說出口的追求，寫下永恆的註解。",
-      "publish_date": "2026年11月10日",
-      "last_updated": "2026-12-21T10:00:10.854898+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/54JD_36RKjiKANgalnxDAw?sId=8ef2285f-13b4-45be-ad8e-dced31c5d502&ssId=gG6Xbo3gqJpgvbIJXRdgv&cPos=9&utm_source=twblog&utm_medium=85x85list&utm_campaign=8585_20261221"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050364031?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://moo.im/a/mvxRTZ",
-          "raw_url": "https://readmoo.com/book/210511191000101"
-        },
-        "goodreads": {
-          "score": 3.88,
-          "count": 128912,
-          "url": "https://www.goodreads.com/book/show/17465453",
-          "note": "title",
-          "amazon_url": "https://www.amazon.com/gp/product/B00BPDR3F6/ref=x_gr_bb_kindle",
-          "confidence": 55,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.3,
-          "count": 21723,
-          "url": "https://www.amazon.com/gp/product/B00BPDR3F6/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.13
-    },
-    {
-      "title": "手機如何毀掉大腦：揭開學習力、專注力、腦部發育與失智風險的真相",
-      "author": "榊浩平",
-      "original_title": "スマホはどこまで脳を壊すか",
-      "original_author": null,
-      "isbn": "9786266504124",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/5gUhyDztkTa36n_o3fRhdQ",
-      "kobo_price": "NT$294",
-      "cover_url": "covers/5gUhyDztkTa36n_o3fRhdQ.jpg",
-      "sale_price": "NT$250",
-      "price_source": "kobo",
-      "sale_end": "",
-      "description": "只要滑手機超過3小時，努力讀書與充足睡眠的成果會全部歸零？作者與編輯親自挑戰為期兩週的「戒網生活」，重新檢視每天使用手機，少滑一點手機，是鍛鍊前額葉皮質的最佳訓練法。在無法離開數位科技的時代，真正重要的是學會控制。",
-      "publish_date": "2026年10月29日",
-      "last_updated": "2026-12-21T10:15:29.636836+08:00",
-      "listed_at": "2026-12-21",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/5gUhyDztkTa36n_o3fRhdQ"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050360653?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/pquALR",
-          "raw_url": "https://readmoo.com/book/210507192000101"
-        },
-        "goodreads": {
-          "score": 3.0,
-          "count": 1,
-          "url": "https://www.goodreads.com/book/show/229903436",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0C88H8NVF/ref=x_gr_bb_amazon",
-          "confidence": 60,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 3.9,
-          "count": 57,
-          "url": "https://www.amazon.com/gp/product/B0C88H8NVF/ref=x_gr_bb_amazon"
-        }
-      },
-      "avg_score": 4.1
+      "avg_score": 4.16
     }
   ]
 }
