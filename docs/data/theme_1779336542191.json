@@ -1,105 +1,7 @@
 {
   "source_url": "https://www.kobo.com/zh/blog/booklist_exclusive-bookpromotion",
-  "updated_at": "2026-12-24T10:13:25.204433+08:00",
+  "updated_at": "2026-12-31T10:01:05.621875+08:00",
   "books": [
-    {
-      "title": "既是生病，也是一道心傷：哈佛精神科教我看見心靈的傷，發掘療癒希望",
-      "author": "亞當．史登",
-      "original_title": "Committed: Dispatches from a Psychiatrist in Training",
-      "original_author": null,
-      "isbn": "9786267946107",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$370",
-      "cover_url": "covers/xq-hr_iiujycoblf1py-5q.jpg",
-      "sale_price": "NT$315",
-      "price_source": "kobo",
-      "sale_end": "12/23",
-      "description": "左右治療結果的，除了生物介入手法是否見效之外，醫師能否與病患建立連結、合作，也同等重要。史登記錄自己在哈佛精神科四年的住院醫師訓練，在陪伴病患探索心傷之餘，他也重新理解愛與失去，並看見人心如何形塑人生。",
-      "publish_date": "2026年12月9日",
-      "last_updated": "2026-12-24T10:13:25.204433+08:00",
-      "listed_at": "2026-12-10",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/xq-hr_iiujycoblf1py-5q?sId=adaaa161-2166-41f6-a51f-0b030a722de8&ssId=qSf5PEK4oCi3ArW2UXpmM&cPos=4&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367013?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/4bzEGO"
-        },
-        "goodreads": {
-          "score": 3.87,
-          "count": 3432,
-          "url": "https://www.goodreads.com/book/show/53968493",
-          "note": "re-fetch",
-          "amazon_url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle",
-          "confidence": 95,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.4,
-          "count": 856,
-          "url": "https://www.amazon.com/gp/product/B08B3NCFHV/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.17
-    },
-    {
-      "title": "任何行情，都能讓錢滾過來",
-      "author": "吉姆．克雷默",
-      "original_title": "How to Make Money in Any Market",
-      "original_author": null,
-      "isbn": "9786267892848",
-      "kobo_url": "https://www.kobo.com/tw/zh/ebook/VkDkCXdUbzi20otUejjd7g?sId=7e37691c-c662-458f-8f8e-fe2733c9d786&ssId=A9OyCOEG2QNH2d4xUA8B_&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
-      "kobo_price": "NT$336",
-      "cover_url": "covers/VkDkCXdUbzi20otUejjd7g.jpg",
-      "sale_price": "NT$286",
-      "price_source": "kobo",
-      "sale_end": "12/23",
-      "description": "你是不是常聽人說：「投資很難，散戶很難成功。」如果你對市場感到困惑，你並不孤單。績效打敗大盤的關鍵，就是尋找具備成長潛力的個股長期投資，現在，CNBC財經專家吉姆．克雷默要把這套觀念和方法交給你了！",
-      "publish_date": "2026年12月9日",
-      "last_updated": "2026-12-24T10:13:25.204433+08:00",
-      "listed_at": "2026-12-17",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.kobo.com/tw/zh/ebook/VkDkCXdUbzi20otUejjd7g?sId=7e37691c-c662-458f-8f8e-fe2733c9d786&ssId=A9OyCOEG2QNH2d4xUA8B_&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
-        },
-        "books_com": {
-          "score": 2.5,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050367009?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/89jpsK"
-        },
-        "goodreads": {
-          "score": 4.22,
-          "count": 840,
-          "url": "https://www.goodreads.com/book/show/231409474",
-          "note": "re-fetch",
-          "amazon_url": "",
-          "confidence": 90,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.7,
-          "count": 1225,
-          "url": "https://www.amazon.com/gp/product/B0F4RGS9TF/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.27
-    },
     {
       "title": "地球真的獨一無二嗎？",
       "author": "馬里歐．李維歐（Mario Livio）、傑克．索斯塔克（Jack Szostak）",
@@ -114,7 +16,7 @@
       "sale_end": "1/6",
       "description": "生命究竟是億萬分之一的意外奇蹟，還是宇宙中無所不在的必然？我們在宇宙中是孤獨的嗎？人類從古至今的疑問，如今有了最新的理解！本書可說是科普書中的《達文西密碼》，從頭到尾令人欲罷不能。",
       "publish_date": "2026年12月23日",
-      "last_updated": "2026-12-24T10:17:53.822717+08:00",
+      "last_updated": "2026-12-31T10:07:35.692078+08:00",
       "listed_at": "2026-12-24",
       "ratings": {
         "kobo": {
@@ -130,8 +32,7 @@
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/136CDY",
-          "raw_url": "https://readmoo.com/book/210518625000101"
+          "url": "https://moo.im/a/136CDY"
         },
         "goodreads": {
           "score": null,
@@ -164,7 +65,7 @@
       "sale_end": "1/6",
       "description": "《自由的窄廊》作者最新力作。共享繁榮、公共服務與發聲權，曾讓自由民主贏得人心；如今這三項承諾一一落空，民眾的信任隨之流失。諾貝爾經濟學獎得主從經濟、科技與政治思想，探究衰落的根源與重建之道。",
       "publish_date": "2026年12月23日",
-      "last_updated": "2026-12-24T10:17:53.822717+08:00",
+      "last_updated": "2026-12-31T10:07:35.692078+08:00",
       "listed_at": "2026-12-24",
       "ratings": {
         "kobo": {
@@ -180,16 +81,15 @@
         "readmoo": {
           "score": null,
           "count": 0,
-          "url": "https://moo.im/a/07pxAK",
-          "raw_url": "https://readmoo.com/book/210516541000101"
+          "url": "https://moo.im/a/07pxAK"
         },
         "goodreads": {
-          "score": 3.87,
-          "count": 351,
+          "score": 3.85,
+          "count": 376,
           "url": "https://www.goodreads.com/book/show/268760935",
-          "note": "zh-title+author",
+          "note": "re-fetch",
           "amazon_url": "",
-          "confidence": 60,
+          "confidence": 90,
           "cross_validated": null
         },
         "amazon_com": {
@@ -198,7 +98,157 @@
           "url": ""
         }
       },
-      "avg_score": 4.17
+      "avg_score": 4.16
+    },
+    {
+      "title": "你為什麼不離開我的生活",
+      "author": "薇薇安‧戈爾尼克（Vivian Gornick）",
+      "original_title": "Fierce Attachments",
+      "original_author": null,
+      "isbn": "9786267873953",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/pBXMEa3fCzKFsr4nbkOebw?sId=75a74d63-048e-4554-8a26-35ac1ff5bb01&ssId=PWMYYFrPVt2xF0sdZy3tB&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$332",
+      "cover_url": "covers/pBXMEa3fCzKFsr4nbkOebw.jpg",
+      "sale_price": "NT$282",
+      "price_source": "readmoo_orig",
+      "sale_end": "1/10",
+      "description": "非虛構文學大師薇薇安‧戈爾尼克，在臺首部著作！離開母親，就是企圖離開生命的原點。揭開了母女間那種無法命名、卻終生糾纏的連結──既彼此傷害，又相互傾訴；既渴望逃離，又無法真正離開。",
+      "publish_date": "2026年12月28日",
+      "last_updated": "2026-12-31T10:01:05.621875+08:00",
+      "listed_at": "2026-12-31",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/pBXMEa3fCzKFsr4nbkOebw?sId=75a74d63-048e-4554-8a26-35ac1ff5bb01&ssId=PWMYYFrPVt2xF0sdZy3tB&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050369231?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/7fpvGN",
+          "raw_url": "https://readmoo.com/book/210519879000101"
+        },
+        "goodreads": {
+          "score": 4.0,
+          "count": 23370,
+          "url": "https://www.goodreads.com/book/show/177333",
+          "note": "title",
+          "amazon_url": "",
+          "confidence": 40,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": 4.2,
+          "count": 1369,
+          "url": "https://www.amazon.com/-/zh_TW/Vivian-Gornick-ebook/dp/B0080K3IUG/ref=sr_1_1"
+        }
+      },
+      "avg_score": 4.15
+    },
+    {
+      "title": "從細菌到巴哈，再回來",
+      "author": "丹尼爾．丹尼特",
+      "original_title": "From Bacteria to Bach and Back: The Evolution of Minds",
+      "original_author": null,
+      "isbn": "9786267759448",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/nxbb12durtqeonfj6pesow?srsltid=AY6E961KK12qmb1zmTlHUkUP7m_PBKib5yv82N2UKDGc0JA7-0MmD24V&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$540",
+      "cover_url": "covers/nxbb12durtqeonfj6pesow.jpg",
+      "sale_price": "NT$459",
+      "price_source": "readmoo_orig",
+      "sale_end": "1/13",
+      "description": "為21世紀的心靈科學提供了新語言，亦為AI時代的文明診斷書。勾勒出一個從無理解力的生物演化出具理解力的心智，再由心智與文化改寫演化本身，為新一代哲學家與科學家開啟了一條嶄新的思考方向。",
+      "publish_date": "2026年12月30日",
+      "last_updated": "2026-12-31T10:01:05.621875+08:00",
+      "listed_at": "2026-12-31",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/nxbb12durtqeonfj6pesow?srsltid=AY6E961KK12qmb1zmTlHUkUP7m_PBKib5yv82N2UKDGc0JA7-0MmD24V&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050369258?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/tIJLNS",
+          "raw_url": "https://readmoo.com/book/210522244000101"
+        },
+        "goodreads": {
+          "score": 3.79,
+          "count": 3858,
+          "url": "https://www.goodreads.com/book/show/35167699",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B01HDSU2KY/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.3,
+          "count": 1122,
+          "url": "https://www.amazon.com/gp/product/B01HDSU2KY/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.12
+    },
+    {
+      "title": "換個問題，你就能改寫結局",
+      "author": "瑪麗莉．亞當斯博士",
+      "original_title": "Change Your Questions, Change Your Life, Fifth Edition: 14 Powerful Tools for Leadership, Coaching, and Results",
+      "original_author": null,
+      "isbn": "9786269345762",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/9OqX0edHEj-2n-Y3uzTL6w?sId=1708f55b-0532-4e05-a572-3fc5091cc0ee&ssId=kOfC2Fw52NBJy_AKBBboP&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive",
+      "kobo_price": "NT$375",
+      "cover_url": "covers/9OqX0edHEj-2n-Y3uzTL6w.jpg",
+      "sale_price": "NT$319",
+      "price_source": "readmoo_orig",
+      "sale_end": "1/13",
+      "description": "影響力涵蓋AI世代的「提問思維」經典。從內在對話到人際溝通，本書將全面升級你的思考模式、決策品質及行動力。面對同樣的困境，換一個問題，你就能做出不同的選擇，走向不同的結局。",
+      "publish_date": "2026年12月30日",
+      "last_updated": "2026-12-31T10:01:05.621875+08:00",
+      "listed_at": "2026-12-31",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.kobo.com/tw/zh/ebook/9OqX0edHEj-2n-Y3uzTL6w?sId=1708f55b-0532-4e05-a572-3fc5091cc0ee&ssId=kOfC2Fw52NBJy_AKBBboP&cPos=1&utm_source=twblog&utm_medium=bookpromotion&utm_campaign=exclusive"
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050369255?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/dgjkvN",
+          "raw_url": "https://readmoo.com/book/210522241000101"
+        },
+        "goodreads": {
+          "score": 4.07,
+          "count": 7,
+          "url": "https://www.goodreads.com/book/show/240575630",
+          "note": "title+author",
+          "amazon_url": "https://www.amazon.com/gp/product/B0FN4RWGSL/ref=x_gr_bb_kindle",
+          "confidence": 80,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 4.7,
+          "count": 17,
+          "url": "https://www.amazon.com/gp/product/B0FN4RWGSL/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 4.19
     }
   ]
 }
