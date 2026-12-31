@@ -1,154 +1,7 @@
 {
   "source_url": "https://readmoo.com/campaign/specialoffer/index",
-  "updated_at": "2026-12-28T09:30:34.452663+08:00",
+  "updated_at": "2026-12-31T09:32:42.446941+08:00",
   "books": [
-    {
-      "title": "他怎麼那麼會講話？翻轉氣氛只需要3秒！",
-      "author": "麻生 Saika",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9786267548356",
-      "cover_url": "https://cdn.readmoo.com/cover/d5/7c87j5i_460x580.jpg?v=1734581887",
-      "publish_date": "2024/12/20",
-      "date": "12/28",
-      "readmoo_url": "https://readmoo.com/book/210362565000101",
-      "daily_price": 99,
-      "daily_price_reg": 252,
-      "daily_discount_label": "28折",
-      "description": "你身邊是否有這樣的人，\n他們能在一場充滿陌生人的聚會或會議上，\n瞬間吸引所有人的注意，\n不僅能打破沉默、還可以點燃氣氛，\n究竟是怎麼做到的？無論你想提升自信心，\n還是想讓自己的演說更具影響力，\n這本書都將是你提升溝通技巧的最佳夥伴！",
-      "last_updated": "2026-12-28T09:30:34.452663+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050243771?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://moo.im/a/4jqzKQ",
-          "raw_url": "https://readmoo.com/book/210362565000101"
-        },
-        "goodreads": {
-          "score": null,
-          "count": 0,
-          "url": "",
-          "note": "無原文資訊",
-          "amazon_url": "",
-          "confidence": 20,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        }
-      },
-      "avg_score": 4.17
-    },
-    {
-      "title": "【魔戒全集（全新修訂版）】（共三冊）",
-      "author": "J. R. R. 托爾金",
-      "original_title": "The Lord of the Rings",
-      "original_author": "J. R. R. Tolkien",
-      "isbn": "9786267800966",
-      "cover_url": "https://cdn.readmoo.com/cover/je/qkperog_460x580.jpg?v=1797573929",
-      "publish_date": "2026/12/29",
-      "date": "12/29",
-      "readmoo_url": "https://readmoo.com/book/210518571000101",
-      "daily_price": 149,
-      "daily_price_reg": 1540,
-      "daily_discount_label": "",
-      "description": "統御餘眾，魔戒至尊\n托爾金開創現代奇幻想像的傳奇原典，全新修訂譯本\n英國文學家托爾金筆下的《魔戒》，是由歷史、神話與奇異種族交織而成的奇幻世界。從精靈、矮人、巫師到霍比特人，從幽深森林到黑暗魔域，處處充滿奇遇。",
-      "last_updated": "2026-12-24T09:31:10.180499+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050368083?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": null,
-          "count": 0,
-          "url": "https://moo.im/a/138ESZ",
-          "raw_url": "https://readmoo.com/book/210518571000101"
-        },
-        "goodreads": {
-          "score": 4.41,
-          "count": 3267301,
-          "url": "https://www.goodreads.com/book/show/61215351",
-          "note": "title+author",
-          "amazon_url": "",
-          "confidence": 75,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.9,
-          "count": 14812,
-          "url": "https://www.amazon.com/-/zh_TW/J-R-R-Tolkien-ebook/dp/B007978OY6/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.38
-    },
-    {
-      "title": "公式之美",
-      "author": "量子學派、羅金海",
-      "original_title": "",
-      "original_author": null,
-      "isbn": "9789864897155",
-      "cover_url": "https://cdn.readmoo.com/cover/d5/gk88jg5_460x580.jpg?v=1668588323",
-      "publish_date": "2022/11/02",
-      "date": "12/30",
-      "readmoo_url": "https://readmoo.com/book/210254661000101",
-      "daily_price": 99,
-      "daily_price_reg": 476,
-      "daily_discount_label": "",
-      "description": "為什麼1+1=2？為什麼存在萬有引力？",
-      "last_updated": "2026-12-24T09:31:10.180499+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050147523?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.5,
-          "count": 2,
-          "url": "https://moo.im/a/3sIUWY",
-          "raw_url": "https://readmoo.com/book/210254661000101"
-        },
-        "goodreads": {
-          "score": 3.33,
-          "count": 3,
-          "url": "https://www.goodreads.com/book/show/57224224",
-          "note": "zh-title",
-          "amazon_url": "https://www.amazon.com/gp/product/B08VDVNYK2/ref=x_gr_bb_amazon",
-          "confidence": 20,
-          "cross_validated": false
-        },
-        "amazon_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.amazon.com/-/zh_TW/%E9%87%8F%E5%AD%90%E5%AD%A6%E6%B4%BE%E7%BC%96%E8%91%97-ebook/dp/B09MQ9X1W9/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.17
-    },
     {
       "title": "漢娜．鄂蘭：極權主義的惡夢",
       "author": "牧野雅彥、漢娜．鄂蘭",
@@ -161,9 +14,9 @@
       "readmoo_url": "https://readmoo.com/book/210346857000101",
       "daily_price": 99,
       "daily_price_reg": 277,
-      "daily_discount_label": "",
+      "daily_discount_label": "36折",
       "description": "【極權主義運動會破壞國家本體】\n極權主義並沒有消失，也不算遙遠。造就極權主義的各種因素即使在現今也仍持續存在。",
-      "last_updated": "2026-12-28T09:40:14.362345+08:00",
+      "last_updated": "2026-12-31T09:32:42.446941+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -344,6 +197,149 @@
         }
       },
       "avg_score": 4.2
+    },
+    {
+      "title": "【阿嘉莎・克莉絲蒂之白羅探案套書［全新譯本］】（二冊）",
+      "author": "阿嘉莎・克莉絲蒂",
+      "original_title": "The Murder of Roger Ackroyd＆Murder On The Orient Express",
+      "original_author": "Agatha Christie",
+      "isbn": "9786267800164",
+      "cover_url": "https://cdn.readmoo.com/cover/a6/3dbdi33_460x580.jpg?v=1798075729",
+      "publish_date": "2027/01/04",
+      "date": "1/4",
+      "readmoo_url": "https://readmoo.com/book/210520387000101",
+      "daily_price": 99,
+      "daily_price_reg": 700,
+      "daily_discount_label": "",
+      "description": "本套書組合：《羅傑・艾克洛命案－白羅探案１》＋《東方快車謀殺案－白羅探案２》共兩冊\n《羅傑・艾克洛命案－白羅探案１》\n推理女王+神探白羅聯手出擊！英國犯罪作家協會評選為神級犯罪小說\n最多人強力推薦的推理神作之沒有之一\n「每個人都有自己想隱瞞的事。",
+      "last_updated": "2026-12-31T09:39:42.351209+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050369659?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/258crK",
+          "raw_url": "https://readmoo.com/book/210520387000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": null
+    },
+    {
+      "title": "讀出歷史的內心戲2",
+      "author": "溫伯陵",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9789864896066",
+      "cover_url": "https://cdn.readmoo.com/cover/92/2gbcl87_460x580.jpg?v=1650422805",
+      "publish_date": "2022/04/11",
+      "date": "1/5",
+      "readmoo_url": "https://readmoo.com/book/210225810000101",
+      "daily_price": 99,
+      "daily_price_reg": 315,
+      "daily_discount_label": "",
+      "description": "Cheap｜歷史Youtuber、阿睿｜「英雄說書」YT頻道主講人、莊德仁｜ 建中歷史科教師/師大歷史所博士、鄭俊德｜閱讀人社群主編  一致推薦\n◎打破宗法家族制度，決定了秦國的強盛、六國的衰弱？◎「鴻門宴」原本是成功的統一陣線戰略，但項羽最終仍失勢於不成功的利益分配？",
+      "last_updated": "2026-12-31T09:39:43.463003+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": 3.5,
+          "count": 1,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050129756?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.5,
+          "count": 4,
+          "url": "https://moo.im/a/5frGKV",
+          "raw_url": "https://readmoo.com/book/210225810000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.16
+    },
+    {
+      "title": "刑警心智",
+      "author": "森透匡",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9789864898190",
+      "cover_url": "https://cdn.readmoo.com/cover/nm/dcmpzkg_460x580.jpg?v=1689585962",
+      "publish_date": "2023/07/10",
+      "date": "1/6",
+      "readmoo_url": "https://readmoo.com/book/210281740000101",
+      "daily_price": 99,
+      "daily_price_reg": 252,
+      "daily_discount_label": "",
+      "description": "刑警面對暴徒、追查兇案、跟監蒐證、長時間偵訊……\n在高壓、一觸即發的犯罪現場，\n只有不屈不撓的強大心智才能勝任！日本資深刑警森透匡以豐富的警界經驗──\n‧27年警察生涯，曾任日本警察廳（相當於臺灣的警政署）高階警職。",
+      "last_updated": "2026-12-31T09:39:43.463003+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050170713?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.0,
+          "count": 4,
+          "url": "https://moo.im/a/2bfxLV",
+          "raw_url": "https://readmoo.com/book/210281740000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
+          "cross_validated": null
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": 4.17
     }
   ]
 }
