@@ -1,105 +1,7 @@
 {
   "source_url": "https://activity.books.com.tw/crosscat/show/A00000062854",
-  "updated_at": "2026-12-28T09:45:45.657378+08:00",
+  "updated_at": "2026-12-31T09:51:23.352939+08:00",
   "books": [
-    {
-      "title": "膽大進化的強者之道：喬丹、柯比御用訓練師，從卓越到無敵的頂尖心智訓練課",
-      "author": "提姆．葛洛佛 Tim S. Grover、莎里．溫克 Shari Wenk",
-      "original_title": "Relentless：From Good to Great to Unstoppable",
-      "original_author": "Tim S. Grover; Shari Wenk",
-      "isbn": "9786267624470",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/030/54/E050305418.jpg&v=692fe191k&w=1146&h=600",
-      "publish_date": "2025/12/12",
-      "date_start": "12/28",
-      "date_end": "12/28",
-      "date_label": "12/28(一)",
-      "product_url": "https://www.books.com.tw/products/E050305418",
-      "daily_price": 99,
-      "daily_price_reg": 390,
-      "last_updated": "2026-12-28T09:45:45.657378+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": null,
-          "count": 0,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050305418?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 5.0,
-          "count": 1,
-          "url": "https://moo.im/a/3txHKS",
-          "raw_url": "https://readmoo.com/book/210434724000101"
-        },
-        "goodreads": {
-          "score": 3.95,
-          "count": 23422,
-          "url": "https://www.goodreads.com/book/show/17354208",
-          "note": "re-fetch",
-          "amazon_url": "",
-          "confidence": 90,
-          "cross_validated": null
-        },
-        "amazon_com": {
-          "score": 4.6,
-          "count": 13646,
-          "url": "https://www.amazon.com/-/zh_TW/%E3%80%8ARelentless%EF%BC%9A-Good-Great-Unstoppable%E3%80%8B%E5%9C%96%E6%9B%B8-Grover/dp/1476714207/ref=sr_1_1"
-        }
-      },
-      "avg_score": 4.2
-    },
-    {
-      "title": "美食怪奇物語：令人捧腹又吃驚的飲食趣聞與真相",
-      "author": "麥特‧西格",
-      "original_title": "The Secret History of Food: Strange but True Stories About the Origins of Everything We Eat",
-      "original_author": "Matt Siegel",
-      "isbn": "9786267244098",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/44/E050154443.jpg&v=63feda68k&w=1146&h=600",
-      "publish_date": "2023/03/08",
-      "date_start": "1/1",
-      "date_end": "1/1",
-      "date_label": "1/1(五)",
-      "product_url": "https://www.books.com.tw/products/E050154443",
-      "daily_price": 99,
-      "daily_price_reg": 420,
-      "last_updated": "2026-12-28T09:45:45.657378+08:00",
-      "ratings": {
-        "kobo": {
-          "score": null,
-          "count": 0,
-          "url": ""
-        },
-        "books_com": {
-          "score": 4.0,
-          "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050154443?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
-        },
-        "readmoo": {
-          "score": 4.7,
-          "count": 15,
-          "url": "https://moo.im/a/dkltwz",
-          "raw_url": "https://readmoo.com/book/210264611000101"
-        },
-        "goodreads": {
-          "score": 3.61,
-          "count": 5202,
-          "url": "https://www.goodreads.com/book/show/56197437",
-          "note": "author",
-          "amazon_url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle",
-          "confidence": 70,
-          "cross_validated": true
-        },
-        "amazon_com": {
-          "score": 4.2,
-          "count": 382,
-          "url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle"
-        }
-      },
-      "avg_score": 4.06
-    },
     {
       "title": "鼠疫【全新名家譯本】（特別收錄哲學解析〈一部存在主義小說的後現代閱讀〉）",
       "author": "卡繆",
@@ -114,7 +16,7 @@
       "product_url": "https://www.books.com.tw/products/E050113760",
       "daily_price": 99,
       "daily_price_reg": 380,
-      "last_updated": "2026-12-28T09:45:45.657378+08:00",
+      "last_updated": "2026-12-31T09:51:23.352939+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -134,11 +36,11 @@
         },
         "goodreads": {
           "score": 4.02,
-          "count": 341185,
+          "count": 341538,
           "url": "https://www.goodreads.com/book/show/770754",
-          "note": "title",
+          "note": "re-fetch",
           "amazon_url": "https://www.amazon.com/gp/product/B094BWZMQC/ref=x_gr_bb_kindle",
-          "confidence": 55,
+          "confidence": 95,
           "cross_validated": true
         },
         "amazon_com": {
@@ -150,20 +52,20 @@
       "avg_score": 4.16
     },
     {
-      "title": "那些心煩意亂只是小事一樁",
-      "author": "李玉仙",
-      "original_title": "즐거운 어른",
-      "original_author": null,
-      "isbn": "9786267721469",
-      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/029/90/E050299082.jpg&v=6901d3b2k&w=1146&h=600",
-      "publish_date": "2025/11/03",
-      "date_start": "12/30",
-      "date_end": "12/30",
-      "date_label": "12/30(三)",
-      "product_url": "https://www.books.com.tw/products/E050299082",
+      "title": "【阿嘉莎・克莉絲蒂之白羅探案套書［全新譯本］】（二冊）：《羅傑・艾克洛命案－白羅探案１》＋《東方快車謀殺案－白羅探案２》",
+      "author": "阿嘉莎・克莉絲蒂",
+      "original_title": "The Murder of Roger Ackroyd＆Murder On The Orient Express",
+      "original_author": "Agatha Christie",
+      "isbn": "9786267800164",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/036/96/E050369659.jpg&v=6b31e528k&w=1146&h=600",
+      "publish_date": "2027/01/04",
+      "date_start": "1/4",
+      "date_end": "1/4",
+      "date_label": "1/4(一)",
+      "product_url": "https://www.books.com.tw/products/E050369659",
       "daily_price": 99,
-      "daily_price_reg": 399,
-      "last_updated": "2026-12-28T09:45:45.657378+08:00",
+      "daily_price_reg": 1000,
+      "last_updated": "2026-12-31T09:56:09.489701+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -171,23 +73,117 @@
           "url": ""
         },
         "books_com": {
-          "score": 5.0,
-          "count": 2,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050299082?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050369659?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 3.5,
-          "count": 2,
-          "url": "https://moo.im/a/mwBKWZ",
-          "raw_url": "https://readmoo.com/book/210425878000101"
+          "score": null,
+          "count": 0,
+          "url": "https://moo.im/a/258crK",
+          "raw_url": "https://readmoo.com/book/210520387000101"
         },
         "goodreads": {
-          "score": 3.0,
-          "count": 1,
-          "url": "https://www.goodreads.com/book/show/243865253",
-          "note": "zh-title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B0G1YFXJ75/ref=x_gr_bb_kindle",
-          "confidence": 30,
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "amazon_com": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        }
+      },
+      "avg_score": null
+    },
+    {
+      "title": "關於咖啡的一切．800年祕史與技法",
+      "author": "威廉‧H‧烏克斯",
+      "original_title": "All About Coffee",
+      "original_author": "William H. Ukers",
+      "isbn": "9789865496081",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/009/53/E050095390.jpg&v=60c2ef39k&w=1146&h=600",
+      "publish_date": "2021/06/28",
+      "date_start": "1/1",
+      "date_end": "1/3",
+      "date_label": "1/1(五)-1/3(日)",
+      "product_url": "https://www.books.com.tw/products/E050095390",
+      "daily_price": 66,
+      "daily_price_reg": 450,
+      "last_updated": "2026-12-31T09:51:23.352939+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050095390?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 3.3,
+          "count": 12,
+          "url": "https://moo.im/a/7ciwOV",
+          "raw_url": "https://readmoo.com/book/210183323000101"
+        },
+        "goodreads": {
+          "score": 3.56,
+          "count": 201,
+          "url": "https://www.goodreads.com/book/show/6418438",
+          "note": "title",
+          "amazon_url": "https://www.amazon.com/gp/product/B073VWLMH2/ref=x_gr_bb_kindle",
+          "confidence": 55,
+          "cross_validated": true
+        },
+        "amazon_com": {
+          "score": 3.4,
+          "count": 52,
+          "url": "https://www.amazon.com/gp/product/B073VWLMH2/ref=x_gr_bb_kindle"
+        }
+      },
+      "avg_score": 3.94
+    },
+    {
+      "title": "大谷翔平也在用的曼陀羅思考法：實現夢想、達成目標的九宮格計畫表",
+      "author": "松田充弘(MATSUDA Mihiro)、松村剛志(MATSUMURA Takeshi)",
+      "original_title": "",
+      "original_author": null,
+      "isbn": "9786267195642",
+      "cover_url": "https://im1.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/021/40/E050214072.jpg&v=6621d282k&w=1146&h=600",
+      "publish_date": "2024/05/04",
+      "date_start": "1/1",
+      "date_end": "1/3",
+      "date_label": "1/1(五)-1/3(日)",
+      "product_url": "https://www.books.com.tw/products/E050214072",
+      "daily_price": 66,
+      "daily_price_reg": 450,
+      "last_updated": "2026-12-31T09:51:23.352939+08:00",
+      "ratings": {
+        "kobo": {
+          "score": null,
+          "count": 0,
+          "url": ""
+        },
+        "books_com": {
+          "score": null,
+          "count": 0,
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050214072?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+        },
+        "readmoo": {
+          "score": 4.0,
+          "count": 3,
+          "url": "https://moo.im/a/8hmyKM",
+          "raw_url": "https://readmoo.com/book/210329485000101"
+        },
+        "goodreads": {
+          "score": null,
+          "count": 0,
+          "url": "",
+          "note": "無原文資訊",
+          "amazon_url": "",
+          "confidence": 20,
           "cross_validated": null
         },
         "amazon_com": {
@@ -196,23 +192,23 @@
           "url": ""
         }
       },
-      "avg_score": 4.16
+      "avg_score": 4.17
     },
     {
-      "title": "童話的魅力：我們為什麼愛上童話？從〈小紅帽〉到〈美女與野獸〉，第一本以精神分析探索童話的經典研究",
-      "author": "布魯諾．貝特罕",
-      "original_title": "The Uses of Enchantment: The Meaning and Importance of Fairy Tales",
-      "original_author": "Bruno Bettelheim",
-      "isbn": "9786264090278",
-      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/024/27/E050242799.jpg&v=67468ba4k&w=1146&h=600",
-      "publish_date": "2024/11/25",
-      "date_start": "12/29",
-      "date_end": "12/29",
-      "date_label": "12/29(二)",
-      "product_url": "https://www.books.com.tw/products/E050242799",
+      "title": "美食怪奇物語：令人捧腹又吃驚的飲食趣聞與真相",
+      "author": "麥特‧西格",
+      "original_title": "The Secret History of Food: Strange but True Stories About the Origins of Everything We Eat",
+      "original_author": "Matt Siegel",
+      "isbn": "9786267244098",
+      "cover_url": "https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/E05/015/44/E050154443.jpg&v=63feda68k&w=1146&h=600",
+      "publish_date": "2023/03/08",
+      "date_start": "1/1",
+      "date_end": "1/1",
+      "date_label": "1/1(五)",
+      "product_url": "https://www.books.com.tw/products/E050154443",
       "daily_price": 99,
-      "daily_price_reg": 580,
-      "last_updated": "2026-12-28T09:45:45.657378+08:00",
+      "daily_price_reg": 420,
+      "last_updated": "2026-12-31T09:51:23.352939+08:00",
       "ratings": {
         "kobo": {
           "score": null,
@@ -220,32 +216,32 @@
           "url": ""
         },
         "books_com": {
-          "score": 5.0,
+          "score": 4.0,
           "count": 1,
-          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050242799?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
+          "url": "https://www.books.com.tw/exep/assp.php/books99/products/E050154443?utm_source=books99&utm_medium=ap-books&utm_content=recommend&utm_campaign=ap-202612"
         },
         "readmoo": {
-          "score": 4.0,
-          "count": 5,
-          "url": "https://moo.im/a/6bCSVZ",
-          "raw_url": "https://readmoo.com/book/210358898000101"
+          "score": 4.7,
+          "count": 15,
+          "url": "https://moo.im/a/dkltwz",
+          "raw_url": "https://readmoo.com/book/210264611000101"
         },
         "goodreads": {
-          "score": 3.82,
-          "count": 6497,
-          "url": "https://www.goodreads.com/book/show/444388",
-          "note": "title+author",
-          "amazon_url": "https://www.amazon.com/gp/product/B004FGMPHG/ref=x_gr_bb_kindle",
-          "confidence": 90,
+          "score": 3.61,
+          "count": 5205,
+          "url": "https://www.goodreads.com/book/show/56197437",
+          "note": "re-fetch",
+          "amazon_url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle",
+          "confidence": 95,
           "cross_validated": true
         },
         "amazon_com": {
-          "score": 4.6,
-          "count": 569,
-          "url": "https://www.amazon.com/gp/product/B004FGMPHG/ref=x_gr_bb_kindle"
+          "score": 4.2,
+          "count": 383,
+          "url": "https://www.amazon.com/gp/product/B08NPTHC14/ref=x_gr_bb_kindle"
         }
       },
-      "avg_score": 4.15
+      "avg_score": 4.06
     }
   ]
 }
